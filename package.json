@@ -1,0 +1,14 @@
+{
+  "name": "openclip-campaign-feed",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Posts new Content Rewards clipping campaigns to a Discord channel.",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env campaigns.js",
+    "dry-run": "node --env-file-if-exists=.env campaigns.js --dry-run"
+  }
+}

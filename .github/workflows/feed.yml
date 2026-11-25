@@ -1,0 +1,44 @@
+name: Campaign feed
+
+on:
+  schedule:
+    - cron: '17 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: campaign-feed
+  cancel-in-progress: false
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+
+      # Remembers which campaigns were already posted between runs.
+      - name: Restore posted-campaign history
+        uses: actions/cache/restore@v4
+        with:
+          path: campaigns-seen.json
+          key: campaigns-seen-${{ github.run_id }}
+          restore-keys: campaigns-seen-
+
+      - name: Post new campaigns
+        run: npm start
+        env:
+          CAMPAIGNS_WEBHOOK_URL: ${{ secrets.CAMPAIGNS_WEBHOOK_URL }}
+
+      - name: Save posted-campaign history
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: campaigns-seen.json
+          key: campaigns-seen-${{ github.run_id }}
