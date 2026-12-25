@@ -14,7 +14,7 @@ import { readFile, writeFile } from 'node:fs/promises';
 const STATE_FILE = new URL('./campaigns-seen.json', import.meta.url);
 const MAX_SPENT_PERCENT = 80;
 const MIN_BUDGET_LEFT = 200; // dollars
-const NEW_WITHIN_DAYS = 7; // only campaigns launched this recently get posted
+const NEW_WITHIN_DAYS = 3; // only campaigns launched this recently get posted
 const FIRST_RUN_POSTS = 15;
 const MAX_NEW_POSTS_PER_RUN = 15;
 const CR_PAGES = 4; // 50 newest clipping campaigns per page

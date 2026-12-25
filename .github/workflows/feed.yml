@@ -1,8 +1,9 @@
 name: Campaign feed
 
+# The feed now runs on the owner's PC every 10 minutes (run-feed.ps1), because
+# GitHub ran the schedule only every 5-7 hours. Running this by hand while the PC
+# task is on would post duplicates: the two keep separate state.
 on:
-  schedule:
-    - cron: '7,37 * * * *'
   workflow_dispatch:
 
 permissions:
