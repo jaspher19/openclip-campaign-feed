@@ -2,7 +2,7 @@
   "name": "openclip-campaign-feed",
   "version": "1.0.0",
   "private": true,
-  "description": "Posts new Content Rewards clipping campaigns to a Discord channel.",
+  "description": "Live board of clipping campaigns (Content Rewards, Vyro) in a Discord channel.",
   "type": "module",
   "engines": {
     "node": ">=22"
