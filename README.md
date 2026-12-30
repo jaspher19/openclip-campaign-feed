@@ -9,7 +9,7 @@ Discord server. Sources:
 - **Vyro** (Beast Industries): the newest campaigns on vyro.com/campaigns, with
   exact budget left.
 
-Each run (every 10 minutes, on the owner's PC):
+Every 10 minutes, on GitHub Actions:
 
 1. Posts campaigns launched in the last 3 days that are active, at most 80% spent
    and have at least $200 left. The first run posts the newest 15; later runs post
@@ -20,22 +20,30 @@ Each run (every 10 minutes, on the owner's PC):
 The limits are constants at the top of `campaigns.js`. One header message at the top
 of the channel explains the board and lists other clipping platforms.
 
-## Where it runs
+## How it runs
 
-A Windows scheduled task, **OpenClip Campaign Feed**, runs `run-feed.ps1` every 10
-minutes while the PC is on (it catches up after sleep). Output goes to `feed.log`.
-It runs locally because GitHub ran the old hourly schedule only every 5-7 hours;
-`.github/workflows/feed.yml` is now manual-only. Don't run both: they keep separate
-state and would post duplicates.
+GitHub's own schedule is unreliable for small repos (the old hourly job ran every
+5-7 hours), so `.github/workflows/feed.yml` runs one job that loops for about 5h40m,
+updating every 10 minutes, then starts the next run itself. A `*/30` schedule is a
+backup that restarts the chain if it breaks. The repo is public, so Actions minutes
+are free.
 
-`campaigns-seen.json` (not committed) holds the message id of every live post. If it
-is lost, the next run starts over and the old posts stay in the channel; delete them
-by hand first.
+`campaigns-seen.json` holds the message id of every live post. It is saved to the
+`feed-state` branch after every update. If it is lost, the next run starts over and
+the old posts stay in the channel; delete them by hand first.
 
-The webhook URL lives in `.env` as `CAMPAIGNS_WEBHOOK_URL=...` (Node 22+). Treat it
-like a password. `npm run dry-run` previews a run without touching Discord.
+The workflow needs one repository secret, `CAMPAIGNS_WEBHOOK_URL`: the Discord
+webhook URL for the channel. Treat it like a password. To stop the feed, disable the
+workflow in the Actions tab.
+
+Locally (Node 22+), with `CAMPAIGNS_WEBHOOK_URL=...` in `.env`, `npm run dry-run`
+previews a run without touching Discord. Don't run `npm start` locally while the
+workflow is on: it would post duplicates.
+
+`run-feed.ps1` is the old Windows scheduled-task runner, kept in case the feed moves
+back to a PC.
 
 ## If it stops posting
 
-A source changed its site. `feed.log` names the source that failed; the other one
+A source changed its site. The Actions run log names the source that failed; the other one
 keeps working. Content Rewards is read in `fetchContentRewards`, Vyro in `fetchVyro`.

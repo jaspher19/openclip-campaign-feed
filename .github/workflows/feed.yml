@@ -1,22 +1,25 @@
 name: Campaign feed
 
-# The feed now runs on the owner's PC every 10 minutes (run-feed.ps1), because
-# GitHub ran the schedule only every 5-7 hours. Running this by hand while the PC
-# task is on would post duplicates: the two keep separate state.
+# One run loops for about 5h40m, updating the channel every 10 minutes, then
+# starts the next run itself. The schedule is only a backup that restarts the
+# chain if it ever breaks; while a run is going, extra triggers wait in line.
 on:
+  schedule:
+    - cron: '*/30 * * * *'
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write # save state to the feed-state branch
+  actions: write # start the next run
 
 concurrency:
   group: campaign-feed
   cancel-in-progress: false
 
 jobs:
-  post:
+  feed:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 355
     steps:
       - uses: actions/checkout@v4
 
@@ -24,22 +27,41 @@ jobs:
         with:
           node-version: 24
 
-      # Remembers which campaigns were already posted between runs.
-      - name: Restore posted-campaign history
-        uses: actions/cache/restore@v4
-        with:
-          path: campaigns-seen.json
-          key: campaigns-seen-${{ github.run_id }}
-          restore-keys: campaigns-seen-
-
-      - name: Update the campaigns channel
-        run: npm start
+      - name: Update the channel every 10 minutes
         env:
           CAMPAIGNS_WEBHOOK_URL: ${{ secrets.CAMPAIGNS_WEBHOOK_URL }}
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          remote="https://x-access-token:${GH_TOKEN}@github.com/${REPO}.git"
+          # campaigns-seen.json (message ids of live posts) lives on the feed-state branch.
+          if git fetch -q origin feed-state 2>/dev/null; then
+            git show FETCH_HEAD:campaigns-seen.json > campaigns-seen.json
+          fi
+          save_state() {
+            [ -f campaigns-seen.json ] || return 0
+            sum=$(sha1sum campaigns-seen.json)
+            [ "$sum" = "${last_sum:-}" ] && return 0
+            dir=$(mktemp -d)
+            cp campaigns-seen.json "$dir/"
+            (
+              cd "$dir" && git init -q -b feed-state && git add campaigns-seen.json &&
+              git -c user.name="campaign-feed" -c user.email="campaign-feed@users.noreply.github.com" \
+                commit -qm "Feed state" && git push -qf "$remote" feed-state
+            ) && last_sum=$sum
+            rm -rf "$dir"
+          }
+          last_sum=$(sha1sum campaigns-seen.json 2>/dev/null || true)
+          stop_at=$((SECONDS + 340 * 60))
+          while :; do
+            node campaigns.js || echo "::warning::This update failed; trying again in 10 minutes."
+            save_state || echo "::warning::Could not save state."
+            [ "$SECONDS" -ge "$stop_at" ] && break
+            sleep $((600 - $(date +%s) % 600))
+          done
 
-      - name: Save posted-campaign history
-        if: always()
-        uses: actions/cache/save@v4
-        with:
-          path: campaigns-seen.json
-          key: campaigns-seen-${{ github.run_id }}
+      # Only after a clean finish, so a broken setup can't restart itself in a tight loop.
+      - name: Start the next run
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run feed.yml -R "${{ github.repository }}" --ref main

@@ -35,9 +35,14 @@ const rate = (n) => `$${n.toFixed(2).replace(/\.00$/, '')}`;
 const clip = (s, n) => (s && s.length > n ? `${s.slice(0, n - 3)}...` : s ?? '');
 const platforms = (list) => (list ?? []).map((p) => PLATFORM_NAMES[p] ?? p).join(', ');
 
+// Returns null when the API itself says the item is gone or private (404/403/410 with
+// its JSON error body). A bare 403 from a firewall still throws, so posts aren't wiped.
 async function getJson(url) {
   const res = await fetch(url, { headers: UA });
-  if (res.status === 404) return null;
+  if ([403, 404, 410].includes(res.status)) {
+    const body = await res.json().catch(() => null);
+    if (body?.error?.code) return null;
+  }
   if (!res.ok) throw new Error(`${url} -> ${res.status}`);
   return res.json();
 }
@@ -312,7 +317,14 @@ async function run(state, retired, failed, byKey, campaigns, firstRun, save) {
   for (const [key, post] of Object.entries(state.posts)) {
     if (failed.has(post.source)) continue; // can't tell, leave it alone this run
     let c = byKey.get(key);
-    if (!c && post.source === 'cr') c = await refreshContentRewards(post);
+    if (!c && post.source === 'cr') {
+      try {
+        c = await refreshContentRewards(post);
+      } catch (err) {
+        console.error(`Could not refresh ${post.campaign.title}; leaving it for now:`, err.message);
+        continue;
+      }
+    }
     if (!c) {
       // Vyro only lists its newest campaigns; past that, close it out when its end date passes.
       c = post.campaign;
