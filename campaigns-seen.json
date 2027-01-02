@@ -1,0 +1,2325 @@
+{
+  "version": 2,
+  "header": {
+    "id": "1585923920190767135",
+    "hash": "{\"title\":\"💰 Live clipping campaigns\",\"color\":16096779,\"description\":\"New campaigns from **Content Rewards** and **Vyro** land here as they launch.\\nBudgets update by themselves. A post disappears once its campaign is over **80% spent**, locked, or ended, so everything you see still pays.\\n\\n**More places that run clipping campaigns:**\\n• [Content Rewards](https://contentrewards.com/c/discover/clipping) — biggest list (formerly Whop Content Rewards)\\n• [Vyro](https://vyro.com/campaigns) — MrBeast / Beast Industries campaigns\\n• [Clipster](https://www.clipster.com) — clipping, music and UGC campaigns\\n• [Clipping.net](https://clipping.net) — no fee for clippers\\n• [Promote](https://promote.fun) — pay-per-view campaigns\\n\\nAlways read the brief before you post. Rates and rules can change mid-campaign.\"}"
+  },
+  "posts": {
+    "cr:edf90ec0-6bcc-41ba-b97a-3d61fd421467": {
+      "messageId": "1585923924045340773",
+      "source": "cr",
+      "id": "edf90ec0-6bcc-41ba-b97a-3d61fd421467",
+      "hash": "{\"title\":\"Bringing Extinct Animals Back to Life\",\"url\":\"https://contentrewards.com/c/campaigns/edf90ec0-6bcc-41ba-b97a-3d61fd421467\",\"color\":9133302,\"author\":{\"name\":\"ClipHaus\",\"icon_url\":\"https://crusercontent.com/organizations/a5a5c8c5-60eb-5ecd-b1de-31ccc32e1b30/logo/a5a5c8c5-60eb-5ecd-b1de-31ccc32e1b30.525ee70a4b.jpg\"},\"description\":\"What if we could bring extinct animals back to life? 🦣🧬\\n\\nClip the most fascinating moments from scientists and animal experts exploring de-extinction, groundbreaking discoveries, wildlife conservation, and the future of bringing lost species back.\\n\\nTurn mind-blowing conversations into short clips!\",\"fields\":[{\"name\":\"💵 Rate\",\"value\":\"$0.50 / 1K views\",\"inline\":true},{\"name\":\"💰 Budget left\",\"value\":\"$4.9K of $20K (25% left)\",\"inline\":true},{\"name\":\"📱 Platforms\",\"value\":\"Instagram, TikTok, X, YouTube\",\"inline\":true},{\"name\":\"🏷️ Category\",\"value\":\"Interview Podcast, Entertainment, Podcasts\",\"inline\":true}],\"image\":{\"url\":\"https://crusercontent.com/a5a5c8c5-60eb-5ecd-b1de-31ccc32e1b30/campaigns/thumbnails/c2fe2454-e142-4fab-bef3-2c3c105eab38.webp\"},\"footer\":{\"text\":\"Content Rewards · live budget, updated automatically · click the title to join\"},\"timestamp\":\"2026-12-23T23:44:38.000Z\"}",
+      "campaign": {
+        "key": "cr:edf90ec0-6bcc-41ba-b97a-3d61fd421467",
+        "source": "cr",
+        "id": "edf90ec0-6bcc-41ba-b97a-3d61fd421467",
+        "title": "Bringing Extinct Animals Back to Life",
+        "brand": "ClipHaus",
+        "logo": "https://crusercontent.com/organizations/a5a5c8c5-60eb-5ecd-b1de-31ccc32e1b30/logo/a5a5c8c5-60eb-5ecd-b1de-31ccc32e1b30.525ee70a4b.jpg",
+        "image": "https://crusercontent.com/a5a5c8c5-60eb-5ecd-b1de-31ccc32e1b30/campaigns/thumbnails/c2fe2454-e142-4fab-bef3-2c3c105eab38.webp",
+        "url": "https://contentrewards.com/c/campaigns/edf90ec0-6bcc-41ba-b97a-3d61fd421467",
+        "description": "What if we could bring extinct animals back to life? 🦣🧬\n\nClip the most fascinating moments from scientists and animal experts exploring de-extinction, groundbreaking discoveries, wildlife conservation, and the future of bringing lost species back.\n\nTurn mind-blowing conversations into short clips!",
+        "launchedAt": "2026-12-23T23:44:38.000Z",
+        "endsAt": null,
+        "total": 20000,
+        "spent": 15064.09,
+        "payout": {
+          "name": "💵 Rate",
+          "value": "$0.50 / 1K views"
+        },
+        "platforms": [
+          "instagram",
+          "tiktok",
+          "x",
+          "youtube"
+        ],
+        "category": "Interview Podcast, Entertainment, Podcasts",
+        "note": null,
+        "open": true
+      }
+    },
+    "cr:5f93a678-612a-4f4f-897f-f195314e8cf9": {
+      "messageId": "1585923926846865530",
+      "source": "cr",
+      "id": "5f93a678-612a-4f4f-897f-f195314e8cf9",
+      "hash": "{\"title\":\"Verity Movie Clipping  |  UK Audience\",\"url\":\"https://contentrewards.com/c/campaigns/5f93a678-612a-4f4f-897f-f195314e8cf9\",\"color\":9133302,\"author\":{\"name\":\"The Clip Ship\",\"icon_url\":\"https://crusercontent.com/organizations/39e747b5-a3dd-54c5-a2b6-26239ffd61ee/logo/39e747b5-a3dd-54c5-a2b6-26239ffd61ee.6ca885a10e.png\"},\"description\":\"Clip the most tense and intriguing moments from Verity, the psychological thriller with Anne Hathaway, Dakota Johnson and Josh Hartnett, and send UK viewers to watch it on Prime Video. Use only the footage in the campaign folder.\",\"fields\":[{\"name\":\"💵 Rate\",\"value\":\"$0.01–$0.80 / 1K views\",\"inline\":true},{\"name\":\"💰 Budget left\",\"value\":\"$7.6K of $7.8K (98% left)\",\"inline\":true},{\"name\":\"📱 Platforms\",\"value\":\"Instagram, TikTok, YouTube\",\"inline\":true},{\"name\":\"🏷️ Category\",\"value\":\"Movies & TV, Entertainment\",\"inline\":true}],\"image\":{\"url\":\"https://crusercontent.com/39e747b5-a3dd-54c5-a2b6-26239ffd61ee/campaigns/thumbnails/34df6b83-6bea-41f2-906f-5b598f151910.webp\"},\"footer\":{\"text\":\"Content Rewards · live budget, updated automatically · click the title to join\"},\"timestamp\":\"2026-12-24T02:43:45.000Z\"}",
+      "campaign": {
+        "key": "cr:5f93a678-612a-4f4f-897f-f195314e8cf9",
+        "source": "cr",
+        "id": "5f93a678-612a-4f4f-897f-f195314e8cf9",
+        "title": "Verity Movie Clipping  |  UK Audience",
+        "brand": "The Clip Ship",
+        "logo": "https://crusercontent.com/organizations/39e747b5-a3dd-54c5-a2b6-26239ffd61ee/logo/39e747b5-a3dd-54c5-a2b6-26239ffd61ee.6ca885a10e.png",
+        "image": "https://crusercontent.com/39e747b5-a3dd-54c5-a2b6-26239ffd61ee/campaigns/thumbnails/34df6b83-6bea-41f2-906f-5b598f151910.webp",
+        "url": "https://contentrewards.com/c/campaigns/5f93a678-612a-4f4f-897f-f195314e8cf9",
+        "description": "Clip the most tense and intriguing moments from Verity, the psychological thriller with Anne Hathaway, Dakota Johnson and Josh Hartnett, and send UK viewers to watch it on Prime Video. Use only the footage in the campaign folder.",
+        "launchedAt": "2026-12-24T02:43:45.000Z",
+        "endsAt": null,
+        "total": 7800,
+        "spent": 155.47,
+        "payout": {
+          "name": "💵 Rate",
+          "value": "$0.01–$0.80 / 1K views"
+        },
+        "platforms": [
+          "instagram",
+          "tiktok",
+          "youtube"
+        ],
+        "category": "Movies & TV, Entertainment",
+        "note": null,
+        "open": true
+      }
+    },
+    "cr:a24ebb0c-eca0-46e9-8b4a-14fed7a87a1c": {
+      "messageId": "1585923929107734529",
+      "source": "cr",
+      "id": "a24ebb0c-eca0-46e9-8b4a-14fed7a87a1c",
+      "hash": "{\"title\":\"Verity Movie Clipping | Canada Audience\",\"url\":\"https://contentrewards.com/c/campaigns/a24ebb0c-eca0-46e9-8b4a-14fed7a87a1c\",\"color\":9133302,\"author\":{\"name\":\"The Clip Ship\",\"icon_url\":\"https://crusercontent.com/organizations/39e747b5-a3dd-54c5-a2b6-26239ffd61ee/logo/39e747b5-a3dd-54c5-a2b6-26239ffd61ee.6ca885a10e.png\"},\"description\":\"Clip the most tense and intriguing moments from Verity, the psychological thriller with Anne Hathaway, Dakota Johnson and Josh Hartnett, and send Canadian viewers to watch it on Prime Video. Use only the footage in the campaign folder.\",\"fields\":[{\"name\":\"💵 Rate\",\"value\":\"$0.01–$0.80 / 1K views\",\"inline\":true},{\"name\":\"💰 Budget left\",\"value\":\"$7.8K of $7.8K (99% left)\",\"inline\":true},{\"name\":\"📱 Platforms\",\"value\":\"Instagram, TikTok, YouTube\",\"inline\":true},{\"name\":\"🏷️ Category\",\"value\":\"Movies & TV, Entertainment\",\"inline\":true}],\"image\":{\"url\":\"https://crusercontent.com/39e747b5-a3dd-54c5-a2b6-26239ffd61ee/campaigns/thumbnails/94b62632-0897-4805-894b-7c79089e47be.webp\"},\"footer\":{\"text\":\"Content Rewards · live budget, updated automatically · click the title to join\"},\"timestamp\":\"2026-12-24T02:44:59.000Z\"}",
+      "campaign": {
+        "key": "cr:a24ebb0c-eca0-46e9-8b4a-14fed7a87a1c",
+        "source": "cr",
+        "id": "a24ebb0c-eca0-46e9-8b4a-14fed7a87a1c",
+        "title": "Verity Movie Clipping | Canada Audience",
+        "brand": "The Clip Ship",
+        "logo": "https://crusercontent.com/organizations/39e747b5-a3dd-54c5-a2b6-26239ffd61ee/logo/39e747b5-a3dd-54c5-a2b6-26239ffd61ee.6ca885a10e.png",
+        "image": "https://crusercontent.com/39e747b5-a3dd-54c5-a2b6-26239ffd61ee/campaigns/thumbnails/94b62632-0897-4805-894b-7c79089e47be.webp",
+        "url": "https://contentrewards.com/c/campaigns/a24ebb0c-eca0-46e9-8b4a-14fed7a87a1c",
+        "description": "Clip the most tense and intriguing moments from Verity, the psychological thriller with Anne Hathaway, Dakota Johnson and Josh Hartnett, and send Canadian viewers to watch it on Prime Video. Use only the footage in the campaign folder.",
+        "launchedAt": "2026-12-24T02:44:59.000Z",
+        "endsAt": null,
+        "total": 7800,
+        "spent": 42.28,
+        "payout": {
+          "name": "💵 Rate",
+          "value": "$0.01–$0.80 / 1K views"
+        },
+        "platforms": [
+          "instagram",
+          "tiktok",
+          "youtube"
+        ],
+        "category": "Movies & TV, Entertainment",
+        "note": null,
+        "open": true
+      }
+    },
+    "cr:027d2b59-4d8c-4eb6-b44a-bdd58d94805d": {
+      "messageId": "1585923931590889554",
+      "source": "cr",
+      "id": "027d2b59-4d8c-4eb6-b44a-bdd58d94805d",
+      "hash": "{\"title\":\"Clip a cannabis-science film: $1.50 per 1K views\",\"url\":\"https://contentrewards.com/c/campaigns/027d2b59-4d8c-4eb6-b44a-bdd58d94805d\",\"color\":9133302,\"author\":{\"name\":\"Justin Hartfield\",\"icon_url\":\"https://crusercontent.com/organizations/25effd90-d589-4213-9b8e-2befa58712b4/logo/e361d722-1ff4-4ba7-8766-b1bae54eba00.webp\"},\"description\":\"Cut 15-60 second vertical clips from my 15-minute film on why people smoke weed every day: running low before your first joint, smoking vs. eating, omega-3s, and the 4-week test. $1.50 per 1K views on YouTube Shorts and Instagram, $1.00 on X. From 2,000 views, up to $100 a clip.\",\"fields\":[{\"name\":\"💵 Rate\",\"value\":\"$2 / 1K views\",\"inline\":true},{\"name\":\"💰 Budget left\",\"value\":\"$1.6K of $2K (80% left)\",\"inline\":true},{\"name\":\"📱 Platforms\",\"value\":\"YouTube\",\"inline\":true},{\"name\":\"🏷️ Category\",\"value\":\"Education\",\"inline\":true}],\"image\":{\"url\":\"https://crusercontent.com/25effd90-d589-4213-9b8e-2befa58712b4/campaigns/thumbnails/2c3bb48b-c69b-4781-8bd8-de4dffdf9cd4.webp\"},\"footer\":{\"text\":\"Content Rewards · live budget, updated automatically · click the title to join\"},\"timestamp\":\"2026-12-24T07:21:21.000Z\"}",
+      "campaign": {
+        "key": "cr:027d2b59-4d8c-4eb6-b44a-bdd58d94805d",
+        "source": "cr",
+        "id": "027d2b59-4d8c-4eb6-b44a-bdd58d94805d",
+        "title": "Clip a cannabis-science film: $1.50 per 1K views",
+        "brand": "Justin Hartfield",
+        "logo": "https://crusercontent.com/organizations/25effd90-d589-4213-9b8e-2befa58712b4/logo/e361d722-1ff4-4ba7-8766-b1bae54eba00.webp",
+        "image": "https://crusercontent.com/25effd90-d589-4213-9b8e-2befa58712b4/campaigns/thumbnails/2c3bb48b-c69b-4781-8bd8-de4dffdf9cd4.webp",
+        "url": "https://contentrewards.com/c/campaigns/027d2b59-4d8c-4eb6-b44a-bdd58d94805d",
+        "description": "Cut 15-60 second vertical clips from my 15-minute film on why people smoke weed every day: running low before your first joint, smoking vs. eating, omega-3s, and the 4-week test. $1.50 per 1K views on YouTube Shorts and Instagram, $1.00 on X. From 2,000 views, up to $100 a clip.",
+        "launchedAt": "2026-12-24T07:21:21.000Z",
+        "endsAt": null,
+        "total": 2000,
+        "spent": 390.62,
+        "payout": {
+          "name": "💵 Rate",
+          "value": "$2 / 1K views"
+        },
+        "platforms": [
+          "youtube"
+        ],
+        "category": "Education",
+        "note": null,
+        "open": true
+      }
+    },
+    "cr:16372325-26c7-4171-876b-d345899673f1": {
+      "messageId": "1585923934367522817",
+      "source": "cr",
+      "id": "16372325-26c7-4171-876b-d345899673f1",
+      "hash": "{\"title\":\"16MB Games - Terra Campaign\",\"url\":\"https://contentrewards.com/c/campaigns/16372325-26c7-4171-876b-d345899673f1\",\"color\":9133302,\"author\":{\"name\":\"16MB Games\"},\"description\":\"Can a pocket lighter thaw a frozen moon? Can one drop turn Mars green? Pick a game on 16MBgames.com, record your own gameplay and show us how far a tiny tool can take you. Play for free in your browser. No download or account needed.\",\"fields\":[{\"name\":\"💵 Rate\",\"value\":\"$1 / 1K views\",\"inline\":true},{\"name\":\"💰 Budget left\",\"value\":\"$622 of $1K (62% left)\",\"inline\":true},{\"name\":\"📱 Platforms\",\"value\":\"Instagram, YouTube\",\"inline\":true},{\"name\":\"🏷️ Category\",\"value\":\"Gaming\",\"inline\":true}],\"image\":{\"url\":\"https://crusercontent.com/08ce3dbb-2beb-4b4e-b88d-d7abe9d39a31/campaigns/thumbnails/529133d3-dcd3-4abf-aa44-7d2fac0627b2.webp\"},\"footer\":{\"text\":\"Content Rewards · live budget, updated automatically · click the title to join\"},\"timestamp\":\"2026-12-24T10:30:20.000Z\"}",
+      "campaign": {
+        "key": "cr:16372325-26c7-4171-876b-d345899673f1",
+        "source": "cr",
+        "id": "16372325-26c7-4171-876b-d345899673f1",
+        "title": "16MB Games - Terra Campaign",
+        "brand": "16MB Games",
+        "logo": null,
+        "image": "https://crusercontent.com/08ce3dbb-2beb-4b4e-b88d-d7abe9d39a31/campaigns/thumbnails/529133d3-dcd3-4abf-aa44-7d2fac0627b2.webp",
+        "url": "https://contentrewards.com/c/campaigns/16372325-26c7-4171-876b-d345899673f1",
+        "description": "Can a pocket lighter thaw a frozen moon? Can one drop turn Mars green? Pick a game on 16MBgames.com, record your own gameplay and show us how far a tiny tool can take you. Play for free in your browser. No download or account needed.",
+        "launchedAt": "2026-12-24T10:30:20.000Z",
+        "endsAt": null,
+        "total": 1000,
+        "spent": 377.53,
+        "payout": {
+          "name": "💵 Rate",
+          "value": "$1 / 1K views"
+        },
+        "platforms": [
+          "instagram",
+          "youtube"
+        ],
+        "category": "Gaming",
+        "note": null,
+        "open": true
+      }
+    },
+    "cr:4e4d33a8-0513-4066-90e0-6adb05b9c621": {
+      "messageId": "1585923943762501665",
+      "source": "cr",
+      "id": "4e4d33a8-0513-4066-90e0-6adb05b9c621",
+      "hash": "{\"title\":\"Blind Dating Show - $3000 \",\"url\":\"https://contentrewards.com/c/campaigns/4e4d33a8-0513-4066-90e0-6adb05b9c621\",\"color\":9133302,\"author\":{\"name\":\"CLIP IT UP\",\"icon_url\":\"https://crusercontent.com/organizations/24bc54bf-467b-56aa-81e8-3af22ebceddf/logo/24bc54bf-467b-56aa-81e8-3af22ebceddf.3c81dd3dc4.png\"},\"description\":\"Get paid to turn the best moments from our real-life dating show into short-form clips. Share funny interactions, unexpected reactions and standout personalities while directing viewers to the creator's official profiles.\\n\\nCampaign budget: $3,000 | Rate: $0.60 per 1,000 eligible views\",\"fields\":[{\"name\":\"💵 Rate\",\"value\":\"$0.60 / 1K views\",\"inline\":true},{\"name\":\"💰 Budget left\",\"value\":\"$2.2K of $3K (75% left)\",\"inline\":true},{\"name\":\"📱 Platforms\",\"value\":\"Instagram, TikTok\",\"inline\":true},{\"name\":\"🏷️ Category\",\"value\":\"Relationships & Dating, Lifestyle\",\"inline\":true}],\"image\":{\"url\":\"https://crusercontent.com/24bc54bf-467b-56aa-81e8-3af22ebceddf/campaigns/thumbnails/f725a546-095c-43de-bd1c-dbe678c92327.webp\"},\"footer\":{\"text\":\"Content Rewards · live budget, updated automatically · click the title to join\"},\"timestamp\":\"2026-12-24T13:43:49.000Z\"}",
+      "campaign": {
+        "key": "cr:4e4d33a8-0513-4066-90e0-6adb05b9c621",
+        "source": "cr",
+        "id": "4e4d33a8-0513-4066-90e0-6adb05b9c621",
+        "title": "Blind Dating Show - $3000 ",
+        "brand": "CLIP IT UP",
+        "logo": "https://crusercontent.com/organizations/24bc54bf-467b-56aa-81e8-3af22ebceddf/logo/24bc54bf-467b-56aa-81e8-3af22ebceddf.3c81dd3dc4.png",
+        "image": "https://crusercontent.com/24bc54bf-467b-56aa-81e8-3af22ebceddf/campaigns/thumbnails/f725a546-095c-43de-bd1c-dbe678c92327.webp",
+        "url": "https://contentrewards.com/c/campaigns/4e4d33a8-0513-4066-90e0-6adb05b9c621",
+        "description": "Get paid to turn the best moments from our real-life dating show into short-form clips. Share funny interactions, unexpected reactions and standout personalities while directing viewers to the creator's official profiles.\n\nCampaign budget: $3,000 | Rate: $0.60 per 1,000 eligible views",
+        "launchedAt": "2026-12-24T13:43:49.000Z",
+        "endsAt": null,
+        "total": 3000,
+        "spent": 761.28,
+        "payout": {
+          "name": "💵 Rate",
+          "value": "$0.60 / 1K views"
+        },
+        "platforms": [
+          "instagram",
+          "tiktok"
+        ],
+        "category": "Relationships & Dating, Lifestyle",
+        "note": null,
+        "open": true
+      }
+    },
+    "cr:18a8213e-7e3f-4d13-a532-2cead64c2ebd": {
+      "messageId": "1585923946593783890",
+      "source": "cr",
+      "id": "18a8213e-7e3f-4d13-a532-2cead64c2ebd",
+      "hash": "{\"title\":\"Skin.Club CS2 Clipping\",\"url\":\"https://contentrewards.com/c/campaigns/18a8213e-7e3f-4d13-a532-2cead64c2ebd\",\"color\":9133302,\"author\":{\"name\":\"ClipLaunch\",\"icon_url\":\"https://crusercontent.com/organizations/43893b4f-434d-549b-9037-4f1c62984ff2/logo/b467c12e-19de-4ec5-a9c0-a6505c552ace.webp\"},\"description\":\"Clip funny moments, insane plays, streamer reactions and relatable Counter-Strike 2 memes for Skin.Club! Create entertaining content that reaches adult CS2 fans, grows brand awareness and introduces new users to Skin.Club.\",\"fields\":[{\"name\":\"💵 Rate\",\"value\":\"$0.50 / 1K views\",\"inline\":true},{\"name\":\"💰 Budget left\",\"value\":\"$3.2K of $3.5K (91% left)\",\"inline\":true},{\"name\":\"📱 Platforms\",\"value\":\"Instagram, TikTok, YouTube\",\"inline\":true},{\"name\":\"🏷️ Category\",\"value\":\"Gaming\",\"inline\":true}],\"image\":{\"url\":\"https://crusercontent.com/43893b4f-434d-549b-9037-4f1c62984ff2/campaigns/thumbnails/6926b6bf-ca72-4f7f-a5cd-ab316f03a938.webp\"},\"footer\":{\"text\":\"Content Rewards · live budget, updated automatically · click the title to join\"},\"timestamp\":\"2026-12-24T13:59:55.000Z\"}",
+      "campaign": {
+        "key": "cr:18a8213e-7e3f-4d13-a532-2cead64c2ebd",
+        "source": "cr",
+        "id": "18a8213e-7e3f-4d13-a532-2cead64c2ebd",
+        "title": "Skin.Club CS2 Clipping",
+        "brand": "ClipLaunch",
+        "logo": "https://crusercontent.com/organizations/43893b4f-434d-549b-9037-4f1c62984ff2/logo/b467c12e-19de-4ec5-a9c0-a6505c552ace.webp",
+        "image": "https://crusercontent.com/43893b4f-434d-549b-9037-4f1c62984ff2/campaigns/thumbnails/6926b6bf-ca72-4f7f-a5cd-ab316f03a938.webp",
+        "url": "https://contentrewards.com/c/campaigns/18a8213e-7e3f-4d13-a532-2cead64c2ebd",
+        "description": "Clip funny moments, insane plays, streamer reactions and relatable Counter-Strike 2 memes for Skin.Club! Create entertaining content that reaches adult CS2 fans, grows brand awareness and introduces new users to Skin.Club.",
+        "launchedAt": "2026-12-24T13:59:55.000Z",
+        "endsAt": null,
+        "total": 3500,
+        "spent": 302.51,
+        "payout": {
+          "name": "💵 Rate",
+          "value": "$0.50 / 1K views"
+        },
+        "platforms": [
+          "instagram",
+          "tiktok",
+          "youtube"
+        ],
+        "category": "Gaming",
+        "note": null,
+        "open": true
+      }
+    },
+    "cr:736e22e1-bc63-4ff7-b6d2-679db5414744": {
+      "messageId": "1585923948514770986",
+      "source": "cr",
+      "id": "736e22e1-bc63-4ff7-b6d2-679db5414744",
+      "hash": "{\"title\":\"COINBASE x LEAGUE OF LEGENDS - Mundo Dodgeball\",\"url\":\"https://contentrewards.com/c/campaigns/736e22e1-bc63-4ff7-b6d2-679db5414744\",\"color\":9133302,\"author\":{\"name\":\"ClipHaus\",\"icon_url\":\"https://crusercontent.com/organizations/a5a5c8c5-60eb-5ecd-b1de-31ccc32e1b30/logo/a5a5c8c5-60eb-5ecd-b1de-31ccc32e1b30.525ee70a4b.jpg\"},\"description\":\"Create entertaining League of Legends clips featuring Coinbase’s Mundo Dodgeball challenge! Turn hilarious creator reactions, insane dodges, competitive moments and unexpected plays into viral gaming edits.\",\"fields\":[{\"name\":\"💵 Rate\",\"value\":\"$1 / 1K views\",\"inline\":true},{\"name\":\"💰 Budget left\",\"value\":\"$3.9K of $10K (39% left)\",\"inline\":true},{\"name\":\"📱 Platforms\",\"value\":\"Instagram, TikTok, YouTube\",\"inline\":true},{\"name\":\"🏷️ Category\",\"value\":\"Gaming\",\"inline\":true}],\"image\":{\"url\":\"https://crusercontent.com/a5a5c8c5-60eb-5ecd-b1de-31ccc32e1b30/campaigns/thumbnails/3314bdee-b495-442b-a02d-85d83f693d89.webp\"},\"footer\":{\"text\":\"Content Rewards · live budget, updated automatically · click the title to join\"},\"timestamp\":\"2026-12-24T14:17:52.000Z\"}",
+      "campaign": {
+        "key": "cr:736e22e1-bc63-4ff7-b6d2-679db5414744",
+        "source": "cr",
+        "id": "736e22e1-bc63-4ff7-b6d2-679db5414744",
+        "title": "COINBASE x LEAGUE OF LEGENDS - Mundo Dodgeball",
+        "brand": "ClipHaus",
+        "logo": "https://crusercontent.com/organizations/a5a5c8c5-60eb-5ecd-b1de-31ccc32e1b30/logo/a5a5c8c5-60eb-5ecd-b1de-31ccc32e1b30.525ee70a4b.jpg",
+        "image": "https://crusercontent.com/a5a5c8c5-60eb-5ecd-b1de-31ccc32e1b30/campaigns/thumbnails/3314bdee-b495-442b-a02d-85d83f693d89.webp",
+        "url": "https://contentrewards.com/c/campaigns/736e22e1-bc63-4ff7-b6d2-679db5414744",
+        "description": "Create entertaining League of Legends clips featuring Coinbase’s Mundo Dodgeball challenge! Turn hilarious creator reactions, insane dodges, competitive moments and unexpected plays into viral gaming edits.",
+        "launchedAt": "2026-12-24T14:17:52.000Z",
+        "endsAt": null,
+        "total": 10000,
+        "spent": 6057.31,
+        "payout": {
+          "name": "💵 Rate",
+          "value": "$1 / 1K views"
+        },
+        "platforms": [
+          "instagram",
+          "tiktok",
+          "youtube"
+        ],
+        "category": "Gaming",
+        "note": null,
+        "open": true
+      }
+    },
+    "vyro:6b2d3aa2647b2bc77c2e2f70": {
+      "messageId": "1585923954051121274",
+      "source": "vyro",
+      "id": "6b2d3aa2647b2bc77c2e2f70",
+      "hash": "{\"title\":\"Post Run High\",\"url\":\"https://vyro.com/campaigns/straightiolab-J4y7fjKM\",\"color\":2278750,\"author\":{\"name\":\"iHeartPodcasts\",\"icon_url\":\"https://cdn.vyro.com/aH6ZDEWV/$aH6ZDEWV.png\"},\"description\":\"\",\"fields\":[{\"name\":\"💵 Payout\",\"value\":\"See campaign\",\"inline\":true},{\"name\":\"💰 Budget left\",\"value\":\"$2.1K of $4.4K (47% left)\",\"inline\":true},{\"name\":\"📱 Platforms\",\"value\":\"YouTube, TikTok, Instagram\",\"inline\":true},{\"name\":\"⏳ Ends\",\"value\":\"<t:1799330400:R>\",\"inline\":true},{\"name\":\"📝 Note\",\"value\":\"Language: EN\",\"inline\":true}],\"footer\":{\"text\":\"Vyro · live budget, updated automatically · click the title to join\"},\"timestamp\":\"2026-12-24T15:42:11.309Z\"}",
+      "campaign": {
+        "key": "vyro:6b2d3aa2647b2bc77c2e2f70",
+        "source": "vyro",
+        "id": "6b2d3aa2647b2bc77c2e2f70",
+        "title": "Post Run High",
+        "brand": "iHeartPodcasts",
+        "logo": "https://cdn.vyro.com/aH6ZDEWV/$aH6ZDEWV.png",
+        "image": null,
+        "url": "https://vyro.com/campaigns/straightiolab-J4y7fjKM",
+        "description": null,
+        "launchedAt": "2026-12-24T15:42:11.309Z",
+        "endsAt": "2027-01-07T14:00:00.000Z",
+        "total": 4375,
+        "spent": 2299.08,
+        "payout": {
+          "name": "💵 Payout",
+          "value": "See campaign"
+        },
+        "platforms": [
+          "youtube",
+          "tiktok",
+          "instagram"
+        ],
+        "category": null,
+        "note": "Language: EN",
+        "open": true
+      }
+    },
+    "cr:778eff52-25a2-4ff2-a8d1-bb396ab645c9": {
+      "messageId": "1585923965325676635",
+      "source": "cr",
+      "id": "778eff52-25a2-4ff2-a8d1-bb396ab645c9",
+      "hash": "{\"title\":\"Santa Cruz Medicinals Clipping\",\"url\":\"https://contentrewards.com/c/campaigns/778eff52-25a2-4ff2-a8d1-bb396ab645c9\",\"color\":9133302,\"author\":{\"name\":\"VitaClips\",\"icon_url\":\"https://crusercontent.com/organizations/513b8a7e-dc9a-5df0-9c02-ba741f54471d/logo/513b8a7e-dc9a-5df0-9c02-ba741f54471d.fd8087db58.png\"},\"description\":\"This campaign is for creating viral clips from Santa Cruz Medicinals recent long form content. See the Clipper Brief & Rules Document for Full Details.\",\"fields\":[{\"name\":\"💵 Rate\",\"value\":\"$1 / 1K views\",\"inline\":true},{\"name\":\"💰 Budget left\",\"value\":\"$3.1K of $14K (23% left)\",\"inline\":true},{\"name\":\"📱 Platforms\",\"value\":\"Instagram, TikTok, YouTube\",\"inline\":true},{\"name\":\"🏷️ Category\",\"value\":\"Lifestyle\",\"inline\":true}],\"image\":{\"url\":\"https://crusercontent.com/513b8a7e-dc9a-5df0-9c02-ba741f54471d/campaigns/thumbnails/c8b12c4e-378b-4495-8596-5ba93d76fcf0.webp\"},\"footer\":{\"text\":\"Content Rewards · live budget, updated automatically · click the title to join\"},\"timestamp\":\"2026-12-24T22:04:22.000Z\"}",
+      "campaign": {
+        "key": "cr:778eff52-25a2-4ff2-a8d1-bb396ab645c9",
+        "source": "cr",
+        "id": "778eff52-25a2-4ff2-a8d1-bb396ab645c9",
+        "title": "Santa Cruz Medicinals Clipping",
+        "brand": "VitaClips",
+        "logo": "https://crusercontent.com/organizations/513b8a7e-dc9a-5df0-9c02-ba741f54471d/logo/513b8a7e-dc9a-5df0-9c02-ba741f54471d.fd8087db58.png",
+        "image": "https://crusercontent.com/513b8a7e-dc9a-5df0-9c02-ba741f54471d/campaigns/thumbnails/c8b12c4e-378b-4495-8596-5ba93d76fcf0.webp",
+        "url": "https://contentrewards.com/c/campaigns/778eff52-25a2-4ff2-a8d1-bb396ab645c9",
+        "description": "This campaign is for creating viral clips from Santa Cruz Medicinals recent long form content. See the Clipper Brief & Rules Document for Full Details.",
+        "launchedAt": "2026-12-24T22:04:22.000Z",
+        "endsAt": null,
+        "total": 13888,
+        "spent": 10741.71,
+        "payout": {
+          "name": "💵 Rate",
+          "value": "$1 / 1K views"
+        },
+        "platforms": [
+          "instagram",
+          "tiktok",
+          "youtube"
+        ],
+        "category": "Lifestyle",
+        "note": null,
+        "open": true
+      }
+    },
+    "cr:18894f79-eb6f-4d22-a7a5-79ca709ab206": {
+      "messageId": "1585924038541451366",
+      "source": "cr",
+      "id": "18894f79-eb6f-4d22-a7a5-79ca709ab206",
+      "hash": "{\"title\":\"xChocoBars, JoshSeki & Astabush Gaming Campaign\",\"url\":\"https://contentrewards.com/c/campaigns/18894f79-eb6f-4d22-a7a5-79ca709ab206\",\"color\":9133302,\"author\":{\"name\":\"Reach\",\"icon_url\":\"https://crusercontent.com/organizations/fe520411-733d-5812-a383-b56f9575d049/logo/fe520411-733d-5812-a383-b56f9575d049.05c048630f.png\"},\"description\":\"Get paid to clip xChocoBars, JoshSeki and Astabush playing Fortnite. Content can be taken from their stream on December 22nd at 12 PM PST, and the VOD, linked under resources.\\n\\nRead the Rules and Requirements here: https://reachclipping.whop.site/brief/oqkg8cLT94qhzdJMWDdt8CHg\",\"fields\":[{\"name\":\"💵 Rate\",\"value\":\"$1 / 1K views\",\"inline\":true},{\"name\":\"💰 Budget left\",\"value\":\"$3.4K of $4K (86% left)\",\"inline\":true},{\"name\":\"📱 Platforms\",\"value\":\"Instagram, TikTok, X, YouTube\",\"inline\":true},{\"name\":\"🏷️ Category\",\"value\":\"Streamer, Personal Brand\",\"inline\":true}],\"image\":{\"url\":\"https://crusercontent.com/fe520411-733d-5812-a383-b56f9575d049/campaigns/thumbnails/b282bbd7-335c-453d-915a-527981d0d75e.webp\"},\"footer\":{\"text\":\"Content Rewards · live budget, updated automatically · click the title to join\"},\"timestamp\":\"2026-12-22T19:54:51.000Z\"}",
+      "campaign": {
+        "key": "cr:18894f79-eb6f-4d22-a7a5-79ca709ab206",
+        "source": "cr",
+        "id": "18894f79-eb6f-4d22-a7a5-79ca709ab206",
+        "title": "xChocoBars, JoshSeki & Astabush Gaming Campaign",
+        "brand": "Reach",
+        "logo": "https://crusercontent.com/organizations/fe520411-733d-5812-a383-b56f9575d049/logo/fe520411-733d-5812-a383-b56f9575d049.05c048630f.png",
+        "image": "https://crusercontent.com/fe520411-733d-5812-a383-b56f9575d049/campaigns/thumbnails/b282bbd7-335c-453d-915a-527981d0d75e.webp",
+        "url": "https://contentrewards.com/c/campaigns/18894f79-eb6f-4d22-a7a5-79ca709ab206",
+        "description": "Get paid to clip xChocoBars, JoshSeki and Astabush playing Fortnite. Content can be taken from their stream on December 22nd at 12 PM PST, and the VOD, linked under resources.\n\nRead the Rules and Requirements here: https://reachclipping.whop.site/brief/oqkg8cLT94qhzdJMWDdt8CHg",
+        "launchedAt": "2026-12-22T19:54:51.000Z",
+        "endsAt": null,
+        "total": 4000,
+        "spent": 562.34,
+        "payout": {
+          "name": "💵 Rate",
+          "value": "$1 / 1K views"
+        },
+        "platforms": [
+          "instagram",
+          "tiktok",
+          "x",
+          "youtube"
+        ],
+        "category": "Streamer, Personal Brand",
+        "note": null,
+        "open": true
+      }
+    },
+    "cr:d78d79f2-7a10-483e-94eb-4d2a6f5771a5": {
+      "messageId": "1585924043108913236",
+      "source": "cr",
+      "id": "d78d79f2-7a10-483e-94eb-4d2a6f5771a5",
+      "hash": "{\"title\":\"Rascals Diapers - Real Parenting Clipping\",\"url\":\"https://contentrewards.com/c/campaigns/d78d79f2-7a10-483e-94eb-4d2a6f5771a5\",\"color\":9133302,\"author\":{\"name\":\"Clipping Culture\",\"icon_url\":\"https://crusercontent.com/organizations/a581a2a2-b79c-5f3c-b374-bab179ed49dc/logo/a581a2a2-b79c-5f3c-b374-bab179ed49dc.1e1267ba82.jpg\"},\"description\":\"Clip Rascals videos and post them on TikTok or Instagram.\\nPut a hook line on screen in the first 2 seconds.\\n\",\"fields\":[{\"name\":\"💵 Rate\",\"value\":\"$2 / 1K views\",\"inline\":true},{\"name\":\"💰 Budget left\",\"value\":\"$11K of $11K (100% left)\",\"inline\":true},{\"name\":\"📱 Platforms\",\"value\":\"Instagram, TikTok\",\"inline\":true},{\"name\":\"🏷️ Category\",\"value\":\"Entertainment\",\"inline\":true}],\"image\":{\"url\":\"https://crusercontent.com/a581a2a2-b79c-5f3c-b374-bab179ed49dc/campaigns/thumbnails/ae61b82c-fe5c-4fc9-a5ef-621bc4871116.webp\"},\"footer\":{\"text\":\"Content Rewards · live budget, updated automatically · click the title to join\"},\"timestamp\":\"2026-12-22T21:36:34.000Z\"}",
+      "campaign": {
+        "key": "cr:d78d79f2-7a10-483e-94eb-4d2a6f5771a5",
+        "source": "cr",
+        "id": "d78d79f2-7a10-483e-94eb-4d2a6f5771a5",
+        "title": "Rascals Diapers - Real Parenting Clipping",
+        "brand": "Clipping Culture",
+        "logo": "https://crusercontent.com/organizations/a581a2a2-b79c-5f3c-b374-bab179ed49dc/logo/a581a2a2-b79c-5f3c-b374-bab179ed49dc.1e1267ba82.jpg",
+        "image": "https://crusercontent.com/a581a2a2-b79c-5f3c-b374-bab179ed49dc/campaigns/thumbnails/ae61b82c-fe5c-4fc9-a5ef-621bc4871116.webp",
+        "url": "https://contentrewards.com/c/campaigns/d78d79f2-7a10-483e-94eb-4d2a6f5771a5",
+        "description": "Clip Rascals videos and post them on TikTok or Instagram.\nPut a hook line on screen in the first 2 seconds.\n",
+        "launchedAt": "2026-12-22T21:36:34.000Z",
+        "endsAt": null,
+        "total": 10500,
+        "spent": 0,
+        "payout": {
+          "name": "💵 Rate",
+          "value": "$2 / 1K views"
+        },
+        "platforms": [
+          "instagram",
+          "tiktok"
+        ],
+        "category": "Entertainment",
+        "note": null,
+        "open": true
+      }
+    },
+    "cr:30f764cb-d3c2-4543-82a8-2ebc385f14d5": {
+      "messageId": "1585924045008806000",
+      "source": "cr",
+      "id": "30f764cb-d3c2-4543-82a8-2ebc385f14d5",
+      "hash": "{\"title\":\"BABEL - AKIRA | Caption Memes, Film/TV Edits\",\"url\":\"https://contentrewards.com/c/campaigns/30f764cb-d3c2-4543-82a8-2ebc385f14d5\",\"color\":9133302,\"author\":{\"name\":\"Artist Influence\",\"icon_url\":\"https://crusercontent.com/organizations/8caa4416-8b1b-5ec8-8fe0-6593859bb2d3/logo/8caa4416-8b1b-5ec8-8fe0-6593859bb2d3.2f79fc627a.png\"},\"description\":\"Get paid per view to clip BABEL's \\\"AKIRA where is my soul\\\" on TikTok + IG. Relatable caption memes first, plus emotional film/TV edits with no dialogue. Land the reaction on the drop, 3 seconds in. TikTok is the priority. Multiple posts allowed. Read brief below. Max Payout $200+\",\"fields\":[{\"name\":\"💵 Rate\",\"value\":\"$1 / 1K views\",\"inline\":true},{\"name\":\"💰 Budget left\",\"value\":\"$1.1K of $1.3K (85% left)\",\"inline\":true},{\"name\":\"📱 Platforms\",\"value\":\"Instagram, TikTok\",\"inline\":true},{\"name\":\"🏷️ Category\",\"value\":\"Music\",\"inline\":true}],\"image\":{\"url\":\"https://crusercontent.com/8caa4416-8b1b-5ec8-8fe0-6593859bb2d3/campaigns/thumbnails/588f4ba7-d41f-48f8-b2ec-cecbeaa3818d.webp\"},\"footer\":{\"text\":\"Content Rewards · live budget, updated automatically · click the title to join\"},\"timestamp\":\"2026-12-22T22:01:20.000Z\"}",
+      "campaign": {
+        "key": "cr:30f764cb-d3c2-4543-82a8-2ebc385f14d5",
+        "source": "cr",
+        "id": "30f764cb-d3c2-4543-82a8-2ebc385f14d5",
+        "title": "BABEL - AKIRA | Caption Memes, Film/TV Edits",
+        "brand": "Artist Influence",
+        "logo": "https://crusercontent.com/organizations/8caa4416-8b1b-5ec8-8fe0-6593859bb2d3/logo/8caa4416-8b1b-5ec8-8fe0-6593859bb2d3.2f79fc627a.png",
+        "image": "https://crusercontent.com/8caa4416-8b1b-5ec8-8fe0-6593859bb2d3/campaigns/thumbnails/588f4ba7-d41f-48f8-b2ec-cecbeaa3818d.webp",
+        "url": "https://contentrewards.com/c/campaigns/30f764cb-d3c2-4543-82a8-2ebc385f14d5",
+        "description": "Get paid per view to clip BABEL's \"AKIRA where is my soul\" on TikTok + IG. Relatable caption memes first, plus emotional film/TV edits with no dialogue. Land the reaction on the drop, 3 seconds in. TikTok is the priority. Multiple posts allowed. Read brief below. Max Payout $200+",
+        "launchedAt": "2026-12-22T22:01:20.000Z",
+        "endsAt": null,
+        "total": 1250,
+        "spent": 182.47,
+        "payout": {
+          "name": "💵 Rate",
+          "value": "$1 / 1K views"
+        },
+        "platforms": [
+          "instagram",
+          "tiktok"
+        ],
+        "category": "Music",
+        "note": null,
+        "open": true
+      }
+    },
+    "cr:78cc0f5b-6c98-43b1-b7d1-09ac01142b8c": {
+      "messageId": "1585924054240596009",
+      "source": "cr",
+      "id": "78cc0f5b-6c98-43b1-b7d1-09ac01142b8c",
+      "hash": "{\"title\":\"Cartel Prezzy - Been Had Motion\",\"url\":\"https://contentrewards.com/c/campaigns/78cc0f5b-6c98-43b1-b7d1-09ac01142b8c\",\"color\":9133302,\"author\":{\"name\":\"Cartel Prezzy\"},\"description\":\"Post TikToks, Reels & Shorts using Cartel Prezzy's \\\"Been Had Motion\\\" as the official sound. Miami trap energy: car edits, gym, flex, POV memes, sports highlights, or clips from his reels. Get paid per 1K views. Official sound required; tag @cartelprezzy when using his footage.\",\"fields\":[{\"name\":\"💵 Rate\",\"value\":\"$1.50 / 1K views\",\"inline\":true},{\"name\":\"💰 Budget left\",\"value\":\"$565 of $1K (57% left)\",\"inline\":true},{\"name\":\"📱 Platforms\",\"value\":\"Instagram, TikTok, YouTube\",\"inline\":true},{\"name\":\"🏷️ Category\",\"value\":\"Hip-Hop & Rap, Music\",\"inline\":true}],\"image\":{\"url\":\"https://crusercontent.com/abbef629-35fe-40c9-b000-e6cace423ecd/campaigns/thumbnails/c28c5be6-026c-4e48-9640-860b6130e64c.webp\"},\"footer\":{\"text\":\"Content Rewards · live budget, updated automatically · click the title to join\"},\"timestamp\":\"2026-12-23T05:44:37.000Z\"}",
+      "campaign": {
+        "key": "cr:78cc0f5b-6c98-43b1-b7d1-09ac01142b8c",
+        "source": "cr",
+        "id": "78cc0f5b-6c98-43b1-b7d1-09ac01142b8c",
+        "title": "Cartel Prezzy - Been Had Motion",
+        "brand": "Cartel Prezzy",
+        "logo": null,
+        "image": "https://crusercontent.com/abbef629-35fe-40c9-b000-e6cace423ecd/campaigns/thumbnails/c28c5be6-026c-4e48-9640-860b6130e64c.webp",
+        "url": "https://contentrewards.com/c/campaigns/78cc0f5b-6c98-43b1-b7d1-09ac01142b8c",
+        "description": "Post TikToks, Reels & Shorts using Cartel Prezzy's \"Been Had Motion\" as the official sound. Miami trap energy: car edits, gym, flex, POV memes, sports highlights, or clips from his reels. Get paid per 1K views. Official sound required; tag @cartelprezzy when using his footage.",
+        "launchedAt": "2026-12-23T05:44:37.000Z",
+        "endsAt": null,
+        "total": 1000,
+        "spent": 434.68,
+        "payout": {
+          "name": "💵 Rate",
+          "value": "$1.50 / 1K views"
+        },
+        "platforms": [
+          "instagram",
+          "tiktok",
+          "youtube"
+        ],
+        "category": "Hip-Hop & Rap, Music",
+        "note": null,
+        "open": true
+      }
+    },
+    "cr:32ed6e76-8908-4c67-a3b4-bf4b1983ed4a": {
+      "messageId": "1585924058489561230",
+      "source": "cr",
+      "id": "32ed6e76-8908-4c67-a3b4-bf4b1983ed4a",
+      "hash": "{\"title\":\"Kitsch x Friends of Normie\",\"url\":\"https://contentrewards.com/c/campaigns/32ed6e76-8908-4c67-a3b4-bf4b1983ed4a\",\"color\":9133302,\"author\":{\"name\":\"Clip Farm\",\"icon_url\":\"https://crusercontent.com/organizations/07f11898-4a1a-5b98-a340-ca5b8b7d83ba/logo/07f11898-4a1a-5b98-a340-ca5b8b7d83ba.f54412cc33.png\"},\"description\":\"Kitsch is a beauty brand. Their new Kitsch Kittens drop helps rescue cats find homes. Clip the podcast. Show Kitsch. Earn money for every view.\\n\",\"fields\":[{\"name\":\"💵 Rate\",\"value\":\"$1.50 / 1K views\",\"inline\":true},{\"name\":\"💰 Budget left\",\"value\":\"$4.8K of $10K (48% left)\",\"inline\":true},{\"name\":\"📱 Platforms\",\"value\":\"Instagram, TikTok, YouTube\",\"inline\":true},{\"name\":\"🏷️ Category\",\"value\":\"Entertainment\",\"inline\":true}],\"image\":{\"url\":\"https://crusercontent.com/07f11898-4a1a-5b98-a340-ca5b8b7d83ba/campaigns/thumbnails/f0cd90c1-7d12-445b-8994-63942da5daf1.webp\"},\"footer\":{\"text\":\"Content Rewards · live budget, updated automatically · click the title to join\"},\"timestamp\":\"2026-12-23T13:35:10.000Z\"}",
+      "campaign": {
+        "key": "cr:32ed6e76-8908-4c67-a3b4-bf4b1983ed4a",
+        "source": "cr",
+        "id": "32ed6e76-8908-4c67-a3b4-bf4b1983ed4a",
+        "title": "Kitsch x Friends of Normie",
+        "brand": "Clip Farm",
+        "logo": "https://crusercontent.com/organizations/07f11898-4a1a-5b98-a340-ca5b8b7d83ba/logo/07f11898-4a1a-5b98-a340-ca5b8b7d83ba.f54412cc33.png",
+        "image": "https://crusercontent.com/07f11898-4a1a-5b98-a340-ca5b8b7d83ba/campaigns/thumbnails/f0cd90c1-7d12-445b-8994-63942da5daf1.webp",
+        "url": "https://contentrewards.com/c/campaigns/32ed6e76-8908-4c67-a3b4-bf4b1983ed4a",
+        "description": "Kitsch is a beauty brand. Their new Kitsch Kittens drop helps rescue cats find homes. Clip the podcast. Show Kitsch. Earn money for every view.\n",
+        "launchedAt": "2026-12-23T13:35:10.000Z",
+        "endsAt": null,
+        "total": 10000,
+        "spent": 5179.1,
+        "payout": {
+          "name": "💵 Rate",
+          "value": "$1.50 / 1K views"
+        },
+        "platforms": [
+          "instagram",
+          "tiktok",
+          "youtube"
+        ],
+        "category": "Entertainment",
+        "note": null,
+        "open": true
+      }
+    },
+    "cr:90fbfd06-d590-4533-93b5-426e8811ea3c": {
+      "messageId": "1585924060670599169",
+      "source": "cr",
+      "id": "90fbfd06-d590-4533-93b5-426e8811ea3c",
+      "hash": "{\"title\":\"GILDED Private Members' Club app\",\"url\":\"https://contentrewards.com/c/campaigns/90fbfd06-d590-4533-93b5-426e8811ea3c\",\"color\":9133302,\"author\":{\"name\":\"Gilded\",\"icon_url\":\"https://crusercontent.com/organizations/ef6ccbe3-aa1b-4605-8c54-8cdb5e5fd78a/logo/a0272214-b8ec-4b7b-a5a1-ef565f6bfcfb.webp\"},\"description\":\"Get paid to share content about Gilded, an exclusive private members' club. Repost our ready-made videos, create your own edits, or produce entirely original content. Creative freedom encouraged.\\nTag@gildedtheapp.\\nEarn based on genuine organic Instagram views. US audiences preferred.\",\"fields\":[{\"name\":\"💵 Rate\",\"value\":\"$1 / 1K views\",\"inline\":true},{\"name\":\"💰 Budget left\",\"value\":\"$1K of $1K (100% left)\",\"inline\":true},{\"name\":\"📱 Platforms\",\"value\":\"Instagram\",\"inline\":true},{\"name\":\"🏷️ Category\",\"value\":\"Lifestyle\",\"inline\":true}],\"image\":{\"url\":\"https://crusercontent.com/ef6ccbe3-aa1b-4605-8c54-8cdb5e5fd78a/campaigns/thumbnails/3a0faf82-0dbd-4ccb-8e40-83e0b2c7cad6.webp\"},\"footer\":{\"text\":\"Content Rewards · live budget, updated automatically · click the title to join\"},\"timestamp\":\"2026-12-23T15:30:41.000Z\"}",
+      "campaign": {
+        "key": "cr:90fbfd06-d590-4533-93b5-426e8811ea3c",
+        "source": "cr",
+        "id": "90fbfd06-d590-4533-93b5-426e8811ea3c",
+        "title": "GILDED Private Members' Club app",
+        "brand": "Gilded",
+        "logo": "https://crusercontent.com/organizations/ef6ccbe3-aa1b-4605-8c54-8cdb5e5fd78a/logo/a0272214-b8ec-4b7b-a5a1-ef565f6bfcfb.webp",
+        "image": "https://crusercontent.com/ef6ccbe3-aa1b-4605-8c54-8cdb5e5fd78a/campaigns/thumbnails/3a0faf82-0dbd-4ccb-8e40-83e0b2c7cad6.webp",
+        "url": "https://contentrewards.com/c/campaigns/90fbfd06-d590-4533-93b5-426e8811ea3c",
+        "description": "Get paid to share content about Gilded, an exclusive private members' club. Repost our ready-made videos, create your own edits, or produce entirely original content. Creative freedom encouraged.\nTag@gildedtheapp.\nEarn based on genuine organic Instagram views. US audiences preferred.",
+        "launchedAt": "2026-12-23T15:30:41.000Z",
+        "endsAt": null,
+        "total": 1000,
+        "spent": 0,
+        "payout": {
+          "name": "💵 Rate",
+          "value": "$1 / 1K views"
+        },
+        "platforms": [
+          "instagram"
+        ],
+        "category": "Lifestyle",
+        "note": null,
+        "open": true
+      }
+    },
+    "cr:0649d617-c731-43ea-a825-5860c7e2b59f": {
+      "messageId": "1585924064583749723",
+      "source": "cr",
+      "id": "0649d617-c731-43ea-a825-5860c7e2b59f",
+      "hash": "{\"title\":\"YourRAGE $10,000 Pool Campaign\",\"url\":\"https://contentrewards.com/c/campaigns/0649d617-c731-43ea-a825-5860c7e2b59f\",\"color\":9133302,\"author\":{\"name\":\"Reach\",\"icon_url\":\"https://crusercontent.com/organizations/fe520411-733d-5812-a383-b56f9575d049/logo/fe520411-733d-5812-a383-b56f9575d049.05c048630f.png\"},\"description\":\"Clip YourRAGE and get paid from the pool! For the next 30 days, turn Rage's streams and social posts into short-form content for TikTok, Instagram Reels, YouTube Shorts and X.\\n\\nRead the Rules & Requirements here: https://reachclipping.whop.site/brief/He88OtOXA7F1hy5AtJTq6tB0\",\"fields\":[{\"name\":\"🏆 Prize pool\",\"value\":\"$10K, split among top clippers\",\"inline\":true},{\"name\":\"💰 Budget left\",\"value\":\"$10K of $10K (100% left)\",\"inline\":true},{\"name\":\"📱 Platforms\",\"value\":\"Instagram, TikTok, X, YouTube\",\"inline\":true},{\"name\":\"🏷️ Category\",\"value\":\"Streamer, Personal Brand\",\"inline\":true},{\"name\":\"⏳ Ends\",\"value\":\"<t:1800608400:R>\",\"inline\":true}],\"image\":{\"url\":\"https://crusercontent.com/fe520411-733d-5812-a383-b56f9575d049/campaigns/thumbnails/de32f70f-13ad-43d1-aa40-713248fb8a4e.webp\"},\"footer\":{\"text\":\"Content Rewards · live budget, updated automatically · click the title to join\"},\"timestamp\":\"2026-12-23T16:40:05.000Z\"}",
+      "campaign": {
+        "key": "cr:0649d617-c731-43ea-a825-5860c7e2b59f",
+        "source": "cr",
+        "id": "0649d617-c731-43ea-a825-5860c7e2b59f",
+        "title": "YourRAGE $10,000 Pool Campaign",
+        "brand": "Reach",
+        "logo": "https://crusercontent.com/organizations/fe520411-733d-5812-a383-b56f9575d049/logo/fe520411-733d-5812-a383-b56f9575d049.05c048630f.png",
+        "image": "https://crusercontent.com/fe520411-733d-5812-a383-b56f9575d049/campaigns/thumbnails/de32f70f-13ad-43d1-aa40-713248fb8a4e.webp",
+        "url": "https://contentrewards.com/c/campaigns/0649d617-c731-43ea-a825-5860c7e2b59f",
+        "description": "Clip YourRAGE and get paid from the pool! For the next 30 days, turn Rage's streams and social posts into short-form content for TikTok, Instagram Reels, YouTube Shorts and X.\n\nRead the Rules & Requirements here: https://reachclipping.whop.site/brief/He88OtOXA7F1hy5AtJTq6tB0",
+        "launchedAt": "2026-12-23T16:40:05.000Z",
+        "endsAt": "2027-01-22T09:00:00.000Z",
+        "total": 10000,
+        "spent": 0,
+        "payout": {
+          "name": "🏆 Prize pool",
+          "value": "$10K, split among top clippers"
+        },
+        "platforms": [
+          "instagram",
+          "tiktok",
+          "x",
+          "youtube"
+        ],
+        "category": "Streamer, Personal Brand",
+        "note": null,
+        "open": true
+      }
+    },
+    "cr:c3a2234d-db40-409b-bc28-906c422ba4ca": {
+      "messageId": "1585926554951884813",
+      "source": "cr",
+      "id": "c3a2234d-db40-409b-bc28-906c422ba4ca",
+      "hash": "{\"title\":\"Sara Landry - Feel4U | Movie, Anime, Rave, LIVE\",\"url\":\"https://contentrewards.com/c/campaigns/c3a2234d-db40-409b-bc28-906c422ba4ca\",\"color\":9133302,\"author\":{\"name\":\"Artist Influence\",\"icon_url\":\"https://crusercontent.com/organizations/8caa4416-8b1b-5ec8-8fe0-6593859bb2d3/logo/8caa4416-8b1b-5ec8-8fe0-6593859bb2d3.2f79fc627a.png\"},\"description\":\"Get paid per view to edit Sara Landry's hard techno track \\\"Feel 4 U\\\" on TikTok + IG. Scene edits (film, anime, sports, fashion), rave POV memes, live crowd + booth footage from our Dropbox, and music-page posts. Land your biggest moment on the drop. Read brief. Max Payout $200+\",\"fields\":[{\"name\":\"💵 Rate\",\"value\":\"$1 / 1K views\",\"inline\":true},{\"name\":\"💰 Budget left\",\"value\":\"$203 of $1K (20% left)\",\"inline\":true},{\"name\":\"📱 Platforms\",\"value\":\"Instagram, TikTok\",\"inline\":true},{\"name\":\"🏷️ Category\",\"value\":\"Music\",\"inline\":true}],\"image\":{\"url\":\"https://crusercontent.com/8caa4416-8b1b-5ec8-8fe0-6593859bb2d3/campaigns/thumbnails/c85304e8-1bb9-402b-9b45-d5e87c22965a.webp\"},\"footer\":{\"text\":\"Content Rewards · live budget, updated automatically · click the title to join\"},\"timestamp\":\"2026-12-22T10:08:50.000Z\"}",
+      "campaign": {
+        "key": "cr:c3a2234d-db40-409b-bc28-906c422ba4ca",
+        "source": "cr",
+        "id": "c3a2234d-db40-409b-bc28-906c422ba4ca",
+        "title": "Sara Landry - Feel4U | Movie, Anime, Rave, LIVE",
+        "brand": "Artist Influence",
+        "logo": "https://crusercontent.com/organizations/8caa4416-8b1b-5ec8-8fe0-6593859bb2d3/logo/8caa4416-8b1b-5ec8-8fe0-6593859bb2d3.2f79fc627a.png",
+        "image": "https://crusercontent.com/8caa4416-8b1b-5ec8-8fe0-6593859bb2d3/campaigns/thumbnails/c85304e8-1bb9-402b-9b45-d5e87c22965a.webp",
+        "url": "https://contentrewards.com/c/campaigns/c3a2234d-db40-409b-bc28-906c422ba4ca",
+        "description": "Get paid per view to edit Sara Landry's hard techno track \"Feel 4 U\" on TikTok + IG. Scene edits (film, anime, sports, fashion), rave POV memes, live crowd + booth footage from our Dropbox, and music-page posts. Land your biggest moment on the drop. Read brief. Max Payout $200+",
+        "launchedAt": "2026-12-22T10:08:50.000Z",
+        "endsAt": null,
+        "total": 1000,
+        "spent": 797.13,
+        "payout": {
+          "name": "💵 Rate",
+          "value": "$1 / 1K views"
+        },
+        "platforms": [
+          "instagram",
+          "tiktok"
+        ],
+        "category": "Music",
+        "note": null,
+        "open": true
+      }
+    },
+    "cr:f88351a5-8980-4700-ae8b-0db1b07e77bf": {
+      "messageId": "1585926556885188609",
+      "source": "cr",
+      "id": "f88351a5-8980-4700-ae8b-0db1b07e77bf",
+      "hash": "{\"title\":\"Sara Landry - Get Inside |Movie, Anime, Rave, LIVE\",\"url\":\"https://contentrewards.com/c/campaigns/f88351a5-8980-4700-ae8b-0db1b07e77bf\",\"color\":9133302,\"author\":{\"name\":\"Artist Influence\",\"icon_url\":\"https://crusercontent.com/organizations/8caa4416-8b1b-5ec8-8fe0-6593859bb2d3/logo/8caa4416-8b1b-5ec8-8fe0-6593859bb2d3.2f79fc627a.png\"},\"description\":\"Get paid per view to edit Sara Landry's hard techno track \\\"Get Inside\\\" on TikTok + IG. Use our approved Dropbox clips first, plus scene edits (film, anime, sports, fashion), rave POV memes and music-page posts. Land your biggest moment on the drop. Read brief. Max Payout $200+\",\"fields\":[{\"name\":\"💵 Rate\",\"value\":\"$1 / 1K views\",\"inline\":true},{\"name\":\"💰 Budget left\",\"value\":\"$625 of $1K (63% left)\",\"inline\":true},{\"name\":\"📱 Platforms\",\"value\":\"Instagram, TikTok\",\"inline\":true},{\"name\":\"🏷️ Category\",\"value\":\"Music\",\"inline\":true}],\"image\":{\"url\":\"https://crusercontent.com/8caa4416-8b1b-5ec8-8fe0-6593859bb2d3/campaigns/thumbnails/b5f09ca5-f3bb-4d86-b1fe-99b6476bd828.webp\"},\"footer\":{\"text\":\"Content Rewards · live budget, updated automatically · click the title to join\"},\"timestamp\":\"2026-12-22T10:42:48.000Z\"}",
+      "campaign": {
+        "key": "cr:f88351a5-8980-4700-ae8b-0db1b07e77bf",
+        "source": "cr",
+        "id": "f88351a5-8980-4700-ae8b-0db1b07e77bf",
+        "title": "Sara Landry - Get Inside |Movie, Anime, Rave, LIVE",
+        "brand": "Artist Influence",
+        "logo": "https://crusercontent.com/organizations/8caa4416-8b1b-5ec8-8fe0-6593859bb2d3/logo/8caa4416-8b1b-5ec8-8fe0-6593859bb2d3.2f79fc627a.png",
+        "image": "https://crusercontent.com/8caa4416-8b1b-5ec8-8fe0-6593859bb2d3/campaigns/thumbnails/b5f09ca5-f3bb-4d86-b1fe-99b6476bd828.webp",
+        "url": "https://contentrewards.com/c/campaigns/f88351a5-8980-4700-ae8b-0db1b07e77bf",
+        "description": "Get paid per view to edit Sara Landry's hard techno track \"Get Inside\" on TikTok + IG. Use our approved Dropbox clips first, plus scene edits (film, anime, sports, fashion), rave POV memes and music-page posts. Land your biggest moment on the drop. Read brief. Max Payout $200+",
+        "launchedAt": "2026-12-22T10:42:48.000Z",
+        "endsAt": null,
+        "total": 1000,
+        "spent": 374.74,
+        "payout": {
+          "name": "💵 Rate",
+          "value": "$1 / 1K views"
+        },
+        "platforms": [
+          "instagram",
+          "tiktok"
+        ],
+        "category": "Music",
+        "note": null,
+        "open": true
+      }
+    },
+    "cr:cfe74350-432c-4a09-9549-be482cd6c914": {
+      "messageId": "1585926560496623677",
+      "source": "cr",
+      "id": "cfe74350-432c-4a09-9549-be482cd6c914",
+      "hash": "{\"title\":\"GMGN App | GGC Highlights\",\"url\":\"https://contentrewards.com/c/campaigns/cfe74350-432c-4a09-9549-be482cd6c914\",\"color\":9133302,\"author\":{\"name\":\"gmgn.ai\",\"icon_url\":\"https://crusercontent.com/organizations/836659c8-f7cc-44ab-8e4b-d9664f9bb567/logo/16bb2688-61ee-4e66-85cb-f5c1c58dc978.webp\"},\"description\":\"Bring the first GGC finals to life in a 20–90s vertical TikTok or Instagram Reel in English.\",\"fields\":[{\"name\":\"💵 Rate\",\"value\":\"$2.50 / 1K views\",\"inline\":true},{\"name\":\"💰 Budget left\",\"value\":\"$937 of $1K (94% left)\",\"inline\":true},{\"name\":\"📱 Platforms\",\"value\":\"Instagram, TikTok\",\"inline\":true},{\"name\":\"🏷️ Category\",\"value\":\"Entertainment\",\"inline\":true}],\"image\":{\"url\":\"https://crusercontent.com/836659c8-f7cc-44ab-8e4b-d9664f9bb567/campaigns/thumbnails/3c5c5bec-86b3-4209-88ff-92f9785e8215.webp\"},\"footer\":{\"text\":\"Content Rewards · live budget, updated automatically · click the title to join\"},\"timestamp\":\"2026-12-22T12:39:01.000Z\"}",
+      "campaign": {
+        "key": "cr:cfe74350-432c-4a09-9549-be482cd6c914",
+        "source": "cr",
+        "id": "cfe74350-432c-4a09-9549-be482cd6c914",
+        "title": "GMGN App | GGC Highlights",
+        "brand": "gmgn.ai",
+        "logo": "https://crusercontent.com/organizations/836659c8-f7cc-44ab-8e4b-d9664f9bb567/logo/16bb2688-61ee-4e66-85cb-f5c1c58dc978.webp",
+        "image": "https://crusercontent.com/836659c8-f7cc-44ab-8e4b-d9664f9bb567/campaigns/thumbnails/3c5c5bec-86b3-4209-88ff-92f9785e8215.webp",
+        "url": "https://contentrewards.com/c/campaigns/cfe74350-432c-4a09-9549-be482cd6c914",
+        "description": "Bring the first GGC finals to life in a 20–90s vertical TikTok or Instagram Reel in English.",
+        "launchedAt": "2026-12-22T12:39:01.000Z",
+        "endsAt": null,
+        "total": 1000,
+        "spent": 63.13,
+        "payout": {
+          "name": "💵 Rate",
+          "value": "$2.50 / 1K views"
+        },
+        "platforms": [
+          "instagram",
+          "tiktok"
+        ],
+        "category": "Entertainment",
+        "note": null,
+        "open": true
+      }
+    },
+    "cr:f1c7be6e-8846-4b4c-9e9c-5c5d6ca00c3c": {
+      "messageId": "1585926570135126109",
+      "source": "cr",
+      "id": "f1c7be6e-8846-4b4c-9e9c-5c5d6ca00c3c",
+      "hash": "{\"title\":\"$5,000 Lacy Pool Campaign\",\"url\":\"https://contentrewards.com/c/campaigns/f1c7be6e-8846-4b4c-9e9c-5c5d6ca00c3c\",\"color\":9133302,\"author\":{\"name\":\"Reach\",\"icon_url\":\"https://crusercontent.com/organizations/fe520411-733d-5812-a383-b56f9575d049/logo/fe520411-733d-5812-a383-b56f9575d049.05c048630f.png\"},\"description\":\"Clip Lacy and get paid from the pool! This month's Lacy campaign runs across X.\\n\\nRead the Rules & Requirements: https://reachclipping.whop.site/brief/Vv9Z2oFFG0FCtPJY8ovUhXtY\",\"fields\":[{\"name\":\"🏆 Prize pool\",\"value\":\"$5K, split among top clippers\",\"inline\":true},{\"name\":\"💰 Budget left\",\"value\":\"$5K of $5K (100% left)\",\"inline\":true},{\"name\":\"📱 Platforms\",\"value\":\"X\",\"inline\":true},{\"name\":\"🏷️ Category\",\"value\":\"Streamer, Personal Brand\",\"inline\":true},{\"name\":\"⏳ Ends\",\"value\":\"<t:1800522000:R>\",\"inline\":true}],\"image\":{\"url\":\"https://crusercontent.com/fe520411-733d-5812-a383-b56f9575d049/campaigns/thumbnails/8f08bbef-2465-4d68-bd33-10bbdfd4c55e.webp\"},\"footer\":{\"text\":\"Content Rewards · live budget, updated automatically · click the title to join\"},\"timestamp\":\"2026-12-22T18:00:49.000Z\"}",
+      "campaign": {
+        "key": "cr:f1c7be6e-8846-4b4c-9e9c-5c5d6ca00c3c",
+        "source": "cr",
+        "id": "f1c7be6e-8846-4b4c-9e9c-5c5d6ca00c3c",
+        "title": "$5,000 Lacy Pool Campaign",
+        "brand": "Reach",
+        "logo": "https://crusercontent.com/organizations/fe520411-733d-5812-a383-b56f9575d049/logo/fe520411-733d-5812-a383-b56f9575d049.05c048630f.png",
+        "image": "https://crusercontent.com/fe520411-733d-5812-a383-b56f9575d049/campaigns/thumbnails/8f08bbef-2465-4d68-bd33-10bbdfd4c55e.webp",
+        "url": "https://contentrewards.com/c/campaigns/f1c7be6e-8846-4b4c-9e9c-5c5d6ca00c3c",
+        "description": "Clip Lacy and get paid from the pool! This month's Lacy campaign runs across X.\n\nRead the Rules & Requirements: https://reachclipping.whop.site/brief/Vv9Z2oFFG0FCtPJY8ovUhXtY",
+        "launchedAt": "2026-12-22T18:00:49.000Z",
+        "endsAt": "2027-01-21T09:00:00.000Z",
+        "total": 5000,
+        "spent": 0,
+        "payout": {
+          "name": "🏆 Prize pool",
+          "value": "$5K, split among top clippers"
+        },
+        "platforms": [
+          "x"
+        ],
+        "category": "Streamer, Personal Brand",
+        "note": null,
+        "open": true
+      }
+    },
+    "cr:ca86cd0a-80e8-4e8c-9a37-360916ac2f2a": {
+      "messageId": "1585926572588933331",
+      "source": "cr",
+      "id": "ca86cd0a-80e8-4e8c-9a37-360916ac2f2a",
+      "hash": "{\"title\":\"$15,000 ThreadGuy Clipping Campaign\",\"url\":\"https://contentrewards.com/c/campaigns/ca86cd0a-80e8-4e8c-9a37-360916ac2f2a\",\"color\":9133302,\"author\":{\"name\":\"Reach\",\"icon_url\":\"https://crusercontent.com/organizations/fe520411-733d-5812-a383-b56f9575d049/logo/fe520411-733d-5812-a383-b56f9575d049.05c048630f.png\"},\"description\":\"Clip ThreadGuy and get paid! Turn ThreadGuy's streams and podcast into short-form content for TikTok, Instagram Reels, and YouTube Shorts.\\n\\nRead the Rules & Requirements here: https://reachclipping.whop.site/brief/TcHnAO6ThUsbCZzLfw5A2YBj\",\"fields\":[{\"name\":\"💵 Rate\",\"value\":\"$0.75 / 1K views\",\"inline\":true},{\"name\":\"💰 Budget left\",\"value\":\"$9.4K of $15K (63% left)\",\"inline\":true},{\"name\":\"📱 Platforms\",\"value\":\"Instagram, TikTok, YouTube\",\"inline\":true},{\"name\":\"🏷️ Category\",\"value\":\"Finance\",\"inline\":true}],\"image\":{\"url\":\"https://crusercontent.com/fe520411-733d-5812-a383-b56f9575d049/campaigns/thumbnails/e7306364-41e6-4eb6-b262-3702cab54c1b.webp\"},\"footer\":{\"text\":\"Content Rewards · live budget, updated automatically · click the title to join\"},\"timestamp\":\"2026-12-22T19:24:26.000Z\"}",
+      "campaign": {
+        "key": "cr:ca86cd0a-80e8-4e8c-9a37-360916ac2f2a",
+        "source": "cr",
+        "id": "ca86cd0a-80e8-4e8c-9a37-360916ac2f2a",
+        "title": "$15,000 ThreadGuy Clipping Campaign",
+        "brand": "Reach",
+        "logo": "https://crusercontent.com/organizations/fe520411-733d-5812-a383-b56f9575d049/logo/fe520411-733d-5812-a383-b56f9575d049.05c048630f.png",
+        "image": "https://crusercontent.com/fe520411-733d-5812-a383-b56f9575d049/campaigns/thumbnails/e7306364-41e6-4eb6-b262-3702cab54c1b.webp",
+        "url": "https://contentrewards.com/c/campaigns/ca86cd0a-80e8-4e8c-9a37-360916ac2f2a",
+        "description": "Clip ThreadGuy and get paid! Turn ThreadGuy's streams and podcast into short-form content for TikTok, Instagram Reels, and YouTube Shorts.\n\nRead the Rules & Requirements here: https://reachclipping.whop.site/brief/TcHnAO6ThUsbCZzLfw5A2YBj",
+        "launchedAt": "2026-12-22T19:24:26.000Z",
+        "endsAt": null,
+        "total": 15000,
+        "spent": 5551.09,
+        "payout": {
+          "name": "💵 Rate",
+          "value": "$0.75 / 1K views"
+        },
+        "platforms": [
+          "instagram",
+          "tiktok",
+          "youtube"
+        ],
+        "category": "Finance",
+        "note": null,
+        "open": true
+      }
+    },
+    "cr:1a35fd13-ae5b-4dbe-b7b6-bc5398ac6a9b": {
+      "messageId": "1585926574853587122",
+      "source": "cr",
+      "id": "1a35fd13-ae5b-4dbe-b7b6-bc5398ac6a9b",
+      "hash": "{\"title\":\"Lindsey Stirling [8631]\",\"url\":\"https://contentrewards.com/c/campaigns/1a35fd13-ae5b-4dbe-b7b6-bc5398ac6a9b\",\"color\":9133302,\"author\":{\"name\":\"TikCut\",\"icon_url\":\"https://crusercontent.com/organizations/3cb05130-4007-5726-984a-ed6c21171a5e/logo/3cb05130-4007-5726-984a-ed6c21171a5e.8a84185dd9.png\"},\"description\":\"Clippers will post TikTok videos from the content folder provided set to the official audio.\\n\\nMute the clip and use the tiktok audio link provided.\",\"fields\":[{\"name\":\"💵 Rate\",\"value\":\"$1 / 1K views\",\"inline\":true},{\"name\":\"💰 Budget left\",\"value\":\"$441 of $1K (44% left)\",\"inline\":true},{\"name\":\"📱 Platforms\",\"value\":\"TikTok\",\"inline\":true},{\"name\":\"🏷️ Category\",\"value\":\"Music\",\"inline\":true}],\"image\":{\"url\":\"https://crusercontent.com/3cb05130-4007-5726-984a-ed6c21171a5e/campaigns/thumbnails/76218c9b-c6b7-4be9-b650-9cedb0d37c1b.jpg\"},\"footer\":{\"text\":\"Content Rewards · live budget, updated automatically · click the title to join\"},\"timestamp\":\"2026-12-22T19:43:12.000Z\"}",
+      "campaign": {
+        "key": "cr:1a35fd13-ae5b-4dbe-b7b6-bc5398ac6a9b",
+        "source": "cr",
+        "id": "1a35fd13-ae5b-4dbe-b7b6-bc5398ac6a9b",
+        "title": "Lindsey Stirling [8631]",
+        "brand": "TikCut",
+        "logo": "https://crusercontent.com/organizations/3cb05130-4007-5726-984a-ed6c21171a5e/logo/3cb05130-4007-5726-984a-ed6c21171a5e.8a84185dd9.png",
+        "image": "https://crusercontent.com/3cb05130-4007-5726-984a-ed6c21171a5e/campaigns/thumbnails/76218c9b-c6b7-4be9-b650-9cedb0d37c1b.jpg",
+        "url": "https://contentrewards.com/c/campaigns/1a35fd13-ae5b-4dbe-b7b6-bc5398ac6a9b",
+        "description": "Clippers will post TikTok videos from the content folder provided set to the official audio.\n\nMute the clip and use the tiktok audio link provided.",
+        "launchedAt": "2026-12-22T19:43:12.000Z",
+        "endsAt": null,
+        "total": 1000,
+        "spent": 559.32,
+        "payout": {
+          "name": "💵 Rate",
+          "value": "$1 / 1K views"
+        },
+        "platforms": [
+          "tiktok"
+        ],
+        "category": "Music",
+        "note": null,
+        "open": true
+      }
+    },
+    "cr:70e2caee-885b-4526-9345-26c810c30bc3": {
+      "messageId": "1586228554864136346",
+      "source": "cr",
+      "id": "70e2caee-885b-4526-9345-26c810c30bc3",
+      "hash": "{\"title\":\"Mini Brands V4 Clipping\",\"url\":\"https://contentrewards.com/c/campaigns/70e2caee-885b-4526-9345-26c810c30bc3\",\"color\":9133302,\"author\":{\"name\":\"Clip Influence\",\"icon_url\":\"https://crusercontent.com/organizations/08085df9-ccc1-59b8-948d-736a5f658959/logo/08085df9-ccc1-59b8-948d-736a5f658959.9ba9923795.png\"},\"description\":\"Earn $2 per 1,000 verified views creating viral content for Mini Brands V4! Showcase Pack the Suitcase, Vinyl, Magic Cook Kitchen, and Ulta through store finds, working mini demos, unboxings, comparisons, memes, and holiday gifting content.\",\"fields\":[{\"name\":\"💵 Rate\",\"value\":\"$1.50 / 1K views\",\"inline\":true},{\"name\":\"💰 Budget left\",\"value\":\"$16K of $20K (80% left)\",\"inline\":true},{\"name\":\"📱 Platforms\",\"value\":\"Instagram, TikTok\",\"inline\":true},{\"name\":\"🏷️ Category\",\"value\":\"Consumer Brand\",\"inline\":true}],\"image\":{\"url\":\"https://crusercontent.com/08085df9-ccc1-59b8-948d-736a5f658959/campaigns/thumbnails/e553ff20-40c1-4777-b90e-7cb4c9f7c36e.webp\"},\"footer\":{\"text\":\"Content Rewards · live budget, updated automatically · click the title to join\"},\"timestamp\":\"2026-12-26T03:38:46.000Z\"}",
+      "campaign": {
+        "key": "cr:70e2caee-885b-4526-9345-26c810c30bc3",
+        "source": "cr",
+        "id": "70e2caee-885b-4526-9345-26c810c30bc3",
+        "title": "Mini Brands V4 Clipping",
+        "brand": "Clip Influence",
+        "logo": "https://crusercontent.com/organizations/08085df9-ccc1-59b8-948d-736a5f658959/logo/08085df9-ccc1-59b8-948d-736a5f658959.9ba9923795.png",
+        "image": "https://crusercontent.com/08085df9-ccc1-59b8-948d-736a5f658959/campaigns/thumbnails/e553ff20-40c1-4777-b90e-7cb4c9f7c36e.webp",
+        "url": "https://contentrewards.com/c/campaigns/70e2caee-885b-4526-9345-26c810c30bc3",
+        "description": "Earn $2 per 1,000 verified views creating viral content for Mini Brands V4! Showcase Pack the Suitcase, Vinyl, Magic Cook Kitchen, and Ulta through store finds, working mini demos, unboxings, comparisons, memes, and holiday gifting content.",
+        "launchedAt": "2026-12-26T03:38:46.000Z",
+        "endsAt": null,
+        "total": 20000,
+        "spent": 3902.04,
+        "payout": {
+          "name": "💵 Rate",
+          "value": "$1.50 / 1K views"
+        },
+        "platforms": [
+          "instagram",
+          "tiktok"
+        ],
+        "category": "Consumer Brand",
+        "note": null,
+        "open": true
+      }
+    },
+    "cr:cd55974b-a9d1-4655-83fe-c3a7c6aac72d": {
+      "messageId": "1586460076661674216",
+      "source": "cr",
+      "id": "cd55974b-a9d1-4655-83fe-c3a7c6aac72d",
+      "hash": "{\"title\":\"Edgyless Clipping\",\"url\":\"https://contentrewards.com/c/campaigns/cd55974b-a9d1-4655-83fe-c3a7c6aac72d\",\"color\":9133302,\"author\":{\"name\":\"ClipLaunch\",\"icon_url\":\"https://crusercontent.com/organizations/43893b4f-434d-549b-9037-4f1c62984ff2/logo/b467c12e-19de-4ec5-a9c0-a6505c552ace.webp\"},\"description\":\"Create viral content for EdgyLess, a study tool designed for online students! \\n\\n💰$1,000 BONUS TO THE TOP CLIPPER AFTER THE BUDGET ENDS 💰\",\"fields\":[{\"name\":\"💵 Rate\",\"value\":\"$3 / 1K views\",\"inline\":true},{\"name\":\"💰 Budget left\",\"value\":\"$7.2K of $7.2K (100% left)\",\"inline\":true},{\"name\":\"📱 Platforms\",\"value\":\"Instagram, TikTok, YouTube\",\"inline\":true},{\"name\":\"🏷️ Category\",\"value\":\"Education\",\"inline\":true}],\"image\":{\"url\":\"https://crusercontent.com/43893b4f-434d-549b-9037-4f1c62984ff2/campaigns/thumbnails/5dcc6f71-6e05-46b9-a1e2-eae4d502a9a8.webp\"},\"footer\":{\"text\":\"Content Rewards · live budget, updated automatically · click the title to join\"},\"timestamp\":\"2026-12-26T19:04:14.000Z\"}",
+      "campaign": {
+        "key": "cr:cd55974b-a9d1-4655-83fe-c3a7c6aac72d",
+        "source": "cr",
+        "id": "cd55974b-a9d1-4655-83fe-c3a7c6aac72d",
+        "title": "Edgyless Clipping",
+        "brand": "ClipLaunch",
+        "logo": "https://crusercontent.com/organizations/43893b4f-434d-549b-9037-4f1c62984ff2/logo/b467c12e-19de-4ec5-a9c0-a6505c552ace.webp",
+        "image": "https://crusercontent.com/43893b4f-434d-549b-9037-4f1c62984ff2/campaigns/thumbnails/5dcc6f71-6e05-46b9-a1e2-eae4d502a9a8.webp",
+        "url": "https://contentrewards.com/c/campaigns/cd55974b-a9d1-4655-83fe-c3a7c6aac72d",
+        "description": "Create viral content for EdgyLess, a study tool designed for online students! \n\n💰$1,000 BONUS TO THE TOP CLIPPER AFTER THE BUDGET ENDS 💰",
+        "launchedAt": "2026-12-26T19:04:14.000Z",
+        "endsAt": null,
+        "total": 7210,
+        "spent": 2.23,
+        "payout": {
+          "name": "💵 Rate",
+          "value": "$3 / 1K views"
+        },
+        "platforms": [
+          "instagram",
+          "tiktok",
+          "youtube"
+        ],
+        "category": "Education",
+        "note": null,
+        "open": true
+      }
+    },
+    "cr:401d05a9-5b6a-4d21-b95e-e593cced9f31": {
+      "messageId": "1586530550414450750",
+      "source": "cr",
+      "id": "401d05a9-5b6a-4d21-b95e-e593cced9f31",
+      "hash": "{\"title\":\"BuyPacks - Pokémon Pack OPENINGS (NO BOTS, 1K+)\",\"url\":\"https://contentrewards.com/c/campaigns/401d05a9-5b6a-4d21-b95e-e593cced9f31\",\"color\":9133302,\"author\":{\"name\":\"Buy Packs\",\"icon_url\":\"https://crusercontent.com/organizations/dda0baeb-0a42-4feb-9b5a-cd7ce2e9e385/logo/fa8888b5-f342-452c-9f4a-5f7b6416888c.webp\"},\"description\":\"Clip & remix our official videos promoting BuyPacks.co.uk - real NM/LP Pokémon cards opened online, £1 first shipping & a FREE first pack! Must show buypacks.co.uk on-screen & in caption. NO gambling words (bet, slots, spins, jackpot). Earn 10-30% extra at buypacks.co.uk/partners\",\"fields\":[{\"name\":\"💵 Rate\",\"value\":\"$2.50 / 1K views\",\"inline\":true},{\"name\":\"💰 Budget left\",\"value\":\"$1K of $1K (100% left)\",\"inline\":true},{\"name\":\"📱 Platforms\",\"value\":\"Instagram, YouTube\",\"inline\":true},{\"name\":\"🏷️ Category\",\"value\":\"Gaming\",\"inline\":true}],\"image\":{\"url\":\"https://crusercontent.com/dda0baeb-0a42-4feb-9b5a-cd7ce2e9e385/campaigns/thumbnails/1e7b73c1-2b67-432c-9c3b-f1a247038844.webp\"},\"footer\":{\"text\":\"Content Rewards · live budget, updated automatically · click the title to join\"},\"timestamp\":\"2026-12-26T23:43:26.000Z\"}",
+      "campaign": {
+        "key": "cr:401d05a9-5b6a-4d21-b95e-e593cced9f31",
+        "source": "cr",
+        "id": "401d05a9-5b6a-4d21-b95e-e593cced9f31",
+        "title": "BuyPacks - Pokémon Pack OPENINGS (NO BOTS, 1K+)",
+        "brand": "Buy Packs",
+        "logo": "https://crusercontent.com/organizations/dda0baeb-0a42-4feb-9b5a-cd7ce2e9e385/logo/fa8888b5-f342-452c-9f4a-5f7b6416888c.webp",
+        "image": "https://crusercontent.com/dda0baeb-0a42-4feb-9b5a-cd7ce2e9e385/campaigns/thumbnails/1e7b73c1-2b67-432c-9c3b-f1a247038844.webp",
+        "url": "https://contentrewards.com/c/campaigns/401d05a9-5b6a-4d21-b95e-e593cced9f31",
+        "description": "Clip & remix our official videos promoting BuyPacks.co.uk - real NM/LP Pokémon cards opened online, £1 first shipping & a FREE first pack! Must show buypacks.co.uk on-screen & in caption. NO gambling words (bet, slots, spins, jackpot). Earn 10-30% extra at buypacks.co.uk/partners",
+        "launchedAt": "2026-12-26T23:43:26.000Z",
+        "endsAt": null,
+        "total": 1000,
+        "spent": 0,
+        "payout": {
+          "name": "💵 Rate",
+          "value": "$2.50 / 1K views"
+        },
+        "platforms": [
+          "instagram",
+          "youtube"
+        ],
+        "category": "Gaming",
+        "note": null,
+        "open": true
+      }
+    },
+    "cr:1390109c-a114-403b-b21a-b9981657a12b": {
+      "messageId": "1586565776368996534",
+      "source": "cr",
+      "id": "1390109c-a114-403b-b21a-b9981657a12b",
+      "hash": "{\"title\":\"Clip Yusuf Nik: Business & Lifestyle Vlogs\",\"url\":\"https://contentrewards.com/c/campaigns/1390109c-a114-403b-b21a-b9981657a12b\",\"color\":9133302,\"author\":{\"name\":\"TN Clipping™️\",\"icon_url\":\"https://crusercontent.com/organizations/02b4ab26-3964-5a6a-a14d-93e5793bc016/logo/02b4ab26-3964-5a6a-a14d-93e5793bc016.efdb70955e.jpg\"},\"description\":\"Turn @yusufnik8's vlogs into short clips: his life, business, clients and lifestyle. We give you the raw footage, you edit it your way. Post on TikTok and Instagram Reels and tag @yusufnik8 and @tiltedneedle in every caption. Only high-quality clips are accepted. New footage added regularly.\",\"fields\":[{\"name\":\"💵 Rate\",\"value\":\"$1 / 1K views\",\"inline\":true},{\"name\":\"💰 Budget left\",\"value\":\"$984 of $1K (97% left)\",\"inline\":true},{\"name\":\"📱 Platforms\",\"value\":\"Instagram, TikTok\",\"inline\":true},{\"name\":\"🏷️ Category\",\"value\":\"Personal Brand\",\"inline\":true}],\"image\":{\"url\":\"https://crusercontent.com/02b4ab26-3964-5a6a-a14d-93e5793bc016/campaigns/thumbnails/0590bc6d-1d43-4537-bfe5-7f92096a3671.webp\"},\"footer\":{\"text\":\"Content Rewards · live budget, updated automatically · click the title to join\"},\"timestamp\":\"2026-12-27T02:03:39.000Z\"}",
+      "campaign": {
+        "key": "cr:1390109c-a114-403b-b21a-b9981657a12b",
+        "source": "cr",
+        "id": "1390109c-a114-403b-b21a-b9981657a12b",
+        "title": "Clip Yusuf Nik: Business & Lifestyle Vlogs",
+        "brand": "TN Clipping™️",
+        "logo": "https://crusercontent.com/organizations/02b4ab26-3964-5a6a-a14d-93e5793bc016/logo/02b4ab26-3964-5a6a-a14d-93e5793bc016.efdb70955e.jpg",
+        "image": "https://crusercontent.com/02b4ab26-3964-5a6a-a14d-93e5793bc016/campaigns/thumbnails/0590bc6d-1d43-4537-bfe5-7f92096a3671.webp",
+        "url": "https://contentrewards.com/c/campaigns/1390109c-a114-403b-b21a-b9981657a12b",
+        "description": "Turn @yusufnik8's vlogs into short clips: his life, business, clients and lifestyle. We give you the raw footage, you edit it your way. Post on TikTok and Instagram Reels and tag @yusufnik8 and @tiltedneedle in every caption. Only high-quality clips are accepted. New footage added regularly.",
+        "launchedAt": "2026-12-27T02:03:39.000Z",
+        "endsAt": null,
+        "total": 1019,
+        "spent": 35.37,
+        "payout": {
+          "name": "💵 Rate",
+          "value": "$1 / 1K views"
+        },
+        "platforms": [
+          "instagram",
+          "tiktok"
+        ],
+        "category": "Personal Brand",
+        "note": null,
+        "open": true
+      }
+    },
+    "cr:10c8b6cb-355f-495f-b956-703b16c90dcb": {
+      "messageId": "1586588431365054477",
+      "source": "cr",
+      "id": "10c8b6cb-355f-495f-b956-703b16c90dcb",
+      "hash": "{\"title\":\"Andrew Uhrik – Clipping Campaign\",\"url\":\"https://contentrewards.com/c/campaigns/10c8b6cb-355f-495f-b956-703b16c90dcb\",\"color\":9133302,\"author\":{\"name\":\"ClipNest\",\"icon_url\":\"https://crusercontent.com/organizations/9497fe63-888e-4c19-9412-495ed4601b08/logo/698382b9-095c-4e5e-b659-9f85ea7ede61.webp\"},\"description\":\"Create and post engaging short-form streaming clips featuring Andrew Uhrik. Use content from his Twitch streams (both old and new livestreams) . Focus on funny, entertaining, and memorable moments, using engaging edits, strong hooks, and creative text overlays to help grow Andrew’s\",\"fields\":[{\"name\":\"💵 Rate\",\"value\":\"$1 / 1K views\",\"inline\":true},{\"name\":\"💰 Budget left\",\"value\":\"$618 of $1K (62% left)\",\"inline\":true},{\"name\":\"📱 Platforms\",\"value\":\"Instagram, TikTok, YouTube\",\"inline\":true},{\"name\":\"🏷️ Category\",\"value\":\"Entertainment\",\"inline\":true}],\"image\":{\"url\":\"https://crusercontent.com/9497fe63-888e-4c19-9412-495ed4601b08/campaigns/thumbnails/b9c5c18c-2462-459f-9387-5357d8b62434.webp\"},\"footer\":{\"text\":\"Content Rewards · live budget, updated automatically · click the title to join\"},\"timestamp\":\"2026-12-27T03:32:13.000Z\"}",
+      "campaign": {
+        "key": "cr:10c8b6cb-355f-495f-b956-703b16c90dcb",
+        "source": "cr",
+        "id": "10c8b6cb-355f-495f-b956-703b16c90dcb",
+        "title": "Andrew Uhrik – Clipping Campaign",
+        "brand": "ClipNest",
+        "logo": "https://crusercontent.com/organizations/9497fe63-888e-4c19-9412-495ed4601b08/logo/698382b9-095c-4e5e-b659-9f85ea7ede61.webp",
+        "image": "https://crusercontent.com/9497fe63-888e-4c19-9412-495ed4601b08/campaigns/thumbnails/b9c5c18c-2462-459f-9387-5357d8b62434.webp",
+        "url": "https://contentrewards.com/c/campaigns/10c8b6cb-355f-495f-b956-703b16c90dcb",
+        "description": "Create and post engaging short-form streaming clips featuring Andrew Uhrik. Use content from his Twitch streams (both old and new livestreams) . Focus on funny, entertaining, and memorable moments, using engaging edits, strong hooks, and creative text overlays to help grow Andrew’s",
+        "launchedAt": "2026-12-27T03:32:13.000Z",
+        "endsAt": null,
+        "total": 1000,
+        "spent": 382,
+        "payout": {
+          "name": "💵 Rate",
+          "value": "$1 / 1K views"
+        },
+        "platforms": [
+          "instagram",
+          "tiktok",
+          "youtube"
+        ],
+        "category": "Entertainment",
+        "note": null,
+        "open": true
+      }
+    },
+    "cr:f015d1c1-5375-46f1-83df-70a982e0dc38": {
+      "messageId": "1586603528254656633",
+      "source": "cr",
+      "id": "f015d1c1-5375-46f1-83df-70a982e0dc38",
+      "hash": "{\"title\":\"Dragon Egg Escape [ROBLOX]\",\"url\":\"https://contentrewards.com/c/campaigns/f015d1c1-5375-46f1-83df-70a982e0dc38\",\"color\":9133302,\"author\":{\"name\":\"BloxClips\",\"icon_url\":\"https://crusercontent.com/organizations/95898331-98cb-5af5-aac2-0320b4037a35/logo/e9ca6efb-4387-46b7-856c-b04dfe05baae.webp\"},\"description\":\"Make short videos about Dragon Egg Escape, a Roblox game where you fly your dragon, steal eggs from sleeping guardians and hatch dragons as rare as 1 in 7.5 billion. Get viewers to go play Dragon Egg Escape on Roblox.\",\"fields\":[{\"name\":\"💵 Rate\",\"value\":\"$1 / 1K views\",\"inline\":true},{\"name\":\"💰 Budget left\",\"value\":\"$358 of $1K (36% left)\",\"inline\":true},{\"name\":\"📱 Platforms\",\"value\":\"Instagram, TikTok, YouTube\",\"inline\":true},{\"name\":\"🏷️ Category\",\"value\":\"Roblox, Gaming\",\"inline\":true}],\"image\":{\"url\":\"https://crusercontent.com/95898331-98cb-5af5-aac2-0320b4037a35/campaigns/thumbnails/6c5c9a41-48db-4f58-a2b7-7bc80bc94507.webp\"},\"footer\":{\"text\":\"Content Rewards · live budget, updated automatically · click the title to join\"},\"timestamp\":\"2026-12-27T04:32:45.000Z\"}",
+      "campaign": {
+        "key": "cr:f015d1c1-5375-46f1-83df-70a982e0dc38",
+        "source": "cr",
+        "id": "f015d1c1-5375-46f1-83df-70a982e0dc38",
+        "title": "Dragon Egg Escape [ROBLOX]",
+        "brand": "BloxClips",
+        "logo": "https://crusercontent.com/organizations/95898331-98cb-5af5-aac2-0320b4037a35/logo/e9ca6efb-4387-46b7-856c-b04dfe05baae.webp",
+        "image": "https://crusercontent.com/95898331-98cb-5af5-aac2-0320b4037a35/campaigns/thumbnails/6c5c9a41-48db-4f58-a2b7-7bc80bc94507.webp",
+        "url": "https://contentrewards.com/c/campaigns/f015d1c1-5375-46f1-83df-70a982e0dc38",
+        "description": "Make short videos about Dragon Egg Escape, a Roblox game where you fly your dragon, steal eggs from sleeping guardians and hatch dragons as rare as 1 in 7.5 billion. Get viewers to go play Dragon Egg Escape on Roblox.",
+        "launchedAt": "2026-12-27T04:32:45.000Z",
+        "endsAt": null,
+        "total": 1000,
+        "spent": 641.52,
+        "payout": {
+          "name": "💵 Rate",
+          "value": "$1 / 1K views"
+        },
+        "platforms": [
+          "instagram",
+          "tiktok",
+          "youtube"
+        ],
+        "category": "Roblox, Gaming",
+        "note": null,
+        "open": true
+      }
+    },
+    "cr:20c83b6d-cc54-47a2-83e5-91befe9552f2": {
+      "messageId": "1586673989538025683",
+      "source": "cr",
+      "id": "20c83b6d-cc54-47a2-83e5-91befe9552f2",
+      "hash": "{\"title\":\"TREAM × KATI K – LIEDER | ARD-Weihnachtssingen\",\"url\":\"https://contentrewards.com/c/campaigns/20c83b6d-cc54-47a2-83e5-91befe9552f2\",\"color\":9133302,\"author\":{\"name\":\"Tream GmbH\"},\"description\":\"Post a TikTok clip of “LIEDER” by TREAM × KATI K between December 27 and 31, 2026. Which moment from the ARD Weihnachtssingen sticks with you? A glance between the two or the entire stadium during the chorus? Use only approved footage with the original live audio.\",\"fields\":[{\"name\":\"💵 Rate\",\"value\":\"$1.50 / 1K views\",\"inline\":true},{\"name\":\"💰 Budget left\",\"value\":\"$1.9K of $2.4K (79% left)\",\"inline\":true},{\"name\":\"📱 Platforms\",\"value\":\"TikTok\",\"inline\":true},{\"name\":\"🏷️ Category\",\"value\":\"Music\",\"inline\":true}],\"image\":{\"url\":\"https://crusercontent.com/3a043ad8-b38e-4cec-b324-be21dd8c359d/campaigns/thumbnails/46d95ccc-1c76-4c4c-becd-dcd44a8ece75.webp\"},\"footer\":{\"text\":\"Content Rewards · live budget, updated automatically · click the title to join\"},\"timestamp\":\"2026-12-27T09:06:17.000Z\"}",
+      "campaign": {
+        "key": "cr:20c83b6d-cc54-47a2-83e5-91befe9552f2",
+        "source": "cr",
+        "id": "20c83b6d-cc54-47a2-83e5-91befe9552f2",
+        "title": "TREAM × KATI K – LIEDER | ARD-Weihnachtssingen",
+        "brand": "Tream GmbH",
+        "logo": null,
+        "image": "https://crusercontent.com/3a043ad8-b38e-4cec-b324-be21dd8c359d/campaigns/thumbnails/46d95ccc-1c76-4c4c-becd-dcd44a8ece75.webp",
+        "url": "https://contentrewards.com/c/campaigns/20c83b6d-cc54-47a2-83e5-91befe9552f2",
+        "description": "Post a TikTok clip of “LIEDER” by TREAM × KATI K between December 27 and 31, 2026. Which moment from the ARD Weihnachtssingen sticks with you? A glance between the two or the entire stadium during the chorus? Use only approved footage with the original live audio.",
+        "launchedAt": "2026-12-27T09:06:17.000Z",
+        "endsAt": null,
+        "total": 2400,
+        "spent": 492.69,
+        "payout": {
+          "name": "💵 Rate",
+          "value": "$1.50 / 1K views"
+        },
+        "platforms": [
+          "tiktok"
+        ],
+        "category": "Music",
+        "note": null,
+        "open": true
+      }
+    },
+    "cr:dce2699a-6425-420f-a123-26c2dbf17cc9": {
+      "messageId": "1586782204024070379",
+      "source": "cr",
+      "id": "dce2699a-6425-420f-a123-26c2dbf17cc9",
+      "hash": "{\"title\":\"Jeffree Star x LAKA Clipping [VIRAL]\",\"url\":\"https://contentrewards.com/c/campaigns/dce2699a-6425-420f-a123-26c2dbf17cc9\",\"color\":9133302,\"author\":{\"name\":\"Bounty\",\"icon_url\":\"https://crusercontent.com/organizations/5f7393bb-a65c-54f2-8cda-ec54f2cfa061/logo/07b6af40-5080-418b-bf92-5e4d0beaf87d.webp\"},\"description\":\"Turn Jeffree Star's review of LAKA, the Korean makeup brand, into short clips. Footage is provided, so no filming needed. TikTok + Reels, $2 per 1K views, up to $200 per post. Name the brand or product on screen and in the caption. 40%+ USA and Canada audience. Read the Notion before posting.\",\"fields\":[{\"name\":\"💵 Rate\",\"value\":\"$2 / 1K views\",\"inline\":true},{\"name\":\"💰 Budget left\",\"value\":\"$3.4K of $3.4K (100% left)\",\"inline\":true},{\"name\":\"📱 Platforms\",\"value\":\"Instagram, TikTok\",\"inline\":true},{\"name\":\"🏷️ Category\",\"value\":\"Beauty Brand, Consumer Brand\",\"inline\":true}],\"image\":{\"url\":\"https://crusercontent.com/5f7393bb-a65c-54f2-8cda-ec54f2cfa061/campaigns/thumbnails/bc3f96a5-9417-496a-9736-2170eb3fae11.webp\"},\"footer\":{\"text\":\"Content Rewards · live budget, updated automatically · click the title to join\"},\"timestamp\":\"2026-12-27T16:24:29.000Z\"}",
+      "campaign": {
+        "key": "cr:dce2699a-6425-420f-a123-26c2dbf17cc9",
+        "source": "cr",
+        "id": "dce2699a-6425-420f-a123-26c2dbf17cc9",
+        "title": "Jeffree Star x LAKA Clipping [VIRAL]",
+        "brand": "Bounty",
+        "logo": "https://crusercontent.com/organizations/5f7393bb-a65c-54f2-8cda-ec54f2cfa061/logo/07b6af40-5080-418b-bf92-5e4d0beaf87d.webp",
+        "image": "https://crusercontent.com/5f7393bb-a65c-54f2-8cda-ec54f2cfa061/campaigns/thumbnails/bc3f96a5-9417-496a-9736-2170eb3fae11.webp",
+        "url": "https://contentrewards.com/c/campaigns/dce2699a-6425-420f-a123-26c2dbf17cc9",
+        "description": "Turn Jeffree Star's review of LAKA, the Korean makeup brand, into short clips. Footage is provided, so no filming needed. TikTok + Reels, $2 per 1K views, up to $200 per post. Name the brand or product on screen and in the caption. 40%+ USA and Canada audience. Read the Notion before posting.",
+        "launchedAt": "2026-12-27T16:24:29.000Z",
+        "endsAt": null,
+        "total": 3412,
+        "spent": 0,
+        "payout": {
+          "name": "💵 Rate",
+          "value": "$2 / 1K views"
+        },
+        "platforms": [
+          "instagram",
+          "tiktok"
+        ],
+        "category": "Beauty Brand, Consumer Brand",
+        "note": null,
+        "open": true
+      }
+    },
+    "cr:54065470-8b85-4097-9dbf-0c67df637070": {
+      "messageId": "1586784726444675154",
+      "source": "cr",
+      "id": "54065470-8b85-4097-9dbf-0c67df637070",
+      "hash": "{\"title\":\"GROWUS Beauty Clipping [VIRAL] \",\"url\":\"https://contentrewards.com/c/campaigns/54065470-8b85-4097-9dbf-0c67df637070\",\"color\":9133302,\"author\":{\"name\":\"Bounty\",\"icon_url\":\"https://crusercontent.com/organizations/5f7393bb-a65c-54f2-8cda-ec54f2cfa061/logo/07b6af40-5080-418b-bf92-5e4d0beaf87d.webp\"},\"description\":\"Make short videos for Growus, the Korean hair care brand. Pick one of our viral formats and make your own version. Footage is provided, so no filming needed. TikTok + Reels, $2 per 1K views, up to $200 per post. 40%+ USA and Canada audience. Read the Notion before posting.\",\"fields\":[{\"name\":\"💵 Rate\",\"value\":\"$2 / 1K views\",\"inline\":true},{\"name\":\"💰 Budget left\",\"value\":\"$3.4K of $3.4K (100% left)\",\"inline\":true},{\"name\":\"📱 Platforms\",\"value\":\"Instagram, TikTok\",\"inline\":true},{\"name\":\"🏷️ Category\",\"value\":\"Beauty Brand, Consumer Brand\",\"inline\":true}],\"image\":{\"url\":\"https://crusercontent.com/5f7393bb-a65c-54f2-8cda-ec54f2cfa061/campaigns/thumbnails/2a36b79b-1d93-4fa0-bea4-dc3e2bc66e06.webp\"},\"footer\":{\"text\":\"Content Rewards · live budget, updated automatically · click the title to join\"},\"timestamp\":\"2026-12-27T16:25:13.000Z\"}",
+      "campaign": {
+        "key": "cr:54065470-8b85-4097-9dbf-0c67df637070",
+        "source": "cr",
+        "id": "54065470-8b85-4097-9dbf-0c67df637070",
+        "title": "GROWUS Beauty Clipping [VIRAL] ",
+        "brand": "Bounty",
+        "logo": "https://crusercontent.com/organizations/5f7393bb-a65c-54f2-8cda-ec54f2cfa061/logo/07b6af40-5080-418b-bf92-5e4d0beaf87d.webp",
+        "image": "https://crusercontent.com/5f7393bb-a65c-54f2-8cda-ec54f2cfa061/campaigns/thumbnails/2a36b79b-1d93-4fa0-bea4-dc3e2bc66e06.webp",
+        "url": "https://contentrewards.com/c/campaigns/54065470-8b85-4097-9dbf-0c67df637070",
+        "description": "Make short videos for Growus, the Korean hair care brand. Pick one of our viral formats and make your own version. Footage is provided, so no filming needed. TikTok + Reels, $2 per 1K views, up to $200 per post. 40%+ USA and Canada audience. Read the Notion before posting.",
+        "launchedAt": "2026-12-27T16:25:13.000Z",
+        "endsAt": null,
+        "total": 3412,
+        "spent": 0,
+        "payout": {
+          "name": "💵 Rate",
+          "value": "$2 / 1K views"
+        },
+        "platforms": [
+          "instagram",
+          "tiktok"
+        ],
+        "category": "Beauty Brand, Consumer Brand",
+        "note": null,
+        "open": true
+      }
+    },
+    "vyro:6b291d7c2ec5ceba07ba6ae9": {
+      "messageId": "1586789754228449513",
+      "source": "vyro",
+      "id": "6b291d7c2ec5ceba07ba6ae9",
+      "hash": "{\"title\":\"Decory\",\"url\":\"https://vyro.com/campaigns/decory-MnDIl1Oa\",\"color\":2278750,\"author\":{\"name\":\"THE AI JOURNEY, INC.\",\"icon_url\":\"https://cdn.vyro.com/dSKA4U0O/$dSKA4U0O.png\"},\"description\":\"\",\"fields\":[{\"name\":\"💵 Payout\",\"value\":\"See campaign\",\"inline\":true},{\"name\":\"💰 Budget left\",\"value\":\"$462 of $700 (66% left)\",\"inline\":true},{\"name\":\"📱 Platforms\",\"value\":\"TikTok, Instagram\",\"inline\":true},{\"name\":\"⏳ Ends\",\"value\":\"<t:1798984800:R>\",\"inline\":true},{\"name\":\"📝 Note\",\"value\":\"Language: EN\",\"inline\":true}],\"footer\":{\"text\":\"Vyro · live budget, updated automatically · click the title to join\"},\"timestamp\":\"2026-12-27T16:55:48.759Z\"}",
+      "campaign": {
+        "key": "vyro:6b291d7c2ec5ceba07ba6ae9",
+        "source": "vyro",
+        "id": "6b291d7c2ec5ceba07ba6ae9",
+        "title": "Decory",
+        "brand": "THE AI JOURNEY, INC.",
+        "logo": "https://cdn.vyro.com/dSKA4U0O/$dSKA4U0O.png",
+        "image": null,
+        "url": "https://vyro.com/campaigns/decory-MnDIl1Oa",
+        "description": null,
+        "launchedAt": "2026-12-27T16:55:48.759Z",
+        "endsAt": "2027-01-03T14:00:00.000Z",
+        "total": 700,
+        "spent": 237.63,
+        "payout": {
+          "name": "💵 Payout",
+          "value": "See campaign"
+        },
+        "platforms": [
+          "tiktok",
+          "instagram"
+        ],
+        "category": null,
+        "note": "Language: EN",
+        "open": true
+      }
+    },
+    "vyro:6b2c6fb978417de5f36b0858": {
+      "messageId": "1586789756614869034",
+      "source": "vyro",
+      "id": "6b2c6fb978417de5f36b0858",
+      "hash": "{\"title\":\"Pat Ridge | Viral Clips 2\",\"url\":\"https://vyro.com/campaigns/pat-ridge-viral-clips-nZKuPGRz\",\"color\":2278750,\"author\":{\"name\":\"Graceland Ranch\",\"icon_url\":\"https://cdn.vyro.com/HW2XKYxU/$HW2XKYxU.png\"},\"description\":\"\",\"fields\":[{\"name\":\"💵 Payout\",\"value\":\"See campaign\",\"inline\":true},{\"name\":\"💰 Budget left\",\"value\":\"$385 of $700 (55% left)\",\"inline\":true},{\"name\":\"📱 Platforms\",\"value\":\"TikTok, YouTube, X, Instagram\",\"inline\":true},{\"name\":\"⏳ Ends\",\"value\":\"<t:1799503200:R>\",\"inline\":true},{\"name\":\"📝 Note\",\"value\":\"Language: EN\",\"inline\":true}],\"footer\":{\"text\":\"Vyro · live budget, updated automatically · click the title to join\"},\"timestamp\":\"2026-12-27T16:55:48.760Z\"}",
+      "campaign": {
+        "key": "vyro:6b2c6fb978417de5f36b0858",
+        "source": "vyro",
+        "id": "6b2c6fb978417de5f36b0858",
+        "title": "Pat Ridge | Viral Clips 2",
+        "brand": "Graceland Ranch",
+        "logo": "https://cdn.vyro.com/HW2XKYxU/$HW2XKYxU.png",
+        "image": null,
+        "url": "https://vyro.com/campaigns/pat-ridge-viral-clips-nZKuPGRz",
+        "description": null,
+        "launchedAt": "2026-12-27T16:55:48.760Z",
+        "endsAt": "2027-01-09T14:00:00.000Z",
+        "total": 700,
+        "spent": 315,
+        "payout": {
+          "name": "💵 Payout",
+          "value": "See campaign"
+        },
+        "platforms": [
+          "tiktok",
+          "youtube",
+          "x",
+          "instagram"
+        ],
+        "category": null,
+        "note": "Language: EN",
+        "open": true
+      }
+    },
+    "cr:b580734e-af09-427f-bca5-61bfb4b7daa9": {
+      "messageId": "1586812413754343558",
+      "source": "cr",
+      "id": "b580734e-af09-427f-bca5-61bfb4b7daa9",
+      "hash": "{\"title\":\"SixFiveNine.io Clipping\",\"url\":\"https://contentrewards.com/c/campaigns/b580734e-af09-427f-bca5-61bfb4b7daa9\",\"color\":9133302,\"author\":{\"name\":\"ClipLaunch\",\"icon_url\":\"https://crusercontent.com/organizations/43893b4f-434d-549b-9037-4f1c62984ff2/logo/b467c12e-19de-4ec5-a9c0-a6505c552ace.webp\"},\"description\":\"Create viral streamer clips featuring SixFiveNine.io gameplay! Turn funny moments, reactions and entertaining streamer content into engaging short-form videos that build brand awareness and drive new sign-ups.\",\"fields\":[{\"name\":\"💵 Rate\",\"value\":\"$1.50 / 1K views\",\"inline\":true},{\"name\":\"💰 Budget left\",\"value\":\"$3K of $3K (99% left)\",\"inline\":true},{\"name\":\"📱 Platforms\",\"value\":\"Instagram, TikTok, YouTube\",\"inline\":true},{\"name\":\"🏷️ Category\",\"value\":\"Gaming\",\"inline\":true}],\"image\":{\"url\":\"https://crusercontent.com/43893b4f-434d-549b-9037-4f1c62984ff2/campaigns/thumbnails/e54f1ac9-7867-493e-95e6-863ff38e7298.webp\"},\"footer\":{\"text\":\"Content Rewards · live budget, updated automatically · click the title to join\"},\"timestamp\":\"2026-12-27T18:25:05.000Z\"}",
+      "campaign": {
+        "key": "cr:b580734e-af09-427f-bca5-61bfb4b7daa9",
+        "source": "cr",
+        "id": "b580734e-af09-427f-bca5-61bfb4b7daa9",
+        "title": "SixFiveNine.io Clipping",
+        "brand": "ClipLaunch",
+        "logo": "https://crusercontent.com/organizations/43893b4f-434d-549b-9037-4f1c62984ff2/logo/b467c12e-19de-4ec5-a9c0-a6505c552ace.webp",
+        "image": "https://crusercontent.com/43893b4f-434d-549b-9037-4f1c62984ff2/campaigns/thumbnails/e54f1ac9-7867-493e-95e6-863ff38e7298.webp",
+        "url": "https://contentrewards.com/c/campaigns/b580734e-af09-427f-bca5-61bfb4b7daa9",
+        "description": "Create viral streamer clips featuring SixFiveNine.io gameplay! Turn funny moments, reactions and entertaining streamer content into engaging short-form videos that build brand awareness and drive new sign-ups.",
+        "launchedAt": "2026-12-27T18:25:05.000Z",
+        "endsAt": null,
+        "total": 3050,
+        "spent": 23.62,
+        "payout": {
+          "name": "💵 Rate",
+          "value": "$1.50 / 1K views"
+        },
+        "platforms": [
+          "instagram",
+          "tiktok",
+          "youtube"
+        ],
+        "category": "Gaming",
+        "note": null,
+        "open": true
+      }
+    },
+    "cr:8d3ea365-38c8-4aec-aa03-cd1f97a3fad3": {
+      "messageId": "1586832539446935595",
+      "source": "cr",
+      "id": "8d3ea365-38c8-4aec-aa03-cd1f97a3fad3",
+      "hash": "{\"title\":\"TrollHeim: Gnomes Clipping\",\"url\":\"https://contentrewards.com/c/campaigns/8d3ea365-38c8-4aec-aa03-cd1f97a3fad3\",\"color\":9133302,\"author\":{\"name\":\"ClipUp Official\",\"icon_url\":\"https://crusercontent.com/organizations/f30ae1b6-4d4e-500e-9742-07f43aa53c60/logo/c9129d43-25a3-4f57-9d44-851d0adcbd12.webp\"},\"description\":\"Clip for the second gameplay campaign of TrollHeim! Insane new survival game to play with your friends!\",\"fields\":[{\"name\":\"💵 Rate\",\"value\":\"$2 / 1K views\",\"inline\":true},{\"name\":\"💰 Budget left\",\"value\":\"$3.6K of $4K (90% left)\",\"inline\":true},{\"name\":\"📱 Platforms\",\"value\":\"Instagram, TikTok, YouTube\",\"inline\":true},{\"name\":\"🏷️ Category\",\"value\":\"PC Gaming, Gaming\",\"inline\":true}],\"image\":{\"url\":\"https://crusercontent.com/f30ae1b6-4d4e-500e-9742-07f43aa53c60/campaigns/thumbnails/776cf05a-2683-45b9-af9a-ba64c8cafb2a.webp\"},\"footer\":{\"text\":\"Content Rewards · live budget, updated automatically · click the title to join\"},\"timestamp\":\"2026-12-27T19:36:38.000Z\"}",
+      "campaign": {
+        "key": "cr:8d3ea365-38c8-4aec-aa03-cd1f97a3fad3",
+        "source": "cr",
+        "id": "8d3ea365-38c8-4aec-aa03-cd1f97a3fad3",
+        "title": "TrollHeim: Gnomes Clipping",
+        "brand": "ClipUp Official",
+        "logo": "https://crusercontent.com/organizations/f30ae1b6-4d4e-500e-9742-07f43aa53c60/logo/c9129d43-25a3-4f57-9d44-851d0adcbd12.webp",
+        "image": "https://crusercontent.com/f30ae1b6-4d4e-500e-9742-07f43aa53c60/campaigns/thumbnails/776cf05a-2683-45b9-af9a-ba64c8cafb2a.webp",
+        "url": "https://contentrewards.com/c/campaigns/8d3ea365-38c8-4aec-aa03-cd1f97a3fad3",
+        "description": "Clip for the second gameplay campaign of TrollHeim! Insane new survival game to play with your friends!",
+        "launchedAt": "2026-12-27T19:36:38.000Z",
+        "endsAt": null,
+        "total": 4000,
+        "spent": 381.5,
+        "payout": {
+          "name": "💵 Rate",
+          "value": "$2 / 1K views"
+        },
+        "platforms": [
+          "instagram",
+          "tiktok",
+          "youtube"
+        ],
+        "category": "PC Gaming, Gaming",
+        "note": null,
+        "open": true
+      }
+    },
+    "cr:c6d78679-30b0-4c8b-ae19-84b4a78f8ca6": {
+      "messageId": "1586875320978374768",
+      "source": "cr",
+      "id": "c6d78679-30b0-4c8b-ae19-84b4a78f8ca6",
+      "hash": "{\"title\":\"Tesana Gaming Clips\",\"url\":\"https://contentrewards.com/c/campaigns/c6d78679-30b0-4c8b-ae19-84b4a78f8ca6\",\"color\":9133302,\"author\":{\"name\":\"Tesana\"},\"description\":\"Create engaging short clips featuring any game on Tesana. Visit tesana.com to play for free and get your own footage. In your clip, let viewers know they can play the game on Tesana or that it's a free web game.\",\"fields\":[{\"name\":\"💵 Rate\",\"value\":\"$0.75 / 1K views\",\"inline\":true},{\"name\":\"💰 Budget left\",\"value\":\"$1K of $1K (100% left)\",\"inline\":true},{\"name\":\"📱 Platforms\",\"value\":\"Instagram, TikTok\",\"inline\":true},{\"name\":\"🏷️ Category\",\"value\":\"Gaming\",\"inline\":true}],\"image\":{\"url\":\"https://crusercontent.com/6245d28f-5fb8-400f-809f-9a37f6607036/campaigns/thumbnails/a9f59485-79b7-40c7-8987-73661c741034.webp\"},\"footer\":{\"text\":\"Content Rewards · live budget, updated automatically · click the title to join\"},\"timestamp\":\"2026-12-27T22:32:19.000Z\"}",
+      "campaign": {
+        "key": "cr:c6d78679-30b0-4c8b-ae19-84b4a78f8ca6",
+        "source": "cr",
+        "id": "c6d78679-30b0-4c8b-ae19-84b4a78f8ca6",
+        "title": "Tesana Gaming Clips",
+        "brand": "Tesana",
+        "logo": null,
+        "image": "https://crusercontent.com/6245d28f-5fb8-400f-809f-9a37f6607036/campaigns/thumbnails/a9f59485-79b7-40c7-8987-73661c741034.webp",
+        "url": "https://contentrewards.com/c/campaigns/c6d78679-30b0-4c8b-ae19-84b4a78f8ca6",
+        "description": "Create engaging short clips featuring any game on Tesana. Visit tesana.com to play for free and get your own footage. In your clip, let viewers know they can play the game on Tesana or that it's a free web game.",
+        "launchedAt": "2026-12-27T22:32:19.000Z",
+        "endsAt": null,
+        "total": 1000,
+        "spent": 0,
+        "payout": {
+          "name": "💵 Rate",
+          "value": "$0.75 / 1K views"
+        },
+        "platforms": [
+          "instagram",
+          "tiktok"
+        ],
+        "category": "Gaming",
+        "note": null,
+        "open": true
+      }
+    },
+    "cr:f7541921-ae27-47be-852f-41552bc297ff": {
+      "messageId": "1586892945121083535",
+      "source": "cr",
+      "id": "f7541921-ae27-47be-852f-41552bc297ff",
+      "hash": "{\"title\":\"Smart Money Tracking\",\"url\":\"https://contentrewards.com/c/campaigns/f7541921-ae27-47be-852f-41552bc297ff\",\"color\":9133302,\"author\":{\"name\":\"Traide Finder\",\"icon_url\":\"https://crusercontent.com/organizations/fbc4204e-9127-4386-bdb3-353ef9ddf22b/logo/3f026fc6-d607-4058-8a35-e414cf1ec098.webp\"},\"description\":\"Create engaging content promoting Smart Money Crpto x account, our crypto, stocks and macro analysis brand, talk about how accurate our top calls are as seen in the videos, and now we call bottom, will we be right? Creates interest in future predictions. mention that our patreon makes $25k a month.\",\"fields\":[{\"name\":\"💵 Rate\",\"value\":\"$1 / 1K views\",\"inline\":true},{\"name\":\"💰 Budget left\",\"value\":\"$1K of $1K (100% left)\",\"inline\":true},{\"name\":\"📱 Platforms\",\"value\":\"TikTok, X, YouTube\",\"inline\":true},{\"name\":\"🏷️ Category\",\"value\":\"Finance\",\"inline\":true}],\"image\":{\"url\":\"https://crusercontent.com/fbc4204e-9127-4386-bdb3-353ef9ddf22b/campaigns/thumbnails/f7638264-91c1-4f72-97fe-4ac1918d1c5b.webp\"},\"footer\":{\"text\":\"Content Rewards · live budget, updated automatically · click the title to join\"},\"timestamp\":\"2026-12-27T23:38:39.000Z\"}",
+      "campaign": {
+        "key": "cr:f7541921-ae27-47be-852f-41552bc297ff",
+        "source": "cr",
+        "id": "f7541921-ae27-47be-852f-41552bc297ff",
+        "title": "Smart Money Tracking",
+        "brand": "Traide Finder",
+        "logo": "https://crusercontent.com/organizations/fbc4204e-9127-4386-bdb3-353ef9ddf22b/logo/3f026fc6-d607-4058-8a35-e414cf1ec098.webp",
+        "image": "https://crusercontent.com/fbc4204e-9127-4386-bdb3-353ef9ddf22b/campaigns/thumbnails/f7638264-91c1-4f72-97fe-4ac1918d1c5b.webp",
+        "url": "https://contentrewards.com/c/campaigns/f7541921-ae27-47be-852f-41552bc297ff",
+        "description": "Create engaging content promoting Smart Money Crpto x account, our crypto, stocks and macro analysis brand, talk about how accurate our top calls are as seen in the videos, and now we call bottom, will we be right? Creates interest in future predictions. mention that our patreon makes $25k a month.",
+        "launchedAt": "2026-12-27T23:38:39.000Z",
+        "endsAt": null,
+        "total": 1000,
+        "spent": 0,
+        "payout": {
+          "name": "💵 Rate",
+          "value": "$1 / 1K views"
+        },
+        "platforms": [
+          "tiktok",
+          "x",
+          "youtube"
+        ],
+        "category": "Finance",
+        "note": null,
+        "open": true
+      }
+    },
+    "cr:ca68c92f-95f8-4124-8bb3-b5434e1c14ff": {
+      "messageId": "1587644719284887768",
+      "source": "cr",
+      "id": "ca68c92f-95f8-4124-8bb3-b5434e1c14ff",
+      "hash": "{\"title\":\"$2,000 'Thought I Saw an Angel' Sound Campaign\",\"url\":\"https://contentrewards.com/c/campaigns/ca68c92f-95f8-4124-8bb3-b5434e1c14ff\",\"color\":9133302,\"author\":{\"name\":\"ClippedIn\",\"icon_url\":\"https://crusercontent.com/organizations/b5d86b5d-b3a3-5970-809c-81b92ccff73c/logo/b5d86b5d-b3a3-5970-809c-81b92ccff73c.d0df0baf62.png\"},\"description\":\"Charm Pool \\\"Thought I Saw an Angel\\\" Sound Campaign.\\nFirst love, coming of age and nature edits, the reveal on the chorus.\\nOfficial sound only, mute all audio.\\nCaption must include \\\"Thought I Saw an Angel by Charm Pool\\\".\\n60%+ Tier 1 audience.\\n$1 CPM, up to $150 per clip.\\nFull rules in the guidelines.\",\"fields\":[{\"name\":\"💵 Rate\",\"value\":\"$1 / 1K views\",\"inline\":true},{\"name\":\"💰 Budget left\",\"value\":\"$1.2K of $2K (61% left)\",\"inline\":true},{\"name\":\"📱 Platforms\",\"value\":\"Instagram, TikTok\",\"inline\":true},{\"name\":\"🏷️ Category\",\"value\":\"Music\",\"inline\":true}],\"image\":{\"url\":\"https://crusercontent.com/b5d86b5d-b3a3-5970-809c-81b92ccff73c/campaigns/thumbnails/ac7a3531-d796-476a-9850-968f88e0afc4.webp\"},\"footer\":{\"text\":\"Content Rewards · live budget, updated automatically · click the title to join\"},\"timestamp\":\"2026-12-28T16:16:11.000Z\"}",
+      "campaign": {
+        "key": "cr:ca68c92f-95f8-4124-8bb3-b5434e1c14ff",
+        "source": "cr",
+        "id": "ca68c92f-95f8-4124-8bb3-b5434e1c14ff",
+        "title": "$2,000 'Thought I Saw an Angel' Sound Campaign",
+        "brand": "ClippedIn",
+        "logo": "https://crusercontent.com/organizations/b5d86b5d-b3a3-5970-809c-81b92ccff73c/logo/b5d86b5d-b3a3-5970-809c-81b92ccff73c.d0df0baf62.png",
+        "image": "https://crusercontent.com/b5d86b5d-b3a3-5970-809c-81b92ccff73c/campaigns/thumbnails/ac7a3531-d796-476a-9850-968f88e0afc4.webp",
+        "url": "https://contentrewards.com/c/campaigns/ca68c92f-95f8-4124-8bb3-b5434e1c14ff",
+        "description": "Charm Pool \"Thought I Saw an Angel\" Sound Campaign.\nFirst love, coming of age and nature edits, the reveal on the chorus.\nOfficial sound only, mute all audio.\nCaption must include \"Thought I Saw an Angel by Charm Pool\".\n60%+ Tier 1 audience.\n$1 CPM, up to $150 per clip.\nFull rules in the guidelines.",
+        "launchedAt": "2026-12-28T16:16:11.000Z",
+        "endsAt": null,
+        "total": 2000,
+        "spent": 771.76,
+        "payout": {
+          "name": "💵 Rate",
+          "value": "$1 / 1K views"
+        },
+        "platforms": [
+          "instagram",
+          "tiktok"
+        ],
+        "category": "Music",
+        "note": null,
+        "open": true
+      }
+    },
+    "cr:c8504f94-0d83-4b6c-b9bf-b73d1b7c812a": {
+      "messageId": "1587644727224701020",
+      "source": "cr",
+      "id": "c8504f94-0d83-4b6c-b9bf-b73d1b7c812a",
+      "hash": "{\"title\":\"Liftly [SLIDESHOWS]\",\"url\":\"https://contentrewards.com/c/campaigns/c8504f94-0d83-4b6c-b9bf-b73d1b7c812a\",\"color\":9133302,\"author\":{\"name\":\"Reachify\",\"icon_url\":\"https://crusercontent.com/organizations/0b310d3f-2a89-5d8c-9de2-165a1050e36d/logo/0b310d3f-2a89-5d8c-9de2-165a1050e36d.d9f0817a86.png\"},\"description\":\"Create content about liftly and get paid!\",\"fields\":[{\"name\":\"💵 Rate\",\"value\":\"$1 / 1K views\",\"inline\":true},{\"name\":\"💰 Budget left\",\"value\":\"$3K of $3K (100% left)\",\"inline\":true},{\"name\":\"📱 Platforms\",\"value\":\"TikTok\",\"inline\":true},{\"name\":\"🏷️ Category\",\"value\":\"Gym Training, Fitness, Health & Wellness\",\"inline\":true}],\"image\":{\"url\":\"https://crusercontent.com/0b310d3f-2a89-5d8c-9de2-165a1050e36d/campaigns/thumbnails/9a810e9c-4aa6-46a7-abb0-094cbf486022.webp\"},\"footer\":{\"text\":\"Content Rewards · live budget, updated automatically · click the title to join\"},\"timestamp\":\"2026-12-28T16:42:43.000Z\"}",
+      "campaign": {
+        "key": "cr:c8504f94-0d83-4b6c-b9bf-b73d1b7c812a",
+        "source": "cr",
+        "id": "c8504f94-0d83-4b6c-b9bf-b73d1b7c812a",
+        "title": "Liftly [SLIDESHOWS]",
+        "brand": "Reachify",
+        "logo": "https://crusercontent.com/organizations/0b310d3f-2a89-5d8c-9de2-165a1050e36d/logo/0b310d3f-2a89-5d8c-9de2-165a1050e36d.d9f0817a86.png",
+        "image": "https://crusercontent.com/0b310d3f-2a89-5d8c-9de2-165a1050e36d/campaigns/thumbnails/9a810e9c-4aa6-46a7-abb0-094cbf486022.webp",
+        "url": "https://contentrewards.com/c/campaigns/c8504f94-0d83-4b6c-b9bf-b73d1b7c812a",
+        "description": "Create content about liftly and get paid!",
+        "launchedAt": "2026-12-28T16:42:43.000Z",
+        "endsAt": null,
+        "total": 3000,
+        "spent": 8.43,
+        "payout": {
+          "name": "💵 Rate",
+          "value": "$1 / 1K views"
+        },
+        "platforms": [
+          "tiktok"
+        ],
+        "category": "Gym Training, Fitness, Health & Wellness",
+        "note": null,
+        "open": true
+      }
+    },
+    "cr:411d38d4-7689-4103-bb2b-35dedc2cc3f7": {
+      "messageId": "1587644728688513186",
+      "source": "cr",
+      "id": "411d38d4-7689-4103-bb2b-35dedc2cc3f7",
+      "hash": "{\"title\":\"JUST RIGHT | Girls On The Floor\",\"url\":\"https://contentrewards.com/c/campaigns/411d38d4-7689-4103-bb2b-35dedc2cc3f7\",\"color\":9133302,\"author\":{\"name\":\"JUST RIGHT\"},\"description\":\"Girls On The Floor by Just Right, a gritty house track. Post a 15-25s TikTok with our 15-second drop: edit our looping visual, add your own dance or DJ footage, or both. Show artist and title on screen, mark it as an ad, then submit your post.\",\"fields\":[{\"name\":\"💵 Rate\",\"value\":\"$1.50 / 1K views\",\"inline\":true},{\"name\":\"💰 Budget left\",\"value\":\"$981 of $1K (98% left)\",\"inline\":true},{\"name\":\"📱 Platforms\",\"value\":\"TikTok\",\"inline\":true},{\"name\":\"🏷️ Category\",\"value\":\"Music\",\"inline\":true}],\"image\":{\"url\":\"https://crusercontent.com/e69cb8d5-3be4-4638-9703-56bfdece1c35/campaigns/thumbnails/f32a3cb5-d61a-458d-b3c6-aae4ec51ff57.webp\"},\"footer\":{\"text\":\"Content Rewards · live budget, updated automatically · click the title to join\"},\"timestamp\":\"2026-12-28T17:10:21.000Z\"}",
+      "campaign": {
+        "key": "cr:411d38d4-7689-4103-bb2b-35dedc2cc3f7",
+        "source": "cr",
+        "id": "411d38d4-7689-4103-bb2b-35dedc2cc3f7",
+        "title": "JUST RIGHT | Girls On The Floor",
+        "brand": "JUST RIGHT",
+        "logo": null,
+        "image": "https://crusercontent.com/e69cb8d5-3be4-4638-9703-56bfdece1c35/campaigns/thumbnails/f32a3cb5-d61a-458d-b3c6-aae4ec51ff57.webp",
+        "url": "https://contentrewards.com/c/campaigns/411d38d4-7689-4103-bb2b-35dedc2cc3f7",
+        "description": "Girls On The Floor by Just Right, a gritty house track. Post a 15-25s TikTok with our 15-second drop: edit our looping visual, add your own dance or DJ footage, or both. Show artist and title on screen, mark it as an ad, then submit your post.",
+        "launchedAt": "2026-12-28T17:10:21.000Z",
+        "endsAt": null,
+        "total": 1000,
+        "spent": 18.6,
+        "payout": {
+          "name": "💵 Rate",
+          "value": "$1.50 / 1K views"
+        },
+        "platforms": [
+          "tiktok"
+        ],
+        "category": "Music",
+        "note": null,
+        "open": true
+      }
+    },
+    "cr:f07ea435-81e1-4caf-8dfa-4d3d7060600f": {
+      "messageId": "1587644729791746161",
+      "source": "cr",
+      "id": "f07ea435-81e1-4caf-8dfa-4d3d7060600f",
+      "hash": "{\"title\":\"Clips Antoecom  - 0.4$ por cada 1000 views #1\",\"url\":\"https://contentrewards.com/c/campaigns/f07ea435-81e1-4caf-8dfa-4d3d7060600f\",\"color\":9133302,\"author\":{\"name\":\"AntoEcom\",\"icon_url\":\"https://crusercontent.com/organizations/4efc6ea0-62a7-54f2-9470-b07400709ef4/logo/4efc6ea0-62a7-54f2-9470-b07400709ef4.a3a579b2a3.png\"},\"description\":\"Llevar el mayor trafico posible a las redes de Antonia Villa, para que mas gente se entere que hace y poder extender su trabajo a mas ojos del mundo 🌎\",\"fields\":[{\"name\":\"💵 Rate\",\"value\":\"$0.40 / 1K views\",\"inline\":true},{\"name\":\"💰 Budget left\",\"value\":\"$2K of $2K (98% left)\",\"inline\":true},{\"name\":\"📱 Platforms\",\"value\":\"Instagram, TikTok, YouTube\",\"inline\":true},{\"name\":\"🏷️ Category\",\"value\":\"Personal Brand\",\"inline\":true}],\"image\":{\"url\":\"https://crusercontent.com/4efc6ea0-62a7-54f2-9470-b07400709ef4/campaigns/thumbnails/e7dd9afa-7422-4284-9cfa-d965f8f3ee21.webp\"},\"footer\":{\"text\":\"Content Rewards · live budget, updated automatically · click the title to join\"},\"timestamp\":\"2026-12-28T18:57:08.000Z\"}",
+      "campaign": {
+        "key": "cr:f07ea435-81e1-4caf-8dfa-4d3d7060600f",
+        "source": "cr",
+        "id": "f07ea435-81e1-4caf-8dfa-4d3d7060600f",
+        "title": "Clips Antoecom  - 0.4$ por cada 1000 views #1",
+        "brand": "AntoEcom",
+        "logo": "https://crusercontent.com/organizations/4efc6ea0-62a7-54f2-9470-b07400709ef4/logo/4efc6ea0-62a7-54f2-9470-b07400709ef4.a3a579b2a3.png",
+        "image": "https://crusercontent.com/4efc6ea0-62a7-54f2-9470-b07400709ef4/campaigns/thumbnails/e7dd9afa-7422-4284-9cfa-d965f8f3ee21.webp",
+        "url": "https://contentrewards.com/c/campaigns/f07ea435-81e1-4caf-8dfa-4d3d7060600f",
+        "description": "Llevar el mayor trafico posible a las redes de Antonia Villa, para que mas gente se entere que hace y poder extender su trabajo a mas ojos del mundo 🌎",
+        "launchedAt": "2026-12-28T18:57:08.000Z",
+        "endsAt": null,
+        "total": 2000,
+        "spent": 31.04,
+        "payout": {
+          "name": "💵 Rate",
+          "value": "$0.40 / 1K views"
+        },
+        "platforms": [
+          "instagram",
+          "tiktok",
+          "youtube"
+        ],
+        "category": "Personal Brand",
+        "note": null,
+        "open": true
+      }
+    },
+    "cr:204649e0-a930-4021-afa5-fa53671837fc": {
+      "messageId": "1587644731285053674",
+      "source": "cr",
+      "id": "204649e0-a930-4021-afa5-fa53671837fc",
+      "hash": "{\"title\":\"$4,000 Young Jonn \\\"Glass in the Air\\\" Campaign\",\"url\":\"https://contentrewards.com/c/campaigns/204649e0-a930-4021-afa5-fa53671837fc\",\"color\":9133302,\"author\":{\"name\":\"ClippedIn\",\"icon_url\":\"https://crusercontent.com/organizations/b5d86b5d-b3a3-5970-809c-81b92ccff73c/logo/b5d86b5d-b3a3-5970-809c-81b92ccff73c.d0df0baf62.png\"},\"description\":\"Make New Year, celebration and winning edits to \\\"Glass in the Air\\\" by Young Jonn on TikTok and Instagram Reels. Official sound only, text hook on screen, \\\"Glass in the Air by Young Jonn\\\" in the caption. $1 per 1K views, up to $150 per clip. Full rules in the guidelines.\",\"fields\":[{\"name\":\"💵 Rate\",\"value\":\"$1 / 1K views\",\"inline\":true},{\"name\":\"💰 Budget left\",\"value\":\"$3.7K of $4K (92% left)\",\"inline\":true},{\"name\":\"📱 Platforms\",\"value\":\"Instagram, TikTok\",\"inline\":true},{\"name\":\"🏷️ Category\",\"value\":\"Music\",\"inline\":true}],\"image\":{\"url\":\"https://crusercontent.com/b5d86b5d-b3a3-5970-809c-81b92ccff73c/campaigns/thumbnails/02035cb7-ad20-4d21-afdd-ad6e45bc21ae.webp\"},\"footer\":{\"text\":\"Content Rewards · live budget, updated automatically · click the title to join\"},\"timestamp\":\"2026-12-28T20:28:37.000Z\"}",
+      "campaign": {
+        "key": "cr:204649e0-a930-4021-afa5-fa53671837fc",
+        "source": "cr",
+        "id": "204649e0-a930-4021-afa5-fa53671837fc",
+        "title": "$4,000 Young Jonn \"Glass in the Air\" Campaign",
+        "brand": "ClippedIn",
+        "logo": "https://crusercontent.com/organizations/b5d86b5d-b3a3-5970-809c-81b92ccff73c/logo/b5d86b5d-b3a3-5970-809c-81b92ccff73c.d0df0baf62.png",
+        "image": "https://crusercontent.com/b5d86b5d-b3a3-5970-809c-81b92ccff73c/campaigns/thumbnails/02035cb7-ad20-4d21-afdd-ad6e45bc21ae.webp",
+        "url": "https://contentrewards.com/c/campaigns/204649e0-a930-4021-afa5-fa53671837fc",
+        "description": "Make New Year, celebration and winning edits to \"Glass in the Air\" by Young Jonn on TikTok and Instagram Reels. Official sound only, text hook on screen, \"Glass in the Air by Young Jonn\" in the caption. $1 per 1K views, up to $150 per clip. Full rules in the guidelines.",
+        "launchedAt": "2026-12-28T20:28:37.000Z",
+        "endsAt": null,
+        "total": 4000,
+        "spent": 311.63,
+        "payout": {
+          "name": "💵 Rate",
+          "value": "$1 / 1K views"
+        },
+        "platforms": [
+          "instagram",
+          "tiktok"
+        ],
+        "category": "Music",
+        "note": null,
+        "open": true
+      }
+    },
+    "cr:6a48403c-e909-4a85-acab-c76af509fcd6": {
+      "messageId": "1587644732891340905",
+      "source": "cr",
+      "id": "6a48403c-e909-4a85-acab-c76af509fcd6",
+      "hash": "{\"title\":\"Julzzess Edits\",\"url\":\"https://contentrewards.com/c/campaigns/6a48403c-e909-4a85-acab-c76af509fcd6\",\"color\":9133302,\"author\":{\"name\":\"meow\"},\"description\":\"Make comparison, looksmaxxing and lookalike edits of Jules (@julzzess). $0.10 per 1K approved views, 5K view minimum per clip. Post on TikTok, IG Reels or YT Shorts, tag @julzzess and tell viewers to follow her. Read the full guidelines (Google Doc) before posting\",\"fields\":[{\"name\":\"💵 Rate\",\"value\":\"$0.10 / 1K views\",\"inline\":true},{\"name\":\"💰 Budget left\",\"value\":\"$401 of $1K (40% left)\",\"inline\":true},{\"name\":\"📱 Platforms\",\"value\":\"Instagram, TikTok, X, YouTube\",\"inline\":true},{\"name\":\"🏷️ Category\",\"value\":\"Entertainment\",\"inline\":true}],\"image\":{\"url\":\"https://crusercontent.com/40a0875b-58ba-420d-a85a-63d0a22ce0c8/campaigns/thumbnails/5f6a8ee3-033f-4ec6-9b4e-6bb1991d555b.webp\"},\"footer\":{\"text\":\"Content Rewards · live budget, updated automatically · click the title to join\"},\"timestamp\":\"2026-12-28T23:52:52.000Z\"}",
+      "campaign": {
+        "key": "cr:6a48403c-e909-4a85-acab-c76af509fcd6",
+        "source": "cr",
+        "id": "6a48403c-e909-4a85-acab-c76af509fcd6",
+        "title": "Julzzess Edits",
+        "brand": "meow",
+        "logo": null,
+        "image": "https://crusercontent.com/40a0875b-58ba-420d-a85a-63d0a22ce0c8/campaigns/thumbnails/5f6a8ee3-033f-4ec6-9b4e-6bb1991d555b.webp",
+        "url": "https://contentrewards.com/c/campaigns/6a48403c-e909-4a85-acab-c76af509fcd6",
+        "description": "Make comparison, looksmaxxing and lookalike edits of Jules (@julzzess). $0.10 per 1K approved views, 5K view minimum per clip. Post on TikTok, IG Reels or YT Shorts, tag @julzzess and tell viewers to follow her. Read the full guidelines (Google Doc) before posting",
+        "launchedAt": "2026-12-28T23:52:52.000Z",
+        "endsAt": null,
+        "total": 1000,
+        "spent": 598.72,
+        "payout": {
+          "name": "💵 Rate",
+          "value": "$0.10 / 1K views"
+        },
+        "platforms": [
+          "instagram",
+          "tiktok",
+          "x",
+          "youtube"
+        ],
+        "category": "Entertainment",
+        "note": null,
+        "open": true
+      }
+    },
+    "cr:027f8e38-8b9e-467a-967f-83aba816ce89": {
+      "messageId": "1587644734812192861",
+      "source": "cr",
+      "id": "027f8e38-8b9e-467a-967f-83aba816ce89",
+      "hash": "{\"title\":\"Xizzxy Clips\",\"url\":\"https://contentrewards.com/c/campaigns/027f8e38-8b9e-467a-967f-83aba816ce89\",\"color\":9133302,\"author\":{\"name\":\"meow\"},\"description\":\"Make edits of Xizzxy or clip funny, viral moments from her Twitch streams. $0.10 per 1K approved views, 5K view minimum per video. Post on TikTok, IG Reels or YT Shorts, tag @xizzxy and tell viewers to follow her. Read the full guidelines (google doc) before posting.\",\"fields\":[{\"name\":\"💵 Rate\",\"value\":\"$0.10 / 1K views\",\"inline\":true},{\"name\":\"💰 Budget left\",\"value\":\"$416 of $1K (42% left)\",\"inline\":true},{\"name\":\"📱 Platforms\",\"value\":\"Instagram, TikTok, X, YouTube\",\"inline\":true},{\"name\":\"🏷️ Category\",\"value\":\"Entertainment\",\"inline\":true}],\"image\":{\"url\":\"https://crusercontent.com/40a0875b-58ba-420d-a85a-63d0a22ce0c8/campaigns/thumbnails/a3b84f95-a42a-4207-b17a-730c8fe917e5.webp\"},\"footer\":{\"text\":\"Content Rewards · live budget, updated automatically · click the title to join\"},\"timestamp\":\"2026-12-29T01:09:30.000Z\"}",
+      "campaign": {
+        "key": "cr:027f8e38-8b9e-467a-967f-83aba816ce89",
+        "source": "cr",
+        "id": "027f8e38-8b9e-467a-967f-83aba816ce89",
+        "title": "Xizzxy Clips",
+        "brand": "meow",
+        "logo": null,
+        "image": "https://crusercontent.com/40a0875b-58ba-420d-a85a-63d0a22ce0c8/campaigns/thumbnails/a3b84f95-a42a-4207-b17a-730c8fe917e5.webp",
+        "url": "https://contentrewards.com/c/campaigns/027f8e38-8b9e-467a-967f-83aba816ce89",
+        "description": "Make edits of Xizzxy or clip funny, viral moments from her Twitch streams. $0.10 per 1K approved views, 5K view minimum per video. Post on TikTok, IG Reels or YT Shorts, tag @xizzxy and tell viewers to follow her. Read the full guidelines (google doc) before posting.",
+        "launchedAt": "2026-12-29T01:09:30.000Z",
+        "endsAt": null,
+        "total": 1000,
+        "spent": 584.27,
+        "payout": {
+          "name": "💵 Rate",
+          "value": "$0.10 / 1K views"
+        },
+        "platforms": [
+          "instagram",
+          "tiktok",
+          "x",
+          "youtube"
+        ],
+        "category": "Entertainment",
+        "note": null,
+        "open": true
+      }
+    },
+    "cr:6cde2caf-af73-43a9-8821-c6ee0621d4e7": {
+      "messageId": "1587644737261674648",
+      "source": "cr",
+      "id": "6cde2caf-af73-43a9-8821-c6ee0621d4e7",
+      "hash": "{\"title\":\"Brandi Carlile | Clipping\",\"url\":\"https://contentrewards.com/c/campaigns/6cde2caf-af73-43a9-8821-c6ee0621d4e7\",\"color\":9133302,\"author\":{\"name\":\"The Clip Ship\",\"icon_url\":\"https://crusercontent.com/organizations/39e747b5-a3dd-54c5-a2b6-26239ffd61ee/logo/39e747b5-a3dd-54c5-a2b6-26239ffd61ee.6ca885a10e.png\"},\"description\":\"Clip Brandi Carlile’s performances and her interview with Amy Poehler from the approved folders, and attach the official campaign sound on every post. Show people how talented and funny she is.\",\"fields\":[{\"name\":\"💵 Rate\",\"value\":\"$1.50 / 1K views\",\"inline\":true},{\"name\":\"💰 Budget left\",\"value\":\"$3.5K of $3.8K (91% left)\",\"inline\":true},{\"name\":\"📱 Platforms\",\"value\":\"Instagram, TikTok\",\"inline\":true},{\"name\":\"🏷️ Category\",\"value\":\"Podcasts, Entertainment\",\"inline\":true}],\"image\":{\"url\":\"https://crusercontent.com/39e747b5-a3dd-54c5-a2b6-26239ffd61ee/campaigns/thumbnails/d96d9717-67b8-43f8-83a3-3e11ed356a0a.webp\"},\"footer\":{\"text\":\"Content Rewards · live budget, updated automatically · click the title to join\"},\"timestamp\":\"2026-12-29T20:20:33.000Z\"}",
+      "campaign": {
+        "key": "cr:6cde2caf-af73-43a9-8821-c6ee0621d4e7",
+        "source": "cr",
+        "id": "6cde2caf-af73-43a9-8821-c6ee0621d4e7",
+        "title": "Brandi Carlile | Clipping",
+        "brand": "The Clip Ship",
+        "logo": "https://crusercontent.com/organizations/39e747b5-a3dd-54c5-a2b6-26239ffd61ee/logo/39e747b5-a3dd-54c5-a2b6-26239ffd61ee.6ca885a10e.png",
+        "image": "https://crusercontent.com/39e747b5-a3dd-54c5-a2b6-26239ffd61ee/campaigns/thumbnails/d96d9717-67b8-43f8-83a3-3e11ed356a0a.webp",
+        "url": "https://contentrewards.com/c/campaigns/6cde2caf-af73-43a9-8821-c6ee0621d4e7",
+        "description": "Clip Brandi Carlile’s performances and her interview with Amy Poehler from the approved folders, and attach the official campaign sound on every post. Show people how talented and funny she is.",
+        "launchedAt": "2026-12-29T20:20:33.000Z",
+        "endsAt": null,
+        "total": 3844.45,
+        "spent": 343.61,
+        "payout": {
+          "name": "💵 Rate",
+          "value": "$1.50 / 1K views"
+        },
+        "platforms": [
+          "instagram",
+          "tiktok"
+        ],
+        "category": "Podcasts, Entertainment",
+        "note": null,
+        "open": true
+      }
+    },
+    "cr:65c6d11e-b2c6-43a0-bdd7-07eef65d6e3b": {
+      "messageId": "1587644738545262645",
+      "source": "cr",
+      "id": "65c6d11e-b2c6-43a0-bdd7-07eef65d6e3b",
+      "hash": "{\"title\":\"$10,000 PBInvesting Dedicated Account Campaign\",\"url\":\"https://contentrewards.com/c/campaigns/65c6d11e-b2c6-43a0-bdd7-07eef65d6e3b\",\"color\":9133302,\"author\":{\"name\":\"Reach\",\"icon_url\":\"https://crusercontent.com/organizations/fe520411-733d-5812-a383-b56f9575d049/logo/fe520411-733d-5812-a383-b56f9575d049.05c048630f.png\"},\"description\":\"Clip PBInvesting and get paid! Turn PBInvesting's videos, streams and social posts into short-form content for TikTok and Instagram Reels.\\n\\nRead the Rules & Requirements here: https://reachclipping.whop.site/brief/BZaVRnVOwtN2rwH63vAQcTrB\",\"fields\":[{\"name\":\"💵 Rate\",\"value\":\"$1 / 1K views\",\"inline\":true},{\"name\":\"💰 Budget left\",\"value\":\"$8.4K of $10K (84% left)\",\"inline\":true},{\"name\":\"📱 Platforms\",\"value\":\"Instagram, TikTok\",\"inline\":true},{\"name\":\"🏷️ Category\",\"value\":\"Finance\",\"inline\":true}],\"image\":{\"url\":\"https://crusercontent.com/fe520411-733d-5812-a383-b56f9575d049/campaigns/thumbnails/6df3c9a6-45fb-4ac1-ad57-16ea7299e3da.webp\"},\"footer\":{\"text\":\"Content Rewards · live budget, updated automatically · click the title to join\"},\"timestamp\":\"2026-12-29T20:26:23.000Z\"}",
+      "campaign": {
+        "key": "cr:65c6d11e-b2c6-43a0-bdd7-07eef65d6e3b",
+        "source": "cr",
+        "id": "65c6d11e-b2c6-43a0-bdd7-07eef65d6e3b",
+        "title": "$10,000 PBInvesting Dedicated Account Campaign",
+        "brand": "Reach",
+        "logo": "https://crusercontent.com/organizations/fe520411-733d-5812-a383-b56f9575d049/logo/fe520411-733d-5812-a383-b56f9575d049.05c048630f.png",
+        "image": "https://crusercontent.com/fe520411-733d-5812-a383-b56f9575d049/campaigns/thumbnails/6df3c9a6-45fb-4ac1-ad57-16ea7299e3da.webp",
+        "url": "https://contentrewards.com/c/campaigns/65c6d11e-b2c6-43a0-bdd7-07eef65d6e3b",
+        "description": "Clip PBInvesting and get paid! Turn PBInvesting's videos, streams and social posts into short-form content for TikTok and Instagram Reels.\n\nRead the Rules & Requirements here: https://reachclipping.whop.site/brief/BZaVRnVOwtN2rwH63vAQcTrB",
+        "launchedAt": "2026-12-29T20:26:23.000Z",
+        "endsAt": null,
+        "total": 10000,
+        "spent": 1591.74,
+        "payout": {
+          "name": "💵 Rate",
+          "value": "$1 / 1K views"
+        },
+        "platforms": [
+          "instagram",
+          "tiktok"
+        ],
+        "category": "Finance",
+        "note": null,
+        "open": true
+      }
+    },
+    "cr:f39dc295-6291-4823-93c2-1cfee195c66b": {
+      "messageId": "1587644742315942024",
+      "source": "cr",
+      "id": "f39dc295-6291-4823-93c2-1cfee195c66b",
+      "hash": "{\"title\":\"[EASY $$$] MAKEUP & NOSTALGIA TREND TIKTOKS\",\"url\":\"https://contentrewards.com/c/campaigns/f39dc295-6291-4823-93c2-1cfee195c66b\",\"color\":9133302,\"author\":{\"name\":\"Duetti\",\"icon_url\":\"https://crusercontent.com/organizations/e9c758d9-3ddd-53dc-b5e0-9650a5015d7e/logo/e9c758d9-3ddd-53dc-b5e0-9650a5015d7e.28f404c0e0.jpg\"},\"description\":\"Get paid easy by posting with our sound! We're looking for beauty/lifestyle clipping and 2016-2018 nostalgia (makeup, grwms, squishies, slime, etc)! We have some examples linked below for inspiration on what we're looking for!\\nBe creative and have fun!\\n\\nSong: Goblins from Mars - Cold Blooded Love\",\"fields\":[{\"name\":\"💵 Rate\",\"value\":\"$1.25 / 1K views\",\"inline\":true},{\"name\":\"💰 Budget left\",\"value\":\"$571 of $1K (57% left)\",\"inline\":true},{\"name\":\"📱 Platforms\",\"value\":\"TikTok\",\"inline\":true},{\"name\":\"🏷️ Category\",\"value\":\"Music\",\"inline\":true}],\"image\":{\"url\":\"https://crusercontent.com/e9c758d9-3ddd-53dc-b5e0-9650a5015d7e/campaigns/thumbnails/4443d097-3e1b-4d0e-9351-b32ba760ce26.webp\"},\"footer\":{\"text\":\"Content Rewards · live budget, updated automatically · click the title to join\"},\"timestamp\":\"2026-12-29T23:13:38.000Z\"}",
+      "campaign": {
+        "key": "cr:f39dc295-6291-4823-93c2-1cfee195c66b",
+        "source": "cr",
+        "id": "f39dc295-6291-4823-93c2-1cfee195c66b",
+        "title": "[EASY $$$] MAKEUP & NOSTALGIA TREND TIKTOKS",
+        "brand": "Duetti",
+        "logo": "https://crusercontent.com/organizations/e9c758d9-3ddd-53dc-b5e0-9650a5015d7e/logo/e9c758d9-3ddd-53dc-b5e0-9650a5015d7e.28f404c0e0.jpg",
+        "image": "https://crusercontent.com/e9c758d9-3ddd-53dc-b5e0-9650a5015d7e/campaigns/thumbnails/4443d097-3e1b-4d0e-9351-b32ba760ce26.webp",
+        "url": "https://contentrewards.com/c/campaigns/f39dc295-6291-4823-93c2-1cfee195c66b",
+        "description": "Get paid easy by posting with our sound! We're looking for beauty/lifestyle clipping and 2016-2018 nostalgia (makeup, grwms, squishies, slime, etc)! We have some examples linked below for inspiration on what we're looking for!\nBe creative and have fun!\n\nSong: Goblins from Mars - Cold Blooded Love",
+        "launchedAt": "2026-12-29T23:13:38.000Z",
+        "endsAt": null,
+        "total": 1000,
+        "spent": 429.22,
+        "payout": {
+          "name": "💵 Rate",
+          "value": "$1.25 / 1K views"
+        },
+        "platforms": [
+          "tiktok"
+        ],
+        "category": "Music",
+        "note": null,
+        "open": true
+      }
+    },
+    "cr:230e92bc-24f8-453e-a0e5-14d8cabbe2bb": {
+      "messageId": "1587840193837269014",
+      "source": "cr",
+      "id": "230e92bc-24f8-453e-a0e5-14d8cabbe2bb",
+      "hash": "{\"title\":\"Turn Tattoo apprentice stories into short clips.\",\"url\":\"https://contentrewards.com/c/campaigns/230e92bc-24f8-453e-a0e5-14d8cabbe2bb\",\"color\":9133302,\"author\":{\"name\":\"Ink Different Tattoos\",\"icon_url\":\"https://crusercontent.com/organizations/f80a61cc-1fc8-4a6f-9ba6-db658ca4244a/logo/da9e62c6-3bb8-4add-9cf5-2a59787f8c23.webp\"},\"description\":\"Cut vertical clips from our Tattoo Apprentice and mentor interviews. These are real Tattoo apprentices who talk about their journey on finding a good apprenticeship and becoming a Tattoo Artist at Ink Different. US views only.\",\"fields\":[{\"name\":\"💵 Rate\",\"value\":\"$2.50 / 1K views\",\"inline\":true},{\"name\":\"💰 Budget left\",\"value\":\"$1K of $1K (100% left)\",\"inline\":true},{\"name\":\"📱 Platforms\",\"value\":\"Facebook, Instagram, TikTok, YouTube\",\"inline\":true},{\"name\":\"🏷️ Category\",\"value\":\"Education\",\"inline\":true}],\"image\":{\"url\":\"https://crusercontent.com/f80a61cc-1fc8-4a6f-9ba6-db658ca4244a/campaigns/thumbnails/b87c9752-96b5-4227-81fa-443144cf6d9e.webp\"},\"footer\":{\"text\":\"Content Rewards · live budget, updated automatically · click the title to join\"},\"timestamp\":\"2026-12-30T14:22:36.000Z\"}",
+      "campaign": {
+        "key": "cr:230e92bc-24f8-453e-a0e5-14d8cabbe2bb",
+        "source": "cr",
+        "id": "230e92bc-24f8-453e-a0e5-14d8cabbe2bb",
+        "title": "Turn Tattoo apprentice stories into short clips.",
+        "brand": "Ink Different Tattoos",
+        "logo": "https://crusercontent.com/organizations/f80a61cc-1fc8-4a6f-9ba6-db658ca4244a/logo/da9e62c6-3bb8-4add-9cf5-2a59787f8c23.webp",
+        "image": "https://crusercontent.com/f80a61cc-1fc8-4a6f-9ba6-db658ca4244a/campaigns/thumbnails/b87c9752-96b5-4227-81fa-443144cf6d9e.webp",
+        "url": "https://contentrewards.com/c/campaigns/230e92bc-24f8-453e-a0e5-14d8cabbe2bb",
+        "description": "Cut vertical clips from our Tattoo Apprentice and mentor interviews. These are real Tattoo apprentices who talk about their journey on finding a good apprenticeship and becoming a Tattoo Artist at Ink Different. US views only.",
+        "launchedAt": "2026-12-30T14:22:36.000Z",
+        "endsAt": null,
+        "total": 1000,
+        "spent": 0,
+        "payout": {
+          "name": "💵 Rate",
+          "value": "$2.50 / 1K views"
+        },
+        "platforms": [
+          "facebook",
+          "instagram",
+          "tiktok",
+          "youtube"
+        ],
+        "category": "Education",
+        "note": null,
+        "open": true
+      }
+    },
+    "cr:bb39ba28-5dcd-4650-93a8-312572628a33": {
+      "messageId": "1587842704182616256",
+      "source": "cr",
+      "id": "bb39ba28-5dcd-4650-93a8-312572628a33",
+      "hash": "{\"title\":\"Nebula x Messager (FR)\",\"url\":\"https://contentrewards.com/c/campaigns/bb39ba28-5dcd-4650-93a8-312572628a33\",\"color\":9133302,\"author\":{\"name\":\"Messager Clipping\",\"icon_url\":\"https://crusercontent.com/organizations/adb275b0-6d83-4fbd-bebf-ead959ac5798/logo/5c852a4a-d2e2-49f9-9ac1-8de92e77e878.webp\"},\"description\":\"La campagne de clipping sur l'artiste FR Nebula poussée par Messager. Fais des clips sur sa musique (edit aura, foot, etc) et sois payé aux 1000 vues (en respectant les règles bien sûr).\",\"fields\":[{\"name\":\"💵 Rate\",\"value\":\"$1 / 1K views\",\"inline\":true},{\"name\":\"💰 Budget left\",\"value\":\"$661 of $1K (66% left)\",\"inline\":true},{\"name\":\"📱 Platforms\",\"value\":\"Instagram, TikTok, YouTube\",\"inline\":true},{\"name\":\"🏷️ Category\",\"value\":\"Music\",\"inline\":true}],\"image\":{\"url\":\"https://crusercontent.com/adb275b0-6d83-4fbd-bebf-ead959ac5798/campaigns/thumbnails/e30df28c-3b73-4e5f-9b2d-668cc97ff6cf.webp\"},\"footer\":{\"text\":\"Content Rewards · live budget, updated automatically · click the title to join\"},\"timestamp\":\"2026-12-30T13:01:09.000Z\"}",
+      "campaign": {
+        "key": "cr:bb39ba28-5dcd-4650-93a8-312572628a33",
+        "source": "cr",
+        "id": "bb39ba28-5dcd-4650-93a8-312572628a33",
+        "title": "Nebula x Messager (FR)",
+        "brand": "Messager Clipping",
+        "logo": "https://crusercontent.com/organizations/adb275b0-6d83-4fbd-bebf-ead959ac5798/logo/5c852a4a-d2e2-49f9-9ac1-8de92e77e878.webp",
+        "image": "https://crusercontent.com/adb275b0-6d83-4fbd-bebf-ead959ac5798/campaigns/thumbnails/e30df28c-3b73-4e5f-9b2d-668cc97ff6cf.webp",
+        "url": "https://contentrewards.com/c/campaigns/bb39ba28-5dcd-4650-93a8-312572628a33",
+        "description": "La campagne de clipping sur l'artiste FR Nebula poussée par Messager. Fais des clips sur sa musique (edit aura, foot, etc) et sois payé aux 1000 vues (en respectant les règles bien sûr).",
+        "launchedAt": "2026-12-30T13:01:09.000Z",
+        "endsAt": null,
+        "total": 1000,
+        "spent": 338.77,
+        "payout": {
+          "name": "💵 Rate",
+          "value": "$1 / 1K views"
+        },
+        "platforms": [
+          "instagram",
+          "tiktok",
+          "youtube"
+        ],
+        "category": "Music",
+        "note": null,
+        "open": true
+      }
+    },
+    "cr:eaa90991-b29d-4713-9985-92e2f5b72912": {
+      "messageId": "1587882981824139489",
+      "source": "cr",
+      "id": "eaa90991-b29d-4713-9985-92e2f5b72912",
+      "hash": "{\"title\":\"pips.orbs.world | Free Games, Play Now\",\"url\":\"https://contentrewards.com/c/campaigns/eaa90991-b29d-4713-9985-92e2f5b72912\",\"color\":9133302,\"author\":{\"name\":\"NXID\"},\"description\":\"Make short videos of yourself playing Pips, a free browser arcade. Dozens of original games, no download, instant play. Show real gameplay and say Pips. Face or faceless with voiceover. Play: https://pips.orbs.world/?utm_source=whop&utm_medium=ugc&utm_campaign=whop01&audience=brief\",\"fields\":[{\"name\":\"💵 Rate\",\"value\":\"$1.50 / 1K views\",\"inline\":true},{\"name\":\"💰 Budget left\",\"value\":\"$1.7K of $2K (86% left)\",\"inline\":true},{\"name\":\"📱 Platforms\",\"value\":\"Instagram, TikTok, YouTube\",\"inline\":true},{\"name\":\"🏷️ Category\",\"value\":\"Gaming\",\"inline\":true}],\"image\":{\"url\":\"https://crusercontent.com/c98a54a0-ec88-4490-bdb7-12f33c42da02/campaigns/thumbnails/43a8cb31-f55a-4cd0-85ca-1679ada29f66.webp\"},\"footer\":{\"text\":\"Content Rewards · live budget, updated automatically · click the title to join\"},\"timestamp\":\"2026-12-30T06:43:23.000Z\"}",
+      "campaign": {
+        "key": "cr:eaa90991-b29d-4713-9985-92e2f5b72912",
+        "source": "cr",
+        "id": "eaa90991-b29d-4713-9985-92e2f5b72912",
+        "title": "pips.orbs.world | Free Games, Play Now",
+        "brand": "NXID",
+        "logo": null,
+        "image": "https://crusercontent.com/c98a54a0-ec88-4490-bdb7-12f33c42da02/campaigns/thumbnails/43a8cb31-f55a-4cd0-85ca-1679ada29f66.webp",
+        "url": "https://contentrewards.com/c/campaigns/eaa90991-b29d-4713-9985-92e2f5b72912",
+        "description": "Make short videos of yourself playing Pips, a free browser arcade. Dozens of original games, no download, instant play. Show real gameplay and say Pips. Face or faceless with voiceover. Play: https://pips.orbs.world/?utm_source=whop&utm_medium=ugc&utm_campaign=whop01&audience=brief",
+        "launchedAt": "2026-12-30T06:43:23.000Z",
+        "endsAt": null,
+        "total": 2000,
+        "spent": 271.41,
+        "payout": {
+          "name": "💵 Rate",
+          "value": "$1.50 / 1K views"
+        },
+        "platforms": [
+          "instagram",
+          "tiktok",
+          "youtube"
+        ],
+        "category": "Gaming",
+        "note": null,
+        "open": true
+      }
+    },
+    "cr:39c5e839-c278-4d92-b04a-45ebea6feb18": {
+      "messageId": "1587908136256274473",
+      "source": "cr",
+      "id": "39c5e839-c278-4d92-b04a-45ebea6feb18",
+      "hash": "{\"title\":\"ARK IDENTITY [8620]\",\"url\":\"https://contentrewards.com/c/campaigns/39c5e839-c278-4d92-b04a-45ebea6feb18\",\"color\":9133302,\"author\":{\"name\":\"TikCut\",\"icon_url\":\"https://crusercontent.com/organizations/3cb05130-4007-5726-984a-ed6c21171a5e/logo/3cb05130-4007-5726-984a-ed6c21171a5e.8a84185dd9.png\"},\"description\":\"Create your own edits and post them to TikTok using the song “Closer” by ARK IDENTITY using clips from the asset file provided.\\n\\nMUTE THE CLIP AUDIO. The official TikTok sound should be the only audio heard. \",\"fields\":[{\"name\":\"💵 Rate\",\"value\":\"$1 / 1K views\",\"inline\":true},{\"name\":\"💰 Budget left\",\"value\":\"$718 of $1K (72% left)\",\"inline\":true},{\"name\":\"📱 Platforms\",\"value\":\"TikTok\",\"inline\":true},{\"name\":\"🏷️ Category\",\"value\":\"Music\",\"inline\":true}],\"image\":{\"url\":\"https://crusercontent.com/3cb05130-4007-5726-984a-ed6c21171a5e/campaigns/thumbnails/192a0604-5864-4129-ac96-8939c439d64d.jpg\"},\"footer\":{\"text\":\"Content Rewards · live budget, updated automatically · click the title to join\"},\"timestamp\":\"2026-12-30T18:57:19.000Z\"}",
+      "campaign": {
+        "key": "cr:39c5e839-c278-4d92-b04a-45ebea6feb18",
+        "source": "cr",
+        "id": "39c5e839-c278-4d92-b04a-45ebea6feb18",
+        "title": "ARK IDENTITY [8620]",
+        "brand": "TikCut",
+        "logo": "https://crusercontent.com/organizations/3cb05130-4007-5726-984a-ed6c21171a5e/logo/3cb05130-4007-5726-984a-ed6c21171a5e.8a84185dd9.png",
+        "image": "https://crusercontent.com/3cb05130-4007-5726-984a-ed6c21171a5e/campaigns/thumbnails/192a0604-5864-4129-ac96-8939c439d64d.jpg",
+        "url": "https://contentrewards.com/c/campaigns/39c5e839-c278-4d92-b04a-45ebea6feb18",
+        "description": "Create your own edits and post them to TikTok using the song “Closer” by ARK IDENTITY using clips from the asset file provided.\n\nMUTE THE CLIP AUDIO. The official TikTok sound should be the only audio heard. ",
+        "launchedAt": "2026-12-30T18:57:19.000Z",
+        "endsAt": null,
+        "total": 1000,
+        "spent": 282.35,
+        "payout": {
+          "name": "💵 Rate",
+          "value": "$1 / 1K views"
+        },
+        "platforms": [
+          "tiktok"
+        ],
+        "category": "Music",
+        "note": null,
+        "open": true
+      }
+    },
+    "cr:a1f55697-e8ba-47fa-9008-156f18da6133": {
+      "messageId": "1587935819547541525",
+      "source": "cr",
+      "id": "a1f55697-e8ba-47fa-9008-156f18da6133",
+      "hash": "{\"title\":\"Milevskate reach\",\"url\":\"https://contentrewards.com/c/campaigns/a1f55697-e8ba-47fa-9008-156f18da6133\",\"color\":9133302,\"author\":{\"name\":\"Milevskate\",\"icon_url\":\"https://crusercontent.com/organizations/a59b381a-c422-472f-ae34-6d0ac3532ed4/logo/6de19c2e-7147-4f3d-8b4d-9f874844c426.webp\"},\"description\":\"We're boosting the reach of instagram account @milevskate.  Luxury lifestyle, fashion, personal brand.\",\"fields\":[{\"name\":\"💵 Rate\",\"value\":\"$2 / 1K views\",\"inline\":true},{\"name\":\"💰 Budget left\",\"value\":\"$2K of $2K (100% left)\",\"inline\":true},{\"name\":\"📱 Platforms\",\"value\":\"Instagram\",\"inline\":true},{\"name\":\"🏷️ Category\",\"value\":\"Lifestyle\",\"inline\":true}],\"image\":{\"url\":\"https://crusercontent.com/a59b381a-c422-472f-ae34-6d0ac3532ed4/campaigns/thumbnails/310a3a65-26e8-46bc-9c97-01dcddaad05d.webp\"},\"footer\":{\"text\":\"Content Rewards · live budget, updated automatically · click the title to join\"},\"timestamp\":\"2026-12-30T20:49:09.000Z\"}",
+      "campaign": {
+        "key": "cr:a1f55697-e8ba-47fa-9008-156f18da6133",
+        "source": "cr",
+        "id": "a1f55697-e8ba-47fa-9008-156f18da6133",
+        "title": "Milevskate reach",
+        "brand": "Milevskate",
+        "logo": "https://crusercontent.com/organizations/a59b381a-c422-472f-ae34-6d0ac3532ed4/logo/6de19c2e-7147-4f3d-8b4d-9f874844c426.webp",
+        "image": "https://crusercontent.com/a59b381a-c422-472f-ae34-6d0ac3532ed4/campaigns/thumbnails/310a3a65-26e8-46bc-9c97-01dcddaad05d.webp",
+        "url": "https://contentrewards.com/c/campaigns/a1f55697-e8ba-47fa-9008-156f18da6133",
+        "description": "We're boosting the reach of instagram account @milevskate.  Luxury lifestyle, fashion, personal brand.",
+        "launchedAt": "2026-12-30T20:49:09.000Z",
+        "endsAt": null,
+        "total": 2000,
+        "spent": 0,
+        "payout": {
+          "name": "💵 Rate",
+          "value": "$2 / 1K views"
+        },
+        "platforms": [
+          "instagram"
+        ],
+        "category": "Lifestyle",
+        "note": null,
+        "open": true
+      }
+    },
+    "cr:1b0e5b7a-13ab-48c7-9658-4cf741f2ae0a": {
+      "messageId": "1587973567243620396",
+      "source": "cr",
+      "id": "1b0e5b7a-13ab-48c7-9658-4cf741f2ae0a",
+      "hash": "{\"title\":\"DiMaggioVoss Clipping\",\"url\":\"https://contentrewards.com/c/campaigns/1b0e5b7a-13ab-48c7-9658-4cf741f2ae0a\",\"color\":9133302,\"author\":{\"name\":\"DiMaggio Clips\",\"icon_url\":\"https://crusercontent.com/organizations/2635d898-7450-5c1c-9a8f-f3d11ee2f035/logo/2635d898-7450-5c1c-9a8f-f3d11ee2f035.f208823796.jpg\"},\"description\":\"Get paid to clip content for DiMaggioVoss — a personal brand with content that's proven easy to go viral. Repost his clips across TikTok, Instagram, and YouTube using our approved formats to drive views and grow his reach.\",\"fields\":[{\"name\":\"💵 Rate\",\"value\":\"$0.50–$0.80 / 1K views\",\"inline\":true},{\"name\":\"💰 Budget left\",\"value\":\"$1.1K of $1.5K (73% left)\",\"inline\":true},{\"name\":\"📱 Platforms\",\"value\":\"Instagram, TikTok, YouTube\",\"inline\":true},{\"name\":\"🏷️ Category\",\"value\":\"Personal Brand\",\"inline\":true}],\"image\":{\"url\":\"https://crusercontent.com/2635d898-7450-5c1c-9a8f-f3d11ee2f035/campaigns/thumbnails/27dc79d9-3836-45e4-9b63-8301f756ec61.jpg\"},\"footer\":{\"text\":\"Content Rewards · live budget, updated automatically · click the title to join\"},\"timestamp\":\"2026-12-30T23:17:07.000Z\"}",
+      "campaign": {
+        "key": "cr:1b0e5b7a-13ab-48c7-9658-4cf741f2ae0a",
+        "source": "cr",
+        "id": "1b0e5b7a-13ab-48c7-9658-4cf741f2ae0a",
+        "title": "DiMaggioVoss Clipping",
+        "brand": "DiMaggio Clips",
+        "logo": "https://crusercontent.com/organizations/2635d898-7450-5c1c-9a8f-f3d11ee2f035/logo/2635d898-7450-5c1c-9a8f-f3d11ee2f035.f208823796.jpg",
+        "image": "https://crusercontent.com/2635d898-7450-5c1c-9a8f-f3d11ee2f035/campaigns/thumbnails/27dc79d9-3836-45e4-9b63-8301f756ec61.jpg",
+        "url": "https://contentrewards.com/c/campaigns/1b0e5b7a-13ab-48c7-9658-4cf741f2ae0a",
+        "description": "Get paid to clip content for DiMaggioVoss — a personal brand with content that's proven easy to go viral. Repost his clips across TikTok, Instagram, and YouTube using our approved formats to drive views and grow his reach.",
+        "launchedAt": "2026-12-30T23:17:07.000Z",
+        "endsAt": null,
+        "total": 1500,
+        "spent": 399.08,
+        "payout": {
+          "name": "💵 Rate",
+          "value": "$0.50–$0.80 / 1K views"
+        },
+        "platforms": [
+          "instagram",
+          "tiktok",
+          "youtube"
+        ],
+        "category": "Personal Brand",
+        "note": null,
+        "open": true
+      }
+    },
+    "cr:6a032be8-8fc4-4643-bd5f-783a1f21b9c0": {
+      "messageId": "1587993705690828976",
+      "source": "cr",
+      "id": "6a032be8-8fc4-4643-bd5f-783a1f21b9c0",
+      "hash": "{\"title\":\"$2,650 Lacy World Record Pool Campaign\",\"url\":\"https://contentrewards.com/c/campaigns/6a032be8-8fc4-4643-bd5f-783a1f21b9c0\",\"color\":9133302,\"author\":{\"name\":\"Reach\",\"icon_url\":\"https://crusercontent.com/organizations/fe520411-733d-5812-a383-b56f9575d049/logo/fe520411-733d-5812-a383-b56f9575d049.05c048630f.png\"},\"description\":\"Clip Lacy and compete for the top spot! Turn Lacy's attempt at the world record for the most viewed TikTok into short-form content. Clip the the video itself and the reactions to it. Only the top 3 creators with the most total approved views, win.\",\"fields\":[{\"name\":\"🏆 Prize pool\",\"value\":\"$2.6K, split among top clippers\",\"inline\":true},{\"name\":\"💰 Budget left\",\"value\":\"$2.6K of $2.6K (100% left)\",\"inline\":true},{\"name\":\"📱 Platforms\",\"value\":\"Instagram, TikTok, X, YouTube\",\"inline\":true},{\"name\":\"🏷️ Category\",\"value\":\"Streamer, Personal Brand\",\"inline\":true},{\"name\":\"⏳ Ends\",\"value\":\"<t:1799279940:R>\",\"inline\":true}],\"image\":{\"url\":\"https://crusercontent.com/fe520411-733d-5812-a383-b56f9575d049/campaigns/thumbnails/d30cd825-3961-4048-b8fa-ff2dbade4367.webp\"},\"footer\":{\"text\":\"Content Rewards · live budget, updated automatically · click the title to join\"},\"timestamp\":\"2026-12-31T00:30:18.000Z\"}",
+      "campaign": {
+        "key": "cr:6a032be8-8fc4-4643-bd5f-783a1f21b9c0",
+        "source": "cr",
+        "id": "6a032be8-8fc4-4643-bd5f-783a1f21b9c0",
+        "title": "$2,650 Lacy World Record Pool Campaign",
+        "brand": "Reach",
+        "logo": "https://crusercontent.com/organizations/fe520411-733d-5812-a383-b56f9575d049/logo/fe520411-733d-5812-a383-b56f9575d049.05c048630f.png",
+        "image": "https://crusercontent.com/fe520411-733d-5812-a383-b56f9575d049/campaigns/thumbnails/d30cd825-3961-4048-b8fa-ff2dbade4367.webp",
+        "url": "https://contentrewards.com/c/campaigns/6a032be8-8fc4-4643-bd5f-783a1f21b9c0",
+        "description": "Clip Lacy and compete for the top spot! Turn Lacy's attempt at the world record for the most viewed TikTok into short-form content. Clip the the video itself and the reactions to it. Only the top 3 creators with the most total approved views, win.",
+        "launchedAt": "2026-12-31T00:30:18.000Z",
+        "endsAt": "2027-01-06T23:59:00.000Z",
+        "total": 2650,
+        "spent": 0,
+        "payout": {
+          "name": "🏆 Prize pool",
+          "value": "$2.6K, split among top clippers"
+        },
+        "platforms": [
+          "instagram",
+          "tiktok",
+          "x",
+          "youtube"
+        ],
+        "category": "Streamer, Personal Brand",
+        "note": null,
+        "open": true
+      }
+    },
+    "cr:d8326de6-db71-44a8-a33b-5131d401863d": {
+      "messageId": "1588023900938313810",
+      "source": "cr",
+      "id": "d8326de6-db71-44a8-a33b-5131d401863d",
+      "hash": "{\"title\":\"Anime Duels\",\"url\":\"https://contentrewards.com/c/campaigns/d8326de6-db71-44a8-a33b-5131d401863d\",\"color\":9133302,\"author\":{\"name\":\"BloxClips\",\"icon_url\":\"https://crusercontent.com/organizations/95898331-98cb-5af5-aac2-0320b4037a35/logo/e9ca6efb-4387-46b7-856c-b04dfe05baae.webp\"},\"description\":\"Make short videos with your own gameplay of Anime Duels, an upcoming Roblox anime fighting game with 1v1, 2v2 and free-for-all fights and flashy awakenings. Get viewers to join the Discord at discord.gg/infinityanime\",\"fields\":[{\"name\":\"💵 Rate\",\"value\":\"$1 / 1K views\",\"inline\":true},{\"name\":\"💰 Budget left\",\"value\":\"$931 of $1K (93% left)\",\"inline\":true},{\"name\":\"📱 Platforms\",\"value\":\"Instagram, TikTok, YouTube\",\"inline\":true},{\"name\":\"🏷️ Category\",\"value\":\"Roblox, Gaming\",\"inline\":true}],\"image\":{\"url\":\"https://crusercontent.com/95898331-98cb-5af5-aac2-0320b4037a35/campaigns/thumbnails/ebc979e3-7f95-480b-b420-267aaabb03cf.webp\"},\"footer\":{\"text\":\"Content Rewards · live budget, updated automatically · click the title to join\"},\"timestamp\":\"2026-12-31T02:30:02.000Z\"}",
+      "campaign": {
+        "key": "cr:d8326de6-db71-44a8-a33b-5131d401863d",
+        "source": "cr",
+        "id": "d8326de6-db71-44a8-a33b-5131d401863d",
+        "title": "Anime Duels",
+        "brand": "BloxClips",
+        "logo": "https://crusercontent.com/organizations/95898331-98cb-5af5-aac2-0320b4037a35/logo/e9ca6efb-4387-46b7-856c-b04dfe05baae.webp",
+        "image": "https://crusercontent.com/95898331-98cb-5af5-aac2-0320b4037a35/campaigns/thumbnails/ebc979e3-7f95-480b-b420-267aaabb03cf.webp",
+        "url": "https://contentrewards.com/c/campaigns/d8326de6-db71-44a8-a33b-5131d401863d",
+        "description": "Make short videos with your own gameplay of Anime Duels, an upcoming Roblox anime fighting game with 1v1, 2v2 and free-for-all fights and flashy awakenings. Get viewers to join the Discord at discord.gg/infinityanime",
+        "launchedAt": "2026-12-31T02:30:02.000Z",
+        "endsAt": null,
+        "total": 1000,
+        "spent": 68.65,
+        "payout": {
+          "name": "💵 Rate",
+          "value": "$1 / 1K views"
+        },
+        "platforms": [
+          "instagram",
+          "tiktok",
+          "youtube"
+        ],
+        "category": "Roblox, Gaming",
+        "note": null,
+        "open": true
+      }
+    },
+    "cr:90a254f2-0bb4-4ef0-9fab-0f75628f4433": {
+      "messageId": "1588137142465470495",
+      "source": "cr",
+      "id": "90a254f2-0bb4-4ef0-9fab-0f75628f4433",
+      "hash": "{\"title\":\"Rods App Clipping\",\"url\":\"https://contentrewards.com/c/campaigns/90a254f2-0bb4-4ef0-9fab-0f75628f4433\",\"color\":9133302,\"author\":{\"name\":\"Rods\",\"icon_url\":\"https://crusercontent.com/organizations/f84c14c3-c9a5-5164-a344-9f46561ce3f7/logo/872a469c-e58c-4fb4-9236-0d3907879852.webp\"},\"description\":\"Make short videos for Rods, the app that calls every corner before you reach it.\\nWe give you the clips, hook ideas and examples. You edit and post.\\n$1 per 1,000 views. Up to $400 per video, per platform.\\nNo followers needed. Free to join. Fast support.\",\"fields\":[{\"name\":\"💵 Rate\",\"value\":\"$1 / 1K views\",\"inline\":true},{\"name\":\"💰 Budget left\",\"value\":\"$2.6K of $3K (88% left)\",\"inline\":true},{\"name\":\"📱 Platforms\",\"value\":\"Facebook, Instagram, TikTok, YouTube\",\"inline\":true},{\"name\":\"🏷️ Category\",\"value\":\"Automotive, Lifestyle\",\"inline\":true}],\"image\":{\"url\":\"https://crusercontent.com/f84c14c3-c9a5-5164-a344-9f46561ce3f7/campaigns/thumbnails/8dae6141-b9b1-47ab-894a-79fea01ba901.webp\"},\"footer\":{\"text\":\"Content Rewards · live budget, updated automatically · click the title to join\"},\"timestamp\":\"2026-12-31T10:00:02.000Z\"}",
+      "campaign": {
+        "key": "cr:90a254f2-0bb4-4ef0-9fab-0f75628f4433",
+        "source": "cr",
+        "id": "90a254f2-0bb4-4ef0-9fab-0f75628f4433",
+        "title": "Rods App Clipping",
+        "brand": "Rods",
+        "logo": "https://crusercontent.com/organizations/f84c14c3-c9a5-5164-a344-9f46561ce3f7/logo/872a469c-e58c-4fb4-9236-0d3907879852.webp",
+        "image": "https://crusercontent.com/f84c14c3-c9a5-5164-a344-9f46561ce3f7/campaigns/thumbnails/8dae6141-b9b1-47ab-894a-79fea01ba901.webp",
+        "url": "https://contentrewards.com/c/campaigns/90a254f2-0bb4-4ef0-9fab-0f75628f4433",
+        "description": "Make short videos for Rods, the app that calls every corner before you reach it.\nWe give you the clips, hook ideas and examples. You edit and post.\n$1 per 1,000 views. Up to $400 per video, per platform.\nNo followers needed. Free to join. Fast support.",
+        "launchedAt": "2026-12-31T10:00:02.000Z",
+        "endsAt": null,
+        "total": 3000,
+        "spent": 350.02,
+        "payout": {
+          "name": "💵 Rate",
+          "value": "$1 / 1K views"
+        },
+        "platforms": [
+          "facebook",
+          "instagram",
+          "tiktok",
+          "youtube"
+        ],
+        "category": "Automotive, Lifestyle",
+        "note": null,
+        "open": true
+      }
+    },
+    "cr:63c86be3-49e3-4394-846d-c5e2f292d3b3": {
+      "messageId": "1588217676403056853",
+      "source": "cr",
+      "id": "63c86be3-49e3-4394-846d-c5e2f292d3b3",
+      "hash": "{\"title\":\"Ashton K. Marshall | Wild True Internet Stories\",\"url\":\"https://contentrewards.com/c/campaigns/63c86be3-49e3-4394-846d-c5e2f292d3b3\",\"color\":9133302,\"author\":{\"name\":\"Ashton K. Marshall\"},\"description\":\"Clip the craziest moments from true internet crime and privacy stories on the Ashton K. Marshall YouTube channel. Open with the wildest line, cut right before the reveal, and send viewers to the full video. $1 per 1,000 views on YouTube Shorts.\",\"fields\":[{\"name\":\"💵 Rate\",\"value\":\"$1 / 1K views\",\"inline\":true},{\"name\":\"💰 Budget left\",\"value\":\"$1K of $1K (100% left)\",\"inline\":true},{\"name\":\"📱 Platforms\",\"value\":\"YouTube\",\"inline\":true},{\"name\":\"🏷️ Category\",\"value\":\"Documentary, Entertainment, Movies & TV\",\"inline\":true}],\"image\":{\"url\":\"https://crusercontent.com/32b64c1e-ddea-49d4-a9da-6ccc186e8375/campaigns/thumbnails/65e59b1e-b58b-4c23-8a3c-3a4435a27637.webp\"},\"footer\":{\"text\":\"Content Rewards · live budget, updated automatically · click the title to join\"},\"timestamp\":\"2026-12-31T15:25:43.000Z\"}",
+      "campaign": {
+        "key": "cr:63c86be3-49e3-4394-846d-c5e2f292d3b3",
+        "source": "cr",
+        "id": "63c86be3-49e3-4394-846d-c5e2f292d3b3",
+        "title": "Ashton K. Marshall | Wild True Internet Stories",
+        "brand": "Ashton K. Marshall",
+        "logo": null,
+        "image": "https://crusercontent.com/32b64c1e-ddea-49d4-a9da-6ccc186e8375/campaigns/thumbnails/65e59b1e-b58b-4c23-8a3c-3a4435a27637.webp",
+        "url": "https://contentrewards.com/c/campaigns/63c86be3-49e3-4394-846d-c5e2f292d3b3",
+        "description": "Clip the craziest moments from true internet crime and privacy stories on the Ashton K. Marshall YouTube channel. Open with the wildest line, cut right before the reveal, and send viewers to the full video. $1 per 1,000 views on YouTube Shorts.",
+        "launchedAt": "2026-12-31T15:25:43.000Z",
+        "endsAt": null,
+        "total": 1000,
+        "spent": 0,
+        "payout": {
+          "name": "💵 Rate",
+          "value": "$1 / 1K views"
+        },
+        "platforms": [
+          "youtube"
+        ],
+        "category": "Documentary, Entertainment, Movies & TV",
+        "note": null,
+        "open": true
+      }
+    },
+    "cr:a32acf67-1f5b-4380-ba5e-2e5537c3d42a": {
+      "messageId": "1588250396361621737",
+      "source": "cr",
+      "id": "a32acf67-1f5b-4380-ba5e-2e5537c3d42a",
+      "hash": "{\"title\":\"Wahda | UGC & Viral Clipping Campaign\",\"url\":\"https://contentrewards.com/c/campaigns/a32acf67-1f5b-4380-ba5e-2e5537c3d42a\",\"color\":9133302,\"author\":{\"name\":\"Wahda\",\"icon_url\":\"https://crusercontent.com/organizations/637b6fd0-6ec9-4c1f-8ef4-3826466bc75b/logo/3a8c2bfa-300f-41e2-86cd-4cedba64f4e0.webp\"},\"description\":\"Get paid to make Wahda go viral! Create original UGC, film reactions, showcase app features or clip our podcasts and founder interviews. We're looking for creative content that sparks conversation and gets Muslims worldwide downloading Wahda, the digital home for the Ummah.\",\"fields\":[{\"name\":\"💵 Rate\",\"value\":\"$1.50 / 1K views\",\"inline\":true},{\"name\":\"💰 Budget left\",\"value\":\"$1K of $1K (100% left)\",\"inline\":true},{\"name\":\"📱 Platforms\",\"value\":\"Facebook, Instagram, TikTok, X, YouTube\",\"inline\":true},{\"name\":\"🏷️ Category\",\"value\":\"Faith & Spirituality\",\"inline\":true}],\"image\":{\"url\":\"https://crusercontent.com/637b6fd0-6ec9-4c1f-8ef4-3826466bc75b/campaigns/thumbnails/ebd268f4-6710-4b72-a9c9-15603528d625.webp\"},\"footer\":{\"text\":\"Content Rewards · live budget, updated automatically · click the title to join\"},\"timestamp\":\"2026-12-31T17:36:45.000Z\"}",
+      "campaign": {
+        "key": "cr:a32acf67-1f5b-4380-ba5e-2e5537c3d42a",
+        "source": "cr",
+        "id": "a32acf67-1f5b-4380-ba5e-2e5537c3d42a",
+        "title": "Wahda | UGC & Viral Clipping Campaign",
+        "brand": "Wahda",
+        "logo": "https://crusercontent.com/organizations/637b6fd0-6ec9-4c1f-8ef4-3826466bc75b/logo/3a8c2bfa-300f-41e2-86cd-4cedba64f4e0.webp",
+        "image": "https://crusercontent.com/637b6fd0-6ec9-4c1f-8ef4-3826466bc75b/campaigns/thumbnails/ebd268f4-6710-4b72-a9c9-15603528d625.webp",
+        "url": "https://contentrewards.com/c/campaigns/a32acf67-1f5b-4380-ba5e-2e5537c3d42a",
+        "description": "Get paid to make Wahda go viral! Create original UGC, film reactions, showcase app features or clip our podcasts and founder interviews. We're looking for creative content that sparks conversation and gets Muslims worldwide downloading Wahda, the digital home for the Ummah.",
+        "launchedAt": "2026-12-31T17:36:45.000Z",
+        "endsAt": null,
+        "total": 1000,
+        "spent": 0,
+        "payout": {
+          "name": "💵 Rate",
+          "value": "$1.50 / 1K views"
+        },
+        "platforms": [
+          "facebook",
+          "instagram",
+          "tiktok",
+          "x",
+          "youtube"
+        ],
+        "category": "Faith & Spirituality",
+        "note": null,
+        "open": true
+      }
+    },
+    "cr:10b9c356-ddac-4abc-8d85-670e254b16c3": {
+      "messageId": "1588270533122990222",
+      "source": "cr",
+      "id": "10b9c356-ddac-4abc-8d85-670e254b16c3",
+      "hash": "{\"title\":\"[EASY $$$] SPANISH QUOTE/LYRIC TIKTOK TREND\",\"url\":\"https://contentrewards.com/c/campaigns/10b9c356-ddac-4abc-8d85-670e254b16c3\",\"color\":9133302,\"author\":{\"name\":\"Duetti\",\"icon_url\":\"https://crusercontent.com/organizations/e9c758d9-3ddd-53dc-b5e0-9650a5015d7e/logo/e9c758d9-3ddd-53dc-b5e0-9650a5015d7e.28f404c0e0.jpg\"},\"description\":\"Get paid easy by posting with our sound! We're looking for tiktok posts with a quote over the picture/video. There's an example linked for inspiration. We have the quote in a pdf for you to copy-paste, but you can do any similar quote as well!\\nBe creative and have fun!\\n\\nAldo Trujillo - Se Encienden\",\"fields\":[{\"name\":\"💵 Rate\",\"value\":\"$1.25 / 1K views\",\"inline\":true},{\"name\":\"💰 Budget left\",\"value\":\"$1K of $1K (100% left)\",\"inline\":true},{\"name\":\"📱 Platforms\",\"value\":\"TikTok\",\"inline\":true},{\"name\":\"🏷️ Category\",\"value\":\"Music\",\"inline\":true}],\"image\":{\"url\":\"https://crusercontent.com/e9c758d9-3ddd-53dc-b5e0-9650a5015d7e/campaigns/thumbnails/f6a5d9de-8103-4fe0-9c53-e049e363d8b4.webp\"},\"footer\":{\"text\":\"Content Rewards · live budget, updated automatically · click the title to join\"},\"timestamp\":\"2026-12-31T18:57:41.000Z\"}",
+      "campaign": {
+        "key": "cr:10b9c356-ddac-4abc-8d85-670e254b16c3",
+        "source": "cr",
+        "id": "10b9c356-ddac-4abc-8d85-670e254b16c3",
+        "title": "[EASY $$$] SPANISH QUOTE/LYRIC TIKTOK TREND",
+        "brand": "Duetti",
+        "logo": "https://crusercontent.com/organizations/e9c758d9-3ddd-53dc-b5e0-9650a5015d7e/logo/e9c758d9-3ddd-53dc-b5e0-9650a5015d7e.28f404c0e0.jpg",
+        "image": "https://crusercontent.com/e9c758d9-3ddd-53dc-b5e0-9650a5015d7e/campaigns/thumbnails/f6a5d9de-8103-4fe0-9c53-e049e363d8b4.webp",
+        "url": "https://contentrewards.com/c/campaigns/10b9c356-ddac-4abc-8d85-670e254b16c3",
+        "description": "Get paid easy by posting with our sound! We're looking for tiktok posts with a quote over the picture/video. There's an example linked for inspiration. We have the quote in a pdf for you to copy-paste, but you can do any similar quote as well!\nBe creative and have fun!\n\nAldo Trujillo - Se Encienden",
+        "launchedAt": "2026-12-31T18:57:41.000Z",
+        "endsAt": null,
+        "total": 1000,
+        "spent": 0,
+        "payout": {
+          "name": "💵 Rate",
+          "value": "$1.25 / 1K views"
+        },
+        "platforms": [
+          "tiktok"
+        ],
+        "category": "Music",
+        "note": null,
+        "open": true
+      }
+    },
+    "cr:68e9358f-7595-4f37-81cf-e2b862d16c42": {
+      "messageId": "1588295694156964047",
+      "source": "cr",
+      "id": "68e9358f-7595-4f37-81cf-e2b862d16c42",
+      "hash": "{\"title\":\"$5,000 John Luther 'Return to Sender' Campaign\",\"url\":\"https://contentrewards.com/c/campaigns/68e9358f-7595-4f37-81cf-e2b862d16c42\",\"color\":9133302,\"author\":{\"name\":\"ClippedIn\",\"icon_url\":\"https://crusercontent.com/organizations/b5d86b5d-b3a3-5970-809c-81b92ccff73c/logo/b5d86b5d-b3a3-5970-809c-81b92ccff73c.d0df0baf62.png\"},\"description\":\"John Luther \\\"Return to Sender\\\" Sound Campaign.\\nOpen format: recaps, POVs, motivation, film, anime and game edits.\\nBig moment when the bass hits at 0:08.\\n15 seconds minimum. Official sound only, mute all audio.\\n60%+ Tier 1 audience.\\n$1 CPM, up to $150 per clip.\\nFull rules in the guidelines.\",\"fields\":[{\"name\":\"💵 Rate\",\"value\":\"$1 / 1K views\",\"inline\":true},{\"name\":\"💰 Budget left\",\"value\":\"$4K of $5K (80% left)\",\"inline\":true},{\"name\":\"📱 Platforms\",\"value\":\"Instagram, TikTok\",\"inline\":true},{\"name\":\"🏷️ Category\",\"value\":\"Music\",\"inline\":true}],\"image\":{\"url\":\"https://crusercontent.com/b5d86b5d-b3a3-5970-809c-81b92ccff73c/campaigns/thumbnails/2eb13721-ea46-4432-b470-25ae1410ffd0.webp\"},\"footer\":{\"text\":\"Content Rewards · live budget, updated automatically · click the title to join\"},\"timestamp\":\"2026-12-31T20:38:26.000Z\"}",
+      "campaign": {
+        "key": "cr:68e9358f-7595-4f37-81cf-e2b862d16c42",
+        "source": "cr",
+        "id": "68e9358f-7595-4f37-81cf-e2b862d16c42",
+        "title": "$5,000 John Luther 'Return to Sender' Campaign",
+        "brand": "ClippedIn",
+        "logo": "https://crusercontent.com/organizations/b5d86b5d-b3a3-5970-809c-81b92ccff73c/logo/b5d86b5d-b3a3-5970-809c-81b92ccff73c.d0df0baf62.png",
+        "image": "https://crusercontent.com/b5d86b5d-b3a3-5970-809c-81b92ccff73c/campaigns/thumbnails/2eb13721-ea46-4432-b470-25ae1410ffd0.webp",
+        "url": "https://contentrewards.com/c/campaigns/68e9358f-7595-4f37-81cf-e2b862d16c42",
+        "description": "John Luther \"Return to Sender\" Sound Campaign.\nOpen format: recaps, POVs, motivation, film, anime and game edits.\nBig moment when the bass hits at 0:08.\n15 seconds minimum. Official sound only, mute all audio.\n60%+ Tier 1 audience.\n$1 CPM, up to $150 per clip.\nFull rules in the guidelines.",
+        "launchedAt": "2026-12-31T20:38:26.000Z",
+        "endsAt": null,
+        "total": 5000,
+        "spent": 1000,
+        "payout": {
+          "name": "💵 Rate",
+          "value": "$1 / 1K views"
+        },
+        "platforms": [
+          "instagram",
+          "tiktok"
+        ],
+        "category": "Music",
+        "note": null,
+        "open": true
+      }
+    },
+    "cr:18e87c48-6bc2-4195-8ad0-e89477e2014c": {
+      "messageId": "1588308276184092896",
+      "source": "cr",
+      "id": "18e87c48-6bc2-4195-8ad0-e89477e2014c",
+      "hash": "{\"title\":\"Arky $5,000 Pool Campaign\",\"url\":\"https://contentrewards.com/c/campaigns/18e87c48-6bc2-4195-8ad0-e89477e2014c\",\"color\":9133302,\"author\":{\"name\":\"Reach\",\"icon_url\":\"https://crusercontent.com/organizations/fe520411-733d-5812-a383-b56f9575d049/logo/fe520411-733d-5812-a383-b56f9575d049.05c048630f.png\"},\"description\":\"Clip Arky and get paid from the pool! Turn his Twitch streams into short-form content for TikTok. Hit 250K total approved views to earn a share of the $5,000 pool. The more views you bring in, the bigger your cut.\\n\\nRules & Requirements: https://reachclipping.whop.site/brief/AwWhFxLhr4gAICcnrTtaZKxZ\",\"fields\":[{\"name\":\"🏆 Prize pool\",\"value\":\"$5K, split among top clippers\",\"inline\":true},{\"name\":\"💰 Budget left\",\"value\":\"$5K of $5K (100% left)\",\"inline\":true},{\"name\":\"📱 Platforms\",\"value\":\"TikTok\",\"inline\":true},{\"name\":\"🏷️ Category\",\"value\":\"Streamer, Personal Brand\",\"inline\":true},{\"name\":\"⏳ Ends\",\"value\":\"<t:1801353540:R>\",\"inline\":true}],\"image\":{\"url\":\"https://crusercontent.com/fe520411-733d-5812-a383-b56f9575d049/campaigns/thumbnails/18d9ddbb-5c57-4759-b80f-1a868229ee64.webp\"},\"footer\":{\"text\":\"Content Rewards · live budget, updated automatically · click the title to join\"},\"timestamp\":\"2026-12-31T21:24:56.000Z\"}",
+      "campaign": {
+        "key": "cr:18e87c48-6bc2-4195-8ad0-e89477e2014c",
+        "source": "cr",
+        "id": "18e87c48-6bc2-4195-8ad0-e89477e2014c",
+        "title": "Arky $5,000 Pool Campaign",
+        "brand": "Reach",
+        "logo": "https://crusercontent.com/organizations/fe520411-733d-5812-a383-b56f9575d049/logo/fe520411-733d-5812-a383-b56f9575d049.05c048630f.png",
+        "image": "https://crusercontent.com/fe520411-733d-5812-a383-b56f9575d049/campaigns/thumbnails/18d9ddbb-5c57-4759-b80f-1a868229ee64.webp",
+        "url": "https://contentrewards.com/c/campaigns/18e87c48-6bc2-4195-8ad0-e89477e2014c",
+        "description": "Clip Arky and get paid from the pool! Turn his Twitch streams into short-form content for TikTok. Hit 250K total approved views to earn a share of the $5,000 pool. The more views you bring in, the bigger your cut.\n\nRules & Requirements: https://reachclipping.whop.site/brief/AwWhFxLhr4gAICcnrTtaZKxZ",
+        "launchedAt": "2026-12-31T21:24:56.000Z",
+        "endsAt": "2027-01-30T23:59:00.000Z",
+        "total": 5000,
+        "spent": 0,
+        "payout": {
+          "name": "🏆 Prize pool",
+          "value": "$5K, split among top clippers"
+        },
+        "platforms": [
+          "tiktok"
+        ],
+        "category": "Streamer, Personal Brand",
+        "note": null,
+        "open": true
+      }
+    },
+    "cr:d925de0e-ba9e-4850-bb86-dd3ad4235304": {
+      "messageId": "1588396360766455909",
+      "source": "cr",
+      "id": "d925de0e-ba9e-4850-bb86-dd3ad4235304",
+      "hash": "{\"title\":\"Bullseye Basketball [FORTNITE] [V2]\",\"url\":\"https://contentrewards.com/c/campaigns/d925de0e-ba9e-4850-bb86-dd3ad4235304\",\"color\":9133302,\"author\":{\"name\":\"Bullseye\",\"icon_url\":\"https://crusercontent.com/organizations/bc3ab709-6ca3-4cd5-84c2-14c3b3286146/logo/3adb7edb-e119-4f4f-b590-b6dfc17a9cf2.webp\"},\"description\":\"Play Bullseye Basketball (free on Fortnite), record your own gameplay and turn it into a high-quality edit. Own clips only, we don't provide gameplay. Show map code 9873-7595-3830 at the top.\",\"fields\":[{\"name\":\"💵 Rate\",\"value\":\"$1 / 1K views\",\"inline\":true},{\"name\":\"💰 Budget left\",\"value\":\"$622 of $1K (62% left)\",\"inline\":true},{\"name\":\"📱 Platforms\",\"value\":\"Instagram, TikTok, YouTube\",\"inline\":true},{\"name\":\"🏷️ Category\",\"value\":\"Fortnite, Gaming\",\"inline\":true}],\"image\":{\"url\":\"https://crusercontent.com/bc3ab709-6ca3-4cd5-84c2-14c3b3286146/campaigns/thumbnails/a68636f7-1aa8-4985-89d5-8e1c57697388.webp\"},\"footer\":{\"text\":\"Content Rewards · live budget, updated automatically · click the title to join\"},\"timestamp\":\"2027-01-01T03:19:26.000Z\"}",
+      "campaign": {
+        "key": "cr:d925de0e-ba9e-4850-bb86-dd3ad4235304",
+        "source": "cr",
+        "id": "d925de0e-ba9e-4850-bb86-dd3ad4235304",
+        "title": "Bullseye Basketball [FORTNITE] [V2]",
+        "brand": "Bullseye",
+        "logo": "https://crusercontent.com/organizations/bc3ab709-6ca3-4cd5-84c2-14c3b3286146/logo/3adb7edb-e119-4f4f-b590-b6dfc17a9cf2.webp",
+        "image": "https://crusercontent.com/bc3ab709-6ca3-4cd5-84c2-14c3b3286146/campaigns/thumbnails/a68636f7-1aa8-4985-89d5-8e1c57697388.webp",
+        "url": "https://contentrewards.com/c/campaigns/d925de0e-ba9e-4850-bb86-dd3ad4235304",
+        "description": "Play Bullseye Basketball (free on Fortnite), record your own gameplay and turn it into a high-quality edit. Own clips only, we don't provide gameplay. Show map code 9873-7595-3830 at the top.",
+        "launchedAt": "2027-01-01T03:19:26.000Z",
+        "endsAt": null,
+        "total": 1000,
+        "spent": 378.15,
+        "payout": {
+          "name": "💵 Rate",
+          "value": "$1 / 1K views"
+        },
+        "platforms": [
+          "instagram",
+          "tiktok",
+          "youtube"
+        ],
+        "category": "Fortnite, Gaming",
+        "note": null,
+        "open": true
+      }
+    },
+    "cr:fd448e0e-c8fa-44ae-8830-129675e4bf61": {
+      "messageId": "1588605235465551942",
+      "source": "cr",
+      "id": "fd448e0e-c8fa-44ae-8830-129675e4bf61",
+      "hash": "{\"title\":\"Tom's Guide CLIPPING YT\",\"url\":\"https://contentrewards.com/c/campaigns/fd448e0e-c8fa-44ae-8830-129675e4bf61\",\"color\":9133302,\"author\":{\"name\":\"Future PLC\"},\"description\":\"Answers the Internet is Tom’s Guide program designed to answer the internet’s tech questions. This episode is centered around CES and what customers should expect/look for. CHECK THE BRIEF!\\n\\nSOURCE:\\n\\n\",\"fields\":[{\"name\":\"💵 Rate\",\"value\":\"$3 / 1K views\",\"inline\":true},{\"name\":\"💰 Budget left\",\"value\":\"$1K of $1K (100% left)\",\"inline\":true},{\"name\":\"📱 Platforms\",\"value\":\"YouTube\",\"inline\":true},{\"name\":\"🏷️ Category\",\"value\":\"Tech News, Technology\",\"inline\":true}],\"image\":{\"url\":\"https://crusercontent.com/defda9b4-c93f-435b-9cd7-faf4b75a5f9a/campaigns/thumbnails/ee387ffb-2346-41ad-b4c9-73363d6b4164.webp\"},\"footer\":{\"text\":\"Content Rewards · live budget, updated automatically · click the title to join\"},\"timestamp\":\"2027-01-01T17:02:13.000Z\"}",
+      "campaign": {
+        "key": "cr:fd448e0e-c8fa-44ae-8830-129675e4bf61",
+        "source": "cr",
+        "id": "fd448e0e-c8fa-44ae-8830-129675e4bf61",
+        "title": "Tom's Guide CLIPPING YT",
+        "brand": "Future PLC",
+        "logo": null,
+        "image": "https://crusercontent.com/defda9b4-c93f-435b-9cd7-faf4b75a5f9a/campaigns/thumbnails/ee387ffb-2346-41ad-b4c9-73363d6b4164.webp",
+        "url": "https://contentrewards.com/c/campaigns/fd448e0e-c8fa-44ae-8830-129675e4bf61",
+        "description": "Answers the Internet is Tom’s Guide program designed to answer the internet’s tech questions. This episode is centered around CES and what customers should expect/look for. CHECK THE BRIEF!\n\nSOURCE:\n\n",
+        "launchedAt": "2027-01-01T17:02:13.000Z",
+        "endsAt": null,
+        "total": 1000,
+        "spent": 0,
+        "payout": {
+          "name": "💵 Rate",
+          "value": "$3 / 1K views"
+        },
+        "platforms": [
+          "youtube"
+        ],
+        "category": "Tech News, Technology",
+        "note": null,
+        "open": true
+      }
+    },
+    "cr:deb470d0-d522-4cbf-9ea7-be98d7e50283": {
+      "messageId": "1588640466910445690",
+      "source": "cr",
+      "id": "deb470d0-d522-4cbf-9ea7-be98d7e50283",
+      "hash": "{\"title\":\"ALP Pouch - Podcast, UFC and Athlete Clipping\",\"url\":\"https://contentrewards.com/c/campaigns/deb470d0-d522-4cbf-9ea7-be98d7e50283\",\"color\":9133302,\"author\":{\"name\":\"Clipping Culture\",\"icon_url\":\"https://crusercontent.com/organizations/a581a2a2-b79c-5f3c-b374-bab179ed49dc/logo/a581a2a2-b79c-5f3c-b374-bab179ed49dc.1e1267ba82.jpg\"},\"description\":\"Clip podcast moments where ALP comes up, from ALP's footage (links below).\\nClip UFC fighter and analyst content.\\nClip athlete gym shoots, the NYC pop-up, and ALP's AI videos.\\nPost to Instagram Reels only.\\n\",\"fields\":[{\"name\":\"💵 Rate\",\"value\":\"$1.50 / 1K views\",\"inline\":true},{\"name\":\"💰 Budget left\",\"value\":\"$6.8K of $7K (97% left)\",\"inline\":true},{\"name\":\"📱 Platforms\",\"value\":\"Instagram\",\"inline\":true},{\"name\":\"🏷️ Category\",\"value\":\"Entertainment\",\"inline\":true}],\"image\":{\"url\":\"https://crusercontent.com/a581a2a2-b79c-5f3c-b374-bab179ed49dc/campaigns/thumbnails/e61fcfea-d055-4830-9172-c862d3e33779.webp\"},\"footer\":{\"text\":\"Content Rewards · live budget, updated automatically · click the title to join\"},\"timestamp\":\"2027-01-01T19:24:09.000Z\"}",
+      "campaign": {
+        "key": "cr:deb470d0-d522-4cbf-9ea7-be98d7e50283",
+        "source": "cr",
+        "id": "deb470d0-d522-4cbf-9ea7-be98d7e50283",
+        "title": "ALP Pouch - Podcast, UFC and Athlete Clipping",
+        "brand": "Clipping Culture",
+        "logo": "https://crusercontent.com/organizations/a581a2a2-b79c-5f3c-b374-bab179ed49dc/logo/a581a2a2-b79c-5f3c-b374-bab179ed49dc.1e1267ba82.jpg",
+        "image": "https://crusercontent.com/a581a2a2-b79c-5f3c-b374-bab179ed49dc/campaigns/thumbnails/e61fcfea-d055-4830-9172-c862d3e33779.webp",
+        "url": "https://contentrewards.com/c/campaigns/deb470d0-d522-4cbf-9ea7-be98d7e50283",
+        "description": "Clip podcast moments where ALP comes up, from ALP's footage (links below).\nClip UFC fighter and analyst content.\nClip athlete gym shoots, the NYC pop-up, and ALP's AI videos.\nPost to Instagram Reels only.\n",
+        "launchedAt": "2027-01-01T19:24:09.000Z",
+        "endsAt": null,
+        "total": 7000,
+        "spent": 176.13,
+        "payout": {
+          "name": "💵 Rate",
+          "value": "$1.50 / 1K views"
+        },
+        "platforms": [
+          "instagram"
+        ],
+        "category": "Entertainment",
+        "note": null,
+        "open": true
+      }
+    },
+    "cr:8e4281a8-82f8-4edd-88c5-dd6262cad098": {
+      "messageId": "1588829208984027178",
+      "source": "cr",
+      "id": "8e4281a8-82f8-4edd-88c5-dd6262cad098",
+      "hash": "{\"title\":\"Backyard Breaks [Clipping Campaign] (Application) \",\"url\":\"https://contentrewards.com/c/campaigns/8e4281a8-82f8-4edd-88c5-dd6262cad098\",\"color\":9133302,\"author\":{\"name\":\"ClipHouse\",\"icon_url\":\"https://crusercontent.com/organizations/021cfb86-e931-5133-9431-4ffe856b1c0e/logo/021cfb86-e931-5133-9431-4ffe856b1c0e.55f325e331.jpg\"},\"description\":\"Download Clips from the official Clip Context Tracker sheet and post them across dedicated Backyard Breaks pages on TikTok, Instagram Reels, and/or Youtube Shorts.\",\"fields\":[{\"name\":\"💵 Rate\",\"value\":\"$1.50 / 1K views\",\"inline\":true},{\"name\":\"💰 Budget left\",\"value\":\"$8K of $8K (100% left)\",\"inline\":true},{\"name\":\"📱 Platforms\",\"value\":\"Instagram, TikTok, YouTube\",\"inline\":true},{\"name\":\"🏷️ Category\",\"value\":\"Sports\",\"inline\":true},{\"name\":\"📝 Note\",\"value\":\"Requires an application\",\"inline\":true}],\"image\":{\"url\":\"https://crusercontent.com/021cfb86-e931-5133-9431-4ffe856b1c0e/campaigns/thumbnails/93f8338a-ff25-476b-92ac-735713315fed.webp\"},\"footer\":{\"text\":\"Content Rewards · live budget, updated automatically · click the title to join\"},\"timestamp\":\"2027-01-02T07:54:41.000Z\"}",
+      "campaign": {
+        "key": "cr:8e4281a8-82f8-4edd-88c5-dd6262cad098",
+        "source": "cr",
+        "id": "8e4281a8-82f8-4edd-88c5-dd6262cad098",
+        "title": "Backyard Breaks [Clipping Campaign] (Application) ",
+        "brand": "ClipHouse",
+        "logo": "https://crusercontent.com/organizations/021cfb86-e931-5133-9431-4ffe856b1c0e/logo/021cfb86-e931-5133-9431-4ffe856b1c0e.55f325e331.jpg",
+        "image": "https://crusercontent.com/021cfb86-e931-5133-9431-4ffe856b1c0e/campaigns/thumbnails/93f8338a-ff25-476b-92ac-735713315fed.webp",
+        "url": "https://contentrewards.com/c/campaigns/8e4281a8-82f8-4edd-88c5-dd6262cad098",
+        "description": "Download Clips from the official Clip Context Tracker sheet and post them across dedicated Backyard Breaks pages on TikTok, Instagram Reels, and/or Youtube Shorts.",
+        "launchedAt": "2027-01-02T07:54:41.000Z",
+        "endsAt": null,
+        "total": 8000,
+        "spent": 0,
+        "payout": {
+          "name": "💵 Rate",
+          "value": "$1.50 / 1K views"
+        },
+        "platforms": [
+          "instagram",
+          "tiktok",
+          "youtube"
+        ],
+        "category": "Sports",
+        "note": "Requires an application",
+        "open": true
+      }
+    },
+    "cr:057d4694-c8da-43f8-bb58-2b73eb9d7f64": {
+      "messageId": "1588932393794928822",
+      "source": "cr",
+      "id": "057d4694-c8da-43f8-bb58-2b73eb9d7f64",
+      "hash": "{\"title\":\"J2 Hundred Clipping 3 | $1000 Refill \",\"url\":\"https://contentrewards.com/c/campaigns/057d4694-c8da-43f8-bb58-2b73eb9d7f64\",\"color\":9133302,\"author\":{\"name\":\"MGCPM\",\"icon_url\":\"https://crusercontent.com/organizations/e2905565-589b-5631-beed-1abd9e302a0d/logo/e2905565-589b-5631-beed-1abd9e302a0d.9cddb19934.png\"},\"description\":\"J2 Hundred one of the biggest streamers in the UK with over 4M+ followers across platforms!\\n\\nHe streams on Kick and has some crazy content that’s perfect for short form. This campaign will be solely built around promoting those moments while following ALL campaign guidelines!\",\"fields\":[{\"name\":\"💵 Rate\",\"value\":\"$0.50 / 1K views\",\"inline\":true},{\"name\":\"💰 Budget left\",\"value\":\"$999 of $1K (100% left)\",\"inline\":true},{\"name\":\"📱 Platforms\",\"value\":\"TikTok\",\"inline\":true},{\"name\":\"🏷️ Category\",\"value\":\"Personal Brand\",\"inline\":true}],\"image\":{\"url\":\"https://crusercontent.com/e2905565-589b-5631-beed-1abd9e302a0d/campaigns/thumbnails/4801a90b-8dd0-44b8-9c32-944deeb5d3ba.webp\"},\"footer\":{\"text\":\"Content Rewards · live budget, updated automatically · click the title to join\"},\"timestamp\":\"2027-01-02T14:48:39.000Z\"}",
+      "campaign": {
+        "key": "cr:057d4694-c8da-43f8-bb58-2b73eb9d7f64",
+        "source": "cr",
+        "id": "057d4694-c8da-43f8-bb58-2b73eb9d7f64",
+        "title": "J2 Hundred Clipping 3 | $1000 Refill ",
+        "brand": "MGCPM",
+        "logo": "https://crusercontent.com/organizations/e2905565-589b-5631-beed-1abd9e302a0d/logo/e2905565-589b-5631-beed-1abd9e302a0d.9cddb19934.png",
+        "image": "https://crusercontent.com/e2905565-589b-5631-beed-1abd9e302a0d/campaigns/thumbnails/4801a90b-8dd0-44b8-9c32-944deeb5d3ba.webp",
+        "url": "https://contentrewards.com/c/campaigns/057d4694-c8da-43f8-bb58-2b73eb9d7f64",
+        "description": "J2 Hundred one of the biggest streamers in the UK with over 4M+ followers across platforms!\n\nHe streams on Kick and has some crazy content that’s perfect for short form. This campaign will be solely built around promoting those moments while following ALL campaign guidelines!",
+        "launchedAt": "2027-01-02T14:48:39.000Z",
+        "endsAt": null,
+        "total": 1000,
+        "spent": 0.95,
+        "payout": {
+          "name": "💵 Rate",
+          "value": "$0.50 / 1K views"
+        },
+        "platforms": [
+          "tiktok"
+        ],
+        "category": "Personal Brand",
+        "note": null,
+        "open": true
+      }
+    },
+    "cr:8fecaec0-20d6-412f-aa6b-219fcf6db924": {
+      "messageId": "1588960079611166836",
+      "source": "cr",
+      "id": "8fecaec0-20d6-412f-aa6b-219fcf6db924",
+      "hash": "{\"title\":\"Philipp Plein - Clip Up The Content\",\"url\":\"https://contentrewards.com/c/campaigns/8fecaec0-20d6-412f-aa6b-219fcf6db924\",\"color\":9133302,\"author\":{\"name\":\"Cliptic\",\"icon_url\":\"https://crusercontent.com/organizations/cd243356-6697-596a-accd-83faa72a8672/logo/cd243356-6697-596a-accd-83faa72a8672.9cc27fbff8.png\"},\"description\":\"Clip Philipp Plein's content and earn per 1,000 views your videos get \",\"fields\":[{\"name\":\"💵 Rate\",\"value\":\"$1 / 1K views\",\"inline\":true},{\"name\":\"💰 Budget left\",\"value\":\"$3.5K of $3.5K (100% left)\",\"inline\":true},{\"name\":\"📱 Platforms\",\"value\":\"Instagram, TikTok, X, YouTube\",\"inline\":true},{\"name\":\"🏷️ Category\",\"value\":\"Personal Brand\",\"inline\":true}],\"image\":{\"url\":\"https://crusercontent.com/cd243356-6697-596a-accd-83faa72a8672/campaigns/thumbnails/d885aedc-14f8-4600-a08e-378dc8f60ba4.webp\"},\"footer\":{\"text\":\"Content Rewards · live budget, updated automatically · click the title to join\"},\"timestamp\":\"2027-01-02T16:30:22.000Z\"}",
+      "campaign": {
+        "key": "cr:8fecaec0-20d6-412f-aa6b-219fcf6db924",
+        "source": "cr",
+        "id": "8fecaec0-20d6-412f-aa6b-219fcf6db924",
+        "title": "Philipp Plein - Clip Up The Content",
+        "brand": "Cliptic",
+        "logo": "https://crusercontent.com/organizations/cd243356-6697-596a-accd-83faa72a8672/logo/cd243356-6697-596a-accd-83faa72a8672.9cc27fbff8.png",
+        "image": "https://crusercontent.com/cd243356-6697-596a-accd-83faa72a8672/campaigns/thumbnails/d885aedc-14f8-4600-a08e-378dc8f60ba4.webp",
+        "url": "https://contentrewards.com/c/campaigns/8fecaec0-20d6-412f-aa6b-219fcf6db924",
+        "description": "Clip Philipp Plein's content and earn per 1,000 views your videos get ",
+        "launchedAt": "2027-01-02T16:30:22.000Z",
+        "endsAt": null,
+        "total": 3500,
+        "spent": 0,
+        "payout": {
+          "name": "💵 Rate",
+          "value": "$1 / 1K views"
+        },
+        "platforms": [
+          "instagram",
+          "tiktok",
+          "x",
+          "youtube"
+        ],
+        "category": "Personal Brand",
+        "note": null,
+        "open": true
+      }
+    },
+    "cr:c20853d5-7ee0-4992-9466-528efb7285e2": {
+      "messageId": "1589002857309540404",
+      "source": "cr",
+      "id": "c20853d5-7ee0-4992-9466-528efb7285e2",
+      "hash": "{\"title\":\"$5,000 JOGO Clipping Campaign\",\"url\":\"https://contentrewards.com/c/campaigns/c20853d5-7ee0-4992-9466-528efb7285e2\",\"color\":9133302,\"author\":{\"name\":\"Reach\",\"icon_url\":\"https://crusercontent.com/organizations/fe520411-733d-5812-a383-b56f9575d049/logo/fe520411-733d-5812-a383-b56f9575d049.05c048630f.png\"},\"description\":\"Get paid to create your own Build an Empire gameplay, or clip creators playing Build an Empire.\\n\\nRead the Rules & Requirements here: https://reachclipping.whop.site/brief/u4OBIkt9fRnqd3KVKQXuJd7N\",\"fields\":[{\"name\":\"💵 Rate\",\"value\":\"$1.50 / 1K views\",\"inline\":true},{\"name\":\"💰 Budget left\",\"value\":\"$5K of $5K (100% left)\",\"inline\":true},{\"name\":\"📱 Platforms\",\"value\":\"Instagram, TikTok, YouTube\",\"inline\":true},{\"name\":\"🏷️ Category\",\"value\":\"Streamer, Personal Brand\",\"inline\":true}],\"image\":{\"url\":\"https://crusercontent.com/fe520411-733d-5812-a383-b56f9575d049/campaigns/thumbnails/635b5ef1-304e-42bc-883e-f1d40269c65c.webp\"},\"footer\":{\"text\":\"Content Rewards · live budget, updated automatically · click the title to join\"},\"timestamp\":\"2027-01-02T19:28:24.000Z\"}",
+      "campaign": {
+        "key": "cr:c20853d5-7ee0-4992-9466-528efb7285e2",
+        "source": "cr",
+        "id": "c20853d5-7ee0-4992-9466-528efb7285e2",
+        "title": "$5,000 JOGO Clipping Campaign",
+        "brand": "Reach",
+        "logo": "https://crusercontent.com/organizations/fe520411-733d-5812-a383-b56f9575d049/logo/fe520411-733d-5812-a383-b56f9575d049.05c048630f.png",
+        "image": "https://crusercontent.com/fe520411-733d-5812-a383-b56f9575d049/campaigns/thumbnails/635b5ef1-304e-42bc-883e-f1d40269c65c.webp",
+        "url": "https://contentrewards.com/c/campaigns/c20853d5-7ee0-4992-9466-528efb7285e2",
+        "description": "Get paid to create your own Build an Empire gameplay, or clip creators playing Build an Empire.\n\nRead the Rules & Requirements here: https://reachclipping.whop.site/brief/u4OBIkt9fRnqd3KVKQXuJd7N",
+        "launchedAt": "2027-01-02T19:28:24.000Z",
+        "endsAt": null,
+        "total": 5000,
+        "spent": 0,
+        "payout": {
+          "name": "💵 Rate",
+          "value": "$1.50 / 1K views"
+        },
+        "platforms": [
+          "instagram",
+          "tiktok",
+          "youtube"
+        ],
+        "category": "Streamer, Personal Brand",
+        "note": null,
+        "open": true
+      }
+    },
+    "cr:a9de9a35-4b59-46d3-b010-2747d79a906f": {
+      "messageId": "1589025506315993150",
+      "source": "cr",
+      "id": "a9de9a35-4b59-46d3-b010-2747d79a906f",
+      "hash": "{\"title\":\"Nom Nom Kart [ROBLOX]\",\"url\":\"https://contentrewards.com/c/campaigns/a9de9a35-4b59-46d3-b010-2747d79a906f\",\"color\":9133302,\"author\":{\"name\":\"BloxClips\",\"icon_url\":\"https://crusercontent.com/organizations/95898331-98cb-5af5-aac2-0320b4037a35/logo/e9ca6efb-4387-46b7-856c-b04dfe05baae.webp\"},\"description\":\"Roblox accounts only\\nVideo is only about Nom Nom Kart\\nRecord your own gameplay\",\"fields\":[{\"name\":\"💵 Rate\",\"value\":\"$1 / 1K views\",\"inline\":true},{\"name\":\"💰 Budget left\",\"value\":\"$1K of $1K (100% left)\",\"inline\":true},{\"name\":\"📱 Platforms\",\"value\":\"Instagram, TikTok, YouTube\",\"inline\":true},{\"name\":\"🏷️ Category\",\"value\":\"Roblox, Gaming\",\"inline\":true}],\"image\":{\"url\":\"https://crusercontent.com/95898331-98cb-5af5-aac2-0320b4037a35/campaigns/thumbnails/6924248c-ceac-4ebb-98c6-f6edd10ab455.webp\"},\"footer\":{\"text\":\"Content Rewards · live budget, updated automatically · click the title to join\"},\"timestamp\":\"2027-01-02T20:50:40.000Z\"}",
+      "campaign": {
+        "key": "cr:a9de9a35-4b59-46d3-b010-2747d79a906f",
+        "source": "cr",
+        "id": "a9de9a35-4b59-46d3-b010-2747d79a906f",
+        "title": "Nom Nom Kart [ROBLOX]",
+        "brand": "BloxClips",
+        "logo": "https://crusercontent.com/organizations/95898331-98cb-5af5-aac2-0320b4037a35/logo/e9ca6efb-4387-46b7-856c-b04dfe05baae.webp",
+        "image": "https://crusercontent.com/95898331-98cb-5af5-aac2-0320b4037a35/campaigns/thumbnails/6924248c-ceac-4ebb-98c6-f6edd10ab455.webp",
+        "url": "https://contentrewards.com/c/campaigns/a9de9a35-4b59-46d3-b010-2747d79a906f",
+        "description": "Roblox accounts only\nVideo is only about Nom Nom Kart\nRecord your own gameplay",
+        "launchedAt": "2027-01-02T20:50:40.000Z",
+        "endsAt": null,
+        "total": 1000,
+        "spent": 0,
+        "payout": {
+          "name": "💵 Rate",
+          "value": "$1 / 1K views"
+        },
+        "platforms": [
+          "instagram",
+          "tiktok",
+          "youtube"
+        ],
+        "category": "Roblox, Gaming",
+        "note": null,
+        "open": true
+      }
+    }
+  },
+  "retired": [
+    "cr:9da318d2-c36f-475b-ad29-2f83bd5d77dc",
+    "cr:6b69dc24-0037-4c24-8f4f-ac57db68dc34",
+    "cr:6e73e99d-fa63-41b1-814c-b0f7c64fd0f8",
+    "cr:f25ba13d-ef25-4955-bd7f-06d890bf21e8",
+    "cr:e4f4287a-bea2-442f-88a4-eb2c71e9c97a",
+    "cr:69b7d88c-71c1-4331-829a-29b6c260fb13",
+    "cr:ba7a7c2f-7ad7-4091-b356-c27077f6ab92",
+    "cr:82b0cf2f-f12f-4a8f-b434-eb271206503f",
+    "cr:c70a9675-d864-4e24-b7db-dcf3eab8b2b9",
+    "cr:ce16667f-ec16-4269-9fe2-fb81a13debb7",
+    "cr:9b7f1421-3d6d-4f1f-ba64-c680399ceafd",
+    "cr:daa226c1-4c9c-4308-9fe7-985aa037164e",
+    "cr:d3a45c35-29d5-4538-9fee-eedd7dcd1d16",
+    "cr:4a4febf2-9cb4-4aa7-92f6-1518a832c54c",
+    "cr:68aeb4d5-c432-432c-92ea-468a5af3b9dd",
+    "cr:4f1aa9f9-0698-4880-8072-2a031c902365",
+    "cr:edd1667e-1c99-44c8-8fee-def048118da9",
+    "cr:ae0daf70-c68c-4f94-b2dd-14f7aee26057",
+    "cr:4af75306-06ff-432c-b153-79a006dd2eba",
+    "cr:7ea48b1f-51f6-485c-86ce-665fe92a4125",
+    "cr:bacd1604-6de1-48c7-898b-fd8a80619243",
+    "cr:d77de597-7ce1-49c4-a441-70bf33735b6b",
+    "cr:ebc1bc1d-5524-478d-a98f-6d29581d463a",
+    "cr:2162a788-bb4b-45b8-b2a8-cecc6623598c",
+    "cr:9f4f7819-8e57-486e-8d69-f86f90a41038",
+    "cr:d9aa9f9e-79d7-4e0a-81bd-57179f58c79a",
+    "cr:4655df9a-bcfc-475e-84ef-d7b864c0e123",
+    "cr:0d84d2a3-fa78-44b7-8a87-7258d71485f3",
+    "cr:7703e40f-53f5-4a86-bc35-82c9014e418c",
+    "cr:de90f251-a49f-420d-af26-1da73ba09e8f",
+    "vyro:6b351600bd8e774de7f729d0",
+    "cr:d2443ce7-3895-488c-9e40-2cbe93ae934e",
+    "cr:f0ae8d65-caff-47e3-ac24-c5264a0c8880",
+    "cr:27a504c1-0f75-43ef-8327-4f1e9665a497",
+    "cr:7d63b52b-91d8-4ae6-be79-2857da1a64ef",
+    "cr:f912d8c8-5fed-4ef2-8b36-74714f93fc56",
+    "cr:f7ccafae-9229-4271-a843-e1356139c066",
+    "cr:5e1554aa-c435-4ae9-8430-7f251f60bc13",
+    "vyro:6b35157dbe93ea0c80672801",
+    "cr:9303fff6-5e14-4e1e-8f70-aef4fb066675",
+    "cr:9e1b1db7-348a-4818-897e-3baf9590a71e",
+    "cr:3924df09-36c7-471f-aa7f-295cd46cac64"
+  ],
+  "updatedAt": "2027-01-02T21:40:03.675Z"
+}
